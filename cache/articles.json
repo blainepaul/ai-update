@@ -1,5 +1,35 @@
 [
   {
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-28T20:45:00+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-29"
+  },
+  {
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+    "source": "The Verge AI",
+    "date": "2026-11-28T13:54:58-05:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-29"
+  },
+  {
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-28T17:46:47+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-29"
+  },
+  {
     "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
     "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
@@ -1978,145 +2008,5 @@
     "category": "other",
     "_slot": "afternoon",
     "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Nvidia Board Faces a Governance Reckoning",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-22/nvidia-board-faces-a-governance-reckoning-video",
-    "summary": "On Bloomberg This Weekend, Bloomberg opinion columnist Gautam Mukunda tells hosts David Gura and Christina Ruffini that Jensen Huang’s departure from Nvidia has exposed broader corporate governance problems, as the board faces outside pressure to bring him back while investigations and potential shareholder litigation loom. Mukunda argues that Silicon Valley’s tendency to concentrate power around founder CEOs can weaken oversight, while Huang’s exit also complicates the debate over whether the U",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-22T14:11:25+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-22"
-  },
-  {
-    "title": "Tech Outages Fuel a New Prepping Boom",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-22/tech-outages-fuel-a-new-prepping-boom-video",
-    "summary": "Bloomberg senior cybersecurity reporter Jordan Robertson tells Bloomberg This Weekend that a wave of network failures resembling the effects of a major cyberattack was instead self-inflicted, exposing risks from aging infrastructure, interconnected systems, staffing cuts and the rapid adoption of AI. Speaking with hosts David Gura and Christina Ruffini, Robertson explains why the disruptions are fueling renewed interest in doomsday prepping while cautioning that a prolonged cyber catastrophe rem",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-22T13:08:10+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-22"
-  },
-  {
-    "title": "Governors Call for Federal AI Rules Without Sidelining States",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-22/governors-call-for-federal-ai-rules-without-sidelining-states",
-    "summary": "A bipartisan group of US governors is urging Washington to set rules for the most powerful artificial intelligence systems while allowing states to protect consumers, workers and children from the technology’s risks.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-22T13:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-22"
-  },
-  {
-    "title": "The vibe-coding revolution is coming to all the gadgets",
-    "url": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
-    "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the vibe-hacking of everything, follow David Pierce. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Like so many things with AI, it's not […]",
-    "source": "The Verge AI",
-    "date": "2026-11-22T08:00:00-05:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Banks Have Had It Up to Here With Your AI Agent",
-    "url": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/",
-    "summary": "Major US financial institutions are banning third-party bots from logging into your accounts—and warning that any costly bot mistakes are strictly your problem.",
-    "source": "Wired",
-    "date": "2026-11-22T11:00:00+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-22"
-  },
-  {
-    "title": "Australia Spy Chief Warns of Data Center, AI Risks, Age Reports",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-22/australia-spy-chief-warns-of-data-center-ai-risks-age-reports",
-    "summary": "Australia’s spy chief said that data centers and artificial intelligence risk exposing the nation to foreign interference and malicious state actors, according to an interview in The Age Sunday.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-22T02:37:31+00:00",
-    "category": "ethics_safety",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-22"
-  },
-  {
-    "title": "Meta ads is now available in AWS Quick",
-    "url": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/",
-    "summary": "AWS Quick now has a Meta ads AI connector. Meta advertisers can use natural language in Quick to create, manage, and analyze campaigns while staying connected to the Meta ad management network, and combine Meta ad data with first- and third-party sources to build dashboards, documents, slide decks, and automated workflows.",
-    "source": "AWS ML Blog",
-    "date": "2026-11-22T01:59:13+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-22"
-  },
-  {
-    "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-    "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-    "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-21T21:37:10+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-22"
-  },
-  {
-    "title": "A tale of two Nvidias",
-    "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-    "summary": "We got two very different pictures of Nvidia —  the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-21T21:07:42+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-22"
-  },
-  {
-    "title": "The UN fails to agree on rules regulating ‘killer robots’",
-    "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-    "summary": "One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use of autonomous weapons, or so-called \"killer robots.\" Eventually, representatives left the meetings agreeing to \"start discussing options\" after a largely fruitless week of negotiations. According to NPR: Before the negotiations got underway, the […]",
-    "source": "The Verge AI",
-    "date": "2026-11-21T15:03:37-05:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-22"
-  },
-  {
-    "title": "Crowdstrike’s Talks With Zscaler Show AI-Led Cyber Consolidation",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-21/crowdstrike-s-talks-with-zscaler-show-ai-led-cyber-consolidation",
-    "summary": "A wave of multibillion-dollar takeovers is reshaping the cybersecurity industry as the biggest companies race to expand their defenses against increasingly sophisticated attacks powered by artificial intelligence.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-21T19:02:24+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-22"
-  },
-  {
-    "title": "California Nvidia Probe Covers Potential Criminal Law Violations",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-21/california-nvidia-probe-covers-potential-criminal-law-violations",
-    "summary": "California’s probe into whether Nvidia Corp. illegally sold advanced chips to China and misled investors about the conduct is also looking at potential criminal violations of state law, raising the stakes for the chipmaker.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-21T17:11:23+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-22"
-  },
-  {
-    "title": "Here are the top AI agents that can live in your text messages",
-    "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-    "summary": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-21T17:00:00+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-22"
-  },
-  {
-    "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-    "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-    "summary": "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-21T16:00:00+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-22"
   }
 ]
