@@ -1,5 +1,445 @@
 [
   {
+    "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+    "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+    "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+    "source": "Wired",
+    "date": "2026-11-30T18:02:03+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Nvidia’s Jensen Huang Heads to Washington",
+    "url": "https://www.bloomberg.com/news/videos/2026-11-30/open-interest-11-30-2026-video",
+    "summary": "Get a jump start on the US trading day with Dani Burger on \"Bloomberg Open Interest.\" Jensen Huang heads to Washington for high-stakes hearings as Nvidia hosts its GTC conference. And Nvidia tightens its export controls and national-security compliance as scrutiny grows. Meanwhile, Elon Musk’s empire could get even bigger, with SpaceX and Tesla reportedly closing in on a blockbuster merger. And Black Friday doesn’t disappoint as spending jumps nearly 6%. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-11-30T17:55:44+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Amazon desafía a Nvidia con sus chips de inteligencia artificial",
+    "url": "https://www.bloomberg.com/news/features/2026-11-30/amazon-desafia-a-nvidia-con-sus-chips-de-inteligencia-artificial",
+    "summary": "El gigante de la computación en la nube se prepara para vender sus chips a otras empresas, pero primero tendrá que convencerlas de que están a la altura.",
+    "source": "Bloomberg Tech",
+    "date": "2026-11-30T17:24:18+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Core Scientific Gets $1.1 Billion Bridge Loan for Data Centers",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/core-scientific-gets-1-1-billion-bridge-loan-for-data-centers",
+    "summary": "Core Scientific Inc. has secured a $1.1 billion bridge loan to finance its AI infrastructure buildout, giving it funding flexibility as elevated borrowing costs have narrowed longer-term financing options for junk-rated data center developers.",
+    "source": "Bloomberg Tech",
+    "date": "2026-11-30T17:11:33+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+    "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T17:00:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Israel to Install 200,000 Nvidia Chips in Data Centers by 2030",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/israel-to-install-200-000-nvidia-chips-in-data-centers-by-2030",
+    "summary": "Israel will install more than 200,000 advanced Nvidia Corp. graphics processing units by 2030 in a major expansion of the country’s artificial intelligence data centers.",
+    "source": "Bloomberg Tech",
+    "date": "2026-11-30T17:00:00+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Apple Teams Up With News Publishers to Improve Siri AI Responses",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-teams-up-with-news-publishers-to-improve-siri-ai-responses",
+    "summary": "Apple Inc. has struck commercial partnerships with news publishers so that the Siri AI assistant can provide more timely and accurate responses, part of a broader push to improve the company’s artificial intelligence features.",
+    "source": "Bloomberg Tech",
+    "date": "2026-11-30T16:48:33+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Google backtracks on controversial AI training policy",
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T16:44:41+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Robot, stretta della Cina sull’export: un problema per i piani UE",
+    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/robot-stretta-della-cina-sullexport-un-problema-per-lue/",
+    "summary": "Dal 29 dicembre la Cina sottoporrà a licenza alcuni robot mobili, giunti e tecnologie AI. La misura espone le fragilità della filiera europea, dai magneti al software, e rende urgente una strategia industriale per l'Italia, secondo mercato dell'UE per installazioni di robot industriali L'articolo Robot, stretta della Cina sull’export: un problema per i piani UE proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-11-30T16:19:51+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "summary": "",
+    "source": "HuggingFace Blog",
+    "date": "2026-11-30T16:17:39+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+    "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T16:15:45+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Pressure on Nvidia CEO Huang Is Bipartisan, Chkaiban Says",
+    "url": "https://www.bloomberg.com/news/videos/2026-11-30/could-export-controls-slow-nvidia-video",
+    "summary": "Antoine Chkaiban, New Street Technology Infrastructure Analyst, joined Bloomberg Open Interest to analyze how tighter export controls and tracking of overseas chips could impact Nvidia’s sales in Asia. He also talks about what lawmakers will be asking Nvidia CEO Jensen Huang during congressional hearings this week in Washington. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-11-30T16:15:05+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T15:59:45+00:00",
+    "category": "ethics_safety",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Market Must Move Beyond ‘AI Stocks’: Sherry Paul",
+    "url": "https://www.bloomberg.com/news/videos/2026-11-30/market-must-move-beyond-ai-stocks-sherry-paul-video",
+    "summary": "Sherry Paul, managing director and private wealth advisor at Morgan Stanley, says AI’s economic impact is broadening beyond the companies that built its infrastructure as commercial adoption accelerates. “We have to move on from this concept of AI stocks,” Paul says on “Bloomberg Surveillance.” (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-11-30T15:57:17+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+    "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+    "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T15:45:19+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Amodei Endorses Burnham’s Push for Global AI Safety Deal",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/burnham-seeks-urgent-global-guardrails-on-ai-after-cyber-attack",
+    "summary": "Anthropic PBC chief executive officer Dario Amodei endorsed a push by UK Prime Minister Andy Burnham’s to place global guardrails on artificial intelligence, saying: “no company or country can do this alone.”",
+    "source": "Bloomberg Tech",
+    "date": "2026-11-30T15:18:46+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Nigeria to Tax AI, Streaming Firms on Local Revenue From 2027",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/nigeria-to-tax-ai-streaming-firms-on-local-revenue-from-2027",
+    "summary": "Artificial intelligence, online gaming, streaming and other digital companies earning revenue from users in Nigeria will be required to pay tax locally from next year.",
+    "source": "Bloomberg Tech",
+    "date": "2026-11-30T15:16:38+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+    "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+    "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that […]",
+    "source": "The Verge AI",
+    "date": "2026-11-30T10:15:41-05:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+    "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […]",
+    "source": "The Verge AI",
+    "date": "2026-11-30T10:10:04-05:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "summary": "",
+    "source": "HuggingFace Blog",
+    "date": "2026-11-30T15:10:01+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Anthropic Delays AI Model, Urges Rules to Slow Development",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development",
+    "summary": "Anthropic PBC’s Chief Executive Officer Dario Amodei said the company has delayed the release of a new AI model and called for the US government to be empowered to temporarily halt development of advanced artificial intelligence systems for safety reasons.",
+    "source": "Bloomberg Tech",
+    "date": "2026-11-30T15:09:19+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+    "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+    "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T15:05:53+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+    "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]",
+    "source": "The Verge AI",
+    "date": "2026-11-30T10:03:11-05:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "source": "Google AI Blog",
+    "date": "2026-11-30T15:00:00+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Morgan Stanley Wants in on Anthropic",
+    "url": "https://www.bloomberg.com/news/videos/2026-11-30/opinion-morgan-stanley-wants-in-on-anthropic-video",
+    "summary": "Thousands of Anthropic’s staff are suddenly richer than they ever dreamed, following the company’s record-breaking IPO. But now those employees face an army of client-hungry financial advisers desperate to become their friends, Bloomberg Opinion columnist Paul J. Davies explains. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-11-30T14:25:51+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "This startup uses AI to predict building and bridge collapses from space",
+    "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+    "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T14:23:06+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Nvidia Enhances National Security, Export Control Compliance",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance",
+    "summary": "Nvidia Corp. is overhauling its export control and national-security-related compliance procedures on the eve of Chief Executive Officer Jensen Huang’s appearance before Congress, a step toward addressing concerns that its advanced AI chips have ended up in China.",
+    "source": "Bloomberg Tech",
+    "date": "2026-11-30T14:22:07+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "My recent talks on the state of post-training & open models",
+    "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+    "summary": "Some things I’ve spent a lot of time on in the last few months.",
+    "source": "Interconnects",
+    "date": "2026-11-30T14:15:28+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+    "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T14:11:43+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Rischio cyber nella PA: l’AI può rendere più affidabili le valutazioni?",
+    "url": "https://www.agendadigitale.eu/sicurezza/rischio-cyber-nella-pa-lai-puo-rendere-piu-affidabili-le-valutazioni/",
+    "summary": "La NIS2 chiede agli enti di gestire i rischi informatici, mentre gli attacchi continuano a colpire la pubblica amministrazione. L’intelligenza artificiale può sostenere alcune fasi dell’assessment, dalla preparazione dei dati al monitoraggio, senza sostituire le valutazioni e le decisioni delle persone L'articolo Rischio cyber nella PA: l’AI può rendere più affidabili le valutazioni? proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-11-30T14:03:33+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "summary": "",
+    "source": "HuggingFace Blog",
+    "date": "2026-11-30T13:56:10+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+    "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T13:47:50+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+    "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+    "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]",
+    "source": "The Verge AI",
+    "date": "2026-11-30T08:14:30-05:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Greater Zurich: A frontier lab for physical AI",
+    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+    "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
+    "source": "MIT Tech Review",
+    "date": "2026-11-30T13:00:00+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Introducing Mistral Multimodal Embed",
+    "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+    "source": "Mistral AI Blog",
+    "date": "2026-11-30T12:00:18+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Edge AI in wonderland",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "summary": "",
+    "source": "HuggingFace Blog",
+    "date": "2026-11-30T11:16:32+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+    "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+    "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+    "source": "Wired",
+    "date": "2026-11-30T08:00:00+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "source": "OpenAI Blog",
+    "date": "2026-11-30T08:00:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
+    "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+    "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+    "source": "Wired",
+    "date": "2026-11-30T07:00:00+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "source": "OpenAI Blog",
+    "date": "2026-11-30T00:00:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+    "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-29T21:54:57+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Jensen Huang scheduled to testify before Congress this week",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+    "source": "The Verge AI",
+    "date": "2026-11-29T16:43:48-05:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+    "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-29T21:29:31+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
+    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-29T15:36:00+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-11-30"
+  },
+  {
     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
     "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
@@ -1538,475 +1978,5 @@
     "category": "business_investment",
     "_slot": "morning",
     "_slot_date": "2026-11-24"
-  },
-  {
-    "title": "Oregon and Virginia sue SpaceX over Grok’s porn deepfakes",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
-    "summary": "In separate but similar lawsuits filed on Monday, Oregon Attorney General Dan Rayfield and Virginia Attorney General Jay Jones accused SpaceX of violating state consumer protection laws by ignoring industry-standard safeguards and falsely promoting the safety of its X social media platform and Grok AI features. The complaint filed in Virginia accuses Musk of willfully […]",
-    "source": "The Verge AI",
-    "date": "2026-11-23T13:26:47-05:00",
-    "category": "models_research",
-    "_slot": "morning",
-    "_slot_date": "2026-11-24"
-  },
-  {
-    "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
-    "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
-    "summary": "The public hearing follows bipartisan calls for Huang to testify about the affair with the suspected Chinese spy.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T18:12:22+00:00",
-    "category": "policy_regulation",
-    "_slot": "morning",
-    "_slot_date": "2026-11-24"
-  },
-  {
-    "title": "Jensen Huang Is Back, and So Is Nvidia’s Stock",
-    "url": "https://www.wired.com/story/jensens-back-stocks-up-what-the-hell-sure/",
-    "summary": "Jensen Huang comes back, numbers go up. Maybe the reason behind the CEO’s return is just that simple?",
-    "source": "Wired",
-    "date": "2026-11-23T17:52:56+00:00",
-    "category": "business_investment",
-    "_slot": "morning",
-    "_slot_date": "2026-11-24"
-  },
-  {
-    "title": "Huang's Reinstatement Is the Ultimate 'TACO' Trade, Says Ritholtz",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-23/huang-s-reinstatement-is-ultimate-taco-trade-ritholtz-video",
-    "summary": "Nvidia Corp.’s board reinstated Jensen Huang as head of the world’s largest chipmaker in one of the most startling corporate comebacks in history, sending the stock on its biggest rally in decades.\nLess than two weeks after Huang left Nvidia under the cloud of scandal, he is reclaiming the titles of president and chief executive officer, the board said in a surprise statement Monday. President Donald Trump has pressed for the move, and the board cited the US government’s input when making the an",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-23T17:36:41+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-    "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. Given “the way we approach model sentience and moral…",
-    "source": "MIT Tech Review",
-    "date": "2026-11-23T17:36:08+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-11-24"
-  },
-  {
-    "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-    "url": "https://huggingface.co/blog/allenai/robotrack",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-11-23T17:20:37+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-    "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-    "summary": "Amazon is acquiring Decart’s AI optimization technology and research team in a reported $7.5 billion deal.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T17:14:23+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Return of Huang to Nvidia Raises More Questions, Says Investor Yoshioka",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-23/we-re-not-making-rash-decisions-says-yoshioka-video",
-    "summary": "Ayako Yoshioka, Wealth Investment Group senior investment strategist, says the return of Jensen Huang to Nvidia lifts some uncertainty for stocks, and she's never seen anything like this in markets. She calls it unprecedented, but the firm is not making any rash decisions. She speaks on \"Bloomberg Tech.\" (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-23T17:03:57+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-    "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
-    "summary": "The elves don’t have to be the only ones busy in the workshop this holiday season. With the lights twinkling and the gift wrap out, it’s the perfect time to give someone — or yourself — a spark to take a hobby to the next level. For some, that means diving into a new game. […]",
-    "source": "NVIDIA Blog",
-    "date": "2026-11-23T17:00:08+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Phone Maker Nothing to Launch Ear Note, Earbuds and Case With AI Recording",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-23/phone-maker-nothing-to-launch-ear-note-earbuds-and-case-with-ai-recording",
-    "summary": "Nothing Technology Ltd., the smartphone maker with a devoted fan following, is preparing to debut its first device for the artificial intelligence era: a pair of earbuds that can record and transcribe conversations using microphones built into both the earbuds and their charging case.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-23T17:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "A more tailored Google Search that’s uniquely yours",
-    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-    "summary": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
-    "source": "Google AI Blog",
-    "date": "2026-11-23T17:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Jensen Huang isn’t out of the woods yet",
-    "url": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/",
-    "summary": "It’s safe to say no one expected this. Monday morning, Jensen Huang returned as CEO of Nvidia, after resigning the position following news of multiple affairs, including one with a subordinate and one with a woman tied to Chinese intelligence services. With so much of the AI industry built on top of Nvidia’s AI infrastructure, […]",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T16:57:40+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Trump reportedly called into Nvidia board meeting to advocate for Huang’s return",
-    "url": "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return/",
-    "summary": "\"I spoke to them, let me put it that way... And I convinced them,\" the president told CNBC.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T16:39:10+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Huang torna capo di Nvidia: come decifrare la svolta",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/huang-torna-capo-di-nvidia-come-decifrare-la-svolta/",
-    "summary": "Il consiglio di Nvidia ha reintegrato Jensen Huang il 23 novembre dopo aver creato un comitato indipendente su sicurezza nazionale ed export control. Per le amministrazioni europee che comprano calcolo americano, la governance del fornitore diventa un rischio d'appalto da trattare con clausole, verifiche e alternative L'articolo Huang torna capo di Nvidia: come decifrare la svolta proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-11-23T16:35:08+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Stocks rally in moments leading up to Jensen Huang’s return as Nvidia CEO",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-23/bloomberg-surveillance-11-23-2026-video",
-    "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-23T16:34:49+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "White House brags that Trump was ‘totally involved’ in getting Jensen reinstated",
-    "url": "https://www.theverge.com/policy/1040096/trump-nvidia-jensen-huang-reinstated",
-    "summary": "It sure looked like President Donald Trump played a role in Jensen Huang's reinstatement as Nvidia CEO - and now the White House is making sure everyone knows he was. \"President Trump was totally involved and this is a great decision by the NVIDIA board,\" White House communications director Steven Cheung said in a statement, […]",
-    "source": "The Verge AI",
-    "date": "2026-11-23T11:30:11-05:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "US AI Relevance 'Won't Skip a Beat' With Huang Back at Helm, Says Ted Mortonson",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-23/huang-s-return-to-fuel-us-ai-relevance-says-mortonson-video",
-    "summary": "Shares of companies tied to artificial intelligence surged Monday after Nvidia Corp. reinstated Jensen Huang as president and chief executive officer, effective immediately. \nTed Mortonson, Managing Director: Technology at Baird, discusses the move and its broader impact on the AI trade. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-23T16:21:47+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Musk’s xAI Sued by Virginia, Oregon Over Deepfake AI Porn Claims",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-23/musk-s-xai-sued-by-virginia-oregon-over-deepfake-ai-porn-claims",
-    "summary": "Virginia and Oregon sued Elon Musk’s artificial intelligence company for designing and promoting a chatbot that the states said lacks necessary safeguards to prevent users from generating sexualized photos of people, including children, without their consent.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-23T16:20:57+00:00",
-    "category": "ethics_safety",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Tech leaders are celebrating Jensen Huang’s return",
-    "url": "https://www.theverge.com/tech/1040069/jensen-huang-return-elon-musk-sam-altman-yay",
-    "summary": "Let's say you're Jensen Huang. You (allegedly) cheated on your wife with an alleged Chinese spy, allegedly had an affair with not one, but two subordinates, and (allegedly!) \"terrorized\" your employees, a series of indiscretions that led to your ouster from what was once the world's most valuable company. (The stock price has recently taken […]",
-    "source": "The Verge AI",
-    "date": "2026-11-23T11:14:04-05:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "More AI Debt Could Be Coming",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-23/more-ai-debt-could-be-coming",
-    "summary": "Jensen Huang’s return to Nvidia may lift sentiment across the AI ecosystem, but financing concerns remain says Robert Schiffman of Bloomberg Intelligence. He joined Bloomberg Open Interest to talk about how hyperscaler debt issuance may come sooner than expected. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-23T16:13:48+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Odd Lots: Can Huawei Challenge Nvidia in the AI Arms Race?",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-23/odd-lots-can-huawei-challenge-nvidia-in-the-ai-arms-race",
-    "summary": "On this episode of the Odd Lots podcast, Brookings Institution fellow Kyle Chan joins Joe Weisenthal and Tracy Alloway to discuss China’s response to the global AI boom and how companies like Huawei and DeepSeek are working closely together to help the country achieve technological self-reliance. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-23T16:01:53+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Stocks Soar as Huang’s Nvidia Return Fuels AI Bets",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-23/stocks-soar-as-huang-s-nvidia-return-fuels-ai-bets-video",
-    "summary": "An overnight bounce in stocks erupted into a surge after Nvidia Corp.’s reinstatement of Jensen Huang as chief executive officer recharged artificial-intelligence bets.\nShares of the chipmaker soared 29%, leading a gauge of semiconductor powerhouses toward its biggest advance since April 2025. The S&P 500 climbed 4%. The Nasdaq 100 jumped 6%.\nPaisley Nardini, Head of Investment Strategy at Tema ETFs discusses the market reaction to Jensen's return. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-23T15:53:56+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Nvidia Is Too Important for US Government to Ignore, Herro Says",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-23/david-herro-on-nvidia-s-ceo-shakeup-video",
-    "summary": "Nvidia’s CEO saga is sending shockwaves across global markets. David Herro, Harris | Oakmark partner, portfolio manager and co-CIO of international equities, says he's not surprised that the US government was involved in getting Jensen Huang reinstated.  He talks about the ripple effects on China’s tech sector and how Nvidia's board is performing.  (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-23T15:51:29+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Trump's Efforts to Bring Huang Back to Nvidia Pay Off",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-23/trump-s-efforts-to-reinstate-huang-at-nvidia-pays-off-video",
-    "summary": "Nvidia's board reinstated Jensen Huang as president and CEO after US government support. President Donald Trump lauded Huang's reinstatement after making an extraordinary personal intervention by lobbying the company for the move. Tyler Kendall reports on \"Bloomberg Open Interest.\" (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-23T15:51:03+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Nvidia Stock Surges With Return of Huang as CEO",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-23/nvidia-stock-surges-with-return-of-huang-as-ceo-video",
-    "summary": "Nvidia shares surged early Monday morning after the company said Jensen Huang was coming back as chief executive officer effective immediately. US stocks followed suit. Mandeep Singh of Bloomberg Intelligence has more on the rally and how other chip companies are being impacted.  (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-23T15:33:53+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Nvidia Saga a Perfect Example of Market Amplification: Herro",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-23/nvidia-a-perfect-example-of-market-amplification-herro-video",
-    "summary": "David Herro, Oakmark partner, portfolio manager and co-CIO: international equities at Harris, examines how markets magnify news into gains beyond fundamentals as Nvidia shares surge more than 30% on the return of Jensen Huang as CEO. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-23T15:28:12+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Claude dimostra l’ipotesi di Riemann? Le conseguenze oltre la matematica",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/claude-dimostra-lipotesi-di-riemann-le-conseguenze-oltre-la-matematica/",
-    "summary": "La dimostrazione dell’ipotesi di Riemann sviluppata con Claude ha superato verifiche formali indipendenti. Può avere ricadute su vari ambiti tra cui la crittografia,. Ecco quali effetti sono possibili e quali limiti restano L'articolo Claude dimostra l’ipotesi di Riemann? Le conseguenze oltre la matematica proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-11-23T15:25:16+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "'Great to See' Huang Back at Nvidia, Ferragu Says",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-23/-great-to-see-huang-back-at-nvidia-ferragu-says-video",
-    "summary": "Pierre Ferragu, New Street Research global team head of technology infrastructure, says he's very happy Jensen Huang is back as ceo of Nvidia. Ferragu says it became apparent that Nvidia would not do as well without Huang at the helm. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-23T15:09:58+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Trump endorses Jensen Huang’s return to Nvidia, says US has no evidence of wrongdoing",
-    "url": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/",
-    "summary": "The president cited the U.S. attorney general in defending Huang's return, while urging Nvidia to continue its export-control investigation.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T15:04:01+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
-    "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-    "summary": "Enterprise customer experience company Sierra, co-founded by former Salesforce co-CEO Bret Taylor, said on Monday that it has raised $1.75 billion in a Series F round.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T14:43:03+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Jensen Huang Is Back as Nvidia CEO",
-    "url": "https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/",
-    "summary": "The company’s board of directors has reinstated Huang a little more than a week after the CEO resigned amid allegations of multiple affairs, including with a direct report.",
-    "source": "Wired",
-    "date": "2026-11-23T14:27:35+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Nvidia reverses course and brings Jensen Huang back as CEO",
-    "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
-    "summary": "The stunning reversal was supported by senior officials in the U.S. government.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T14:21:59+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-    "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-    "summary": "Could the scientific method be emergent?",
-    "source": "Import AI",
-    "date": "2026-11-23T14:11:17+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Nvidia Rehires Huang in Stunning Comeback Following Trump Push",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-23/nvidia-reinstates-jensen-huang-as-ceo-with-government-input",
-    "summary": "Nvidia Corp.’s board reinstated Jensen Huang as head of the world’s largest chipmaker in one of the most startling corporate comebacks in history, sending the stock on its biggest rally in decades.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-23T14:08:01+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Jensen Huang is back as Nvidia’s CEO",
-    "url": "https://www.theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated",
-    "summary": "Nvidia has reinstated Jensen Huang as its CEO. The company announced on Monday morning that the board \"voted unanimously to reinstate Mr. Huang following a series of discussions and meetings with Mr. Huang, after which the Board was satisfied with respect to Mr. Huang's candor and ability to lead NVIDIA.\" In its statement, the board […]",
-    "source": "The Verge AI",
-    "date": "2026-11-23T09:04:24-05:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Nvidia Is Powering Brain-Computer Interfaces Now",
-    "url": "https://www.wired.com/story/nvidia-is-powering-brain-computer-interfaces-now/",
-    "summary": "Brain-computer interface company Paradromics is using Nvidia’s computing hardware and software to process brain data.",
-    "source": "Wired",
-    "date": "2026-11-23T13:11:48+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "L’AI porta meno visite ai siti: perché il problema riguarda anche Google",
-    "url": "https://www.agendadigitale.eu/mercati-digitali/lai-porta-meno-visite-ai-siti-perche-il-problema-riguarda-anche-google/",
-    "summary": "Per vent’anni Google ha mandato le persone sui siti degli altri e su quei siti ha venduto la pubblicità. Con le risposte generate dall’Intelligenza Artificiale le persone restano sulla pagina di Google, e i siti se ne sono accorti per primi. Adesso pare se ne stia accorgendo anche Google. L'articolo L’AI porta meno visite ai siti: perché il problema riguarda anche Google proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-11-23T12:58:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Sovranità tecnologica, all’Europa manca una regia sulle esportazioni",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/etica-regole-societa/sovranita-tecnologica-alleuropa-manca-una-regia-sulle-esportazioni/",
-    "summary": "Bruxelles punta su cloud e semiconduttori per ridurre le dipendenze tecnologiche. Il controllo delle esportazioni resta però affidato agli Stati membri. Il confronto con Washington riapre il nodo dei poteri europei sulle tecnologie critiche, dai macchinari ai modelli di intelligenza artificiale L'articolo Sovranità tecnologica, all’Europa manca una regia sulle esportazioni proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-11-23T11:21:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Robot in classe, il confine da difendere nella relazione educativa",
-    "url": "https://www.agendadigitale.eu/scuola-digitale/robot-in-classe-il-confine-da-difendere-nella-relazione-educativa/",
-    "summary": "Robot e assistenti vocali portano l’intelligenza artificiale nello spazio fisico della scuola. Le possibilità di apprendimento diventano più concrete e accessibili, mentre crescono i rischi di sorveglianza e di fiducia eccessiva nelle macchine. Progettazione didattica e supervisione dei docenti restano decisive L'articolo Robot in classe, il confine da difendere nella relazione educativa proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-11-23T11:14:02+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Meta Muse can do your Black Friday shopping at Walmart",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
-    "summary": "Walmart will now let Meta's Muse shop on your behalf, allowing the AI agent to find and purchase Black Friday deals via Walmart's Sparky AI assistant. The retail giant is rolling out a live implementation of the Agent Gateway it announced last month, which helps AI agents find relevant products for you without sharing your […]",
-    "source": "The Verge AI",
-    "date": "2026-11-23T06:00:00-05:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "States Sue SpaceX Over Grok Deepfakes",
-    "url": "https://www.wired.com/story/states-sue-spacex-over-grok-deepfakes/",
-    "summary": "The attorneys general of Oregon and Virginia are suing several of Elon Musk’s companies, alleging they implemented weak safeguards against sexualized imagery of real people, including children.",
-    "source": "Wired",
-    "date": "2026-11-23T11:00:00+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-    "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-    "summary": "Three significant backers share what gave them conviction to bet billions on Anthropic.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T01:25:53+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "How to build and maintain an agentic evaluation",
-    "url": "https://huggingface.co/blog/agentic-evals",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-11-23T00:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "We haven’t seen the last of the major tech outages",
-    "url": "https://www.theverge.com/tech/1039851/major-tech-outages",
-    "summary": "Over the last week or so, we have seen a nationwide FAA ground stop, a multi-day Outlook outage that brought entire companies to a standstill, and a banking outage at JPMorgan Chase. But the consensus is that there are more to come. Director of National Intelligence Jay Clayton told CNN: \"The American people should be […]",
-    "source": "The Verge AI",
-    "date": "2026-11-22T17:48:02-05:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-    "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-    "summary": "To establish a speed limit on AI development, you need to agree on how to measure speed.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-22T21:14:07+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Why data centers are at the center of the Big Tech backlash",
-    "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-    "summary": "Journalist Paris Marx unpacks his new book \"Hyperscale.\"",
-    "source": "TechCrunch AI",
-    "date": "2026-11-22T18:08:43+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
-  },
-  {
-    "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-    "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-    "summary": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music. Reddit user ShweetsStuff discovered the songs used during a Grand Theft Auto-themed section. They found several audio files with Suno metadata that pointed back to […]",
-    "source": "The Verge AI",
-    "date": "2026-11-22T12:25:20-05:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-23"
   }
 ]
