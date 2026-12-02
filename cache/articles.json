@@ -1,5 +1,135 @@
 [
   {
+    "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+    "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+    "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search […]",
+    "source": "The Verge AI",
+    "date": "2026-12-02T07:27:57-05:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-02"
+  },
+  {
+    "title": "L’AI agentica gira in locale, la nostra prova di Unsloth Desktop",
+    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/lai-agentica-gira-in-locale-la-nostra-prova-di-unsloth-desktop/",
+    "summary": "Unsloth Desktop esegue modelli aperti in locale e permette di affidare loro operazioni nel browser e sul desktop. Nella prova con Gemma 4 E4B, una delle applicazioni più concrete è la compilazione di moduli online a partire da dati locali, anche quando il software è privo di API L'articolo L’AI agentica gira in locale, la nostra prova di Unsloth Desktop proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-02T12:21:00+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-02"
+  },
+  {
+    "title": "Billionaire Premji Pumps $1.5 Billion into Venture Firm to Back AI, Hardware",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/billionaire-premji-pumps-1-5-billion-into-venture-firm-to-back-ai-hardware",
+    "summary": "India’s ninth-richest person, Azim Premji, has channeled $1.5 billion through his endowment into venture capital firm Premji Invest for its fifth fund, which will back artificial intelligence and hardware companies.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-02T12:00:09+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-02"
+  },
+  {
+    "title": "Will Congress hunt Jensen Huang for sport?",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+    "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of […]",
+    "source": "The Verge AI",
+    "date": "2026-12-02T07:00:00-05:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-02"
+  },
+  {
+    "title": "AI Shows More Signs of Upending Banks’ Back Offices in Places Like India",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/ai-shows-more-signs-of-upending-banks-back-offices-in-places-like-india",
+    "summary": "Eager to validate their AI investments, banks are slashing costs of support staff in places like India.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-02T11:30:01+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-02"
+  },
+  {
+    "title": "Bitcoin Swings Around $60,000 as AI Trade Falters",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/bitcoin-swings-around-60-000-as-ai-trade-falters",
+    "summary": "Bitcoin oscillated around the $60,000 mark, struggling to keep a firm grip on the key price threshold as faltering investor sentiment around the artificial intelligence boom shook risk assets.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-02T11:03:10+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-02"
+  },
+  {
+    "title": "Come calcola un computer quantistico, dal qubit alla misura",
+    "url": "https://www.agendadigitale.eu/quantum-computing/come-calcola-un-computer-quantistico-dal-qubit-alla-misura/",
+    "summary": "In un circuito quantistico, misurare un qubit tra due operazioni può trasformare un esito certo in due esiti ugualmente probabili. La differenza dipende dall’interferenza. Quando il circuito agisce su due qubit, può anche creare entanglement, uno stato comune che lega i risultati delle loro misure L'articolo Come calcola un computer quantistico, dal qubit alla misura proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-02T10:35:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-02"
+  },
+  {
+    "title": "Oltre i cookie, la privacy alla prova del tracciamento invisibile",
+    "url": "https://www.agendadigitale.eu/sicurezza/privacy/oltre-i-cookie-la-privacy-alla-prova-del-tracciamento-invisibile/",
+    "summary": "Dai cookie al fingerprinting, le tecnologie di tracciamento digitale diventano sempre più sofisticate. GDPR, direttiva ePrivacy, AI Act e provvedimenti del Garante delineano un sistema di tutele incentrato sul consenso e sul controllo dei dati personali L'articolo Oltre i cookie, la privacy alla prova del tracciamento invisibile proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-02T09:59:00+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-02"
+  },
+  {
+    "title": "Imparare con l’AI senza delegare il pensiero: la sfida per le aziende",
+    "url": "https://www.agendadigitale.eu/cultura-digitale/competenze-digitali/imparare-con-lai-senza-delegare-il-pensiero-la-sfida-per-le-aziende/",
+    "summary": "L’intelligenza artificiale accelera le attività cognitive, ma non garantisce lo sviluppo di competenze. Per le organizzazioni diventa centrale coltivare la learning agility nel lavoro quotidiano, creando occasioni di sperimentazione, confronto e verifica e scegliendo quando l’AI debba sostituire un’attività o sostenere l’apprendimento delle persone L'articolo Imparare con l’AI senza delegare il pensiero: la sfida per le aziende proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-02T09:25:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-02"
+  },
+  {
+    "title": "Five Takeaways From Huang’s 11-Hour Questioning in Washington",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/five-takeaways-from-huang-s-11-hour-questioning-in-washington",
+    "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang fielded questions over 11 hours from US Congress members about his affair with an alleged Chinese spy and the diversion of coveted AI chips to China. The controversy has sparked geopolitical concerns and roiled global markets.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-02T07:58:33+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-02"
+  },
+  {
+    "title": "Stocks Falter Following Huang Testimony",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-02/stocks-falter-following-huang-testimony-video",
+    "summary": "A global stock rally fueled by renewed enthusiasm for the artificial intelligence trade began to falter after US lawmakers’ comments about Nvidia CEO Jensen Huang cast doubt on the sector’s recovery. Bloomberg's Anthony Stephens has the details. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-02T07:51:55+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-02"
+  },
+  {
+    "title": "Huang Says Nvidia Chips Diverted to China, Reversing Denials",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
+    "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang acknowledged under oath that his company’s highly prized AI chips were diverted into China, effectively reversing years of denials that such breaches had occurred.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-02T03:57:49+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-02"
+  },
+  {
+    "title": "DOJ Sent Nvidia Subpoenas for Help in Chip Smuggling Probes",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes",
+    "summary": "US authorities are ramping up scrutiny of potential smuggling of advanced computer chips to China, including sending subpoenas to Nvidia Corp. in recent weeks for help with ongoing criminal investigations, according to people familiar with the matter.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-02T01:58:59+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-02"
+  },
+  {
     "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
     "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
@@ -1926,76 +2056,6 @@
     "source": "The Verge AI",
     "date": "2026-11-25T08:00:00-05:00",
     "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-25"
-  },
-  {
-    "title": "Supercomputer, la corsa alle prestazioni cambia con le fabbriche dell’AI",
-    "url": "https://www.agendadigitale.eu/mercati-digitali/supercomputer-la-corsa-alle-prestazioni-cambia-con-le-fabbriche-dellai/",
-    "summary": "Alla SC26 di Chicago la Top 10 dei supercomputer resta identica a giugno e gli ingressi nella TOP500 scendono a 27, il minimo storico. Le prestazioni complessive crescono ancora, mentre le fabbriche dell’AI attirano capacità di calcolo e NVIDIA rilancia sulle simulazioni scientifiche con Rubin HPC L'articolo Supercomputer, la corsa alle prestazioni cambia con le fabbriche dell’AI proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-11-25T12:10:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-25"
-  },
-  {
-    "title": "Che cos’è l’entanglement quantistico e quale ruolo ha lo spin",
-    "url": "https://www.agendadigitale.eu/quantum-computing/che-cose-lentanglement-quantistico-e-quale-ruolo-ha-lo-spin/",
-    "summary": "Il Nobel per la fisica del 2022 ha premiato esperimenti sulle correlazioni quantistiche. Per comprenderne il significato bisogna partire dallo spin, seguire il confronto tra misure su particelle entangled e arrivare alle disuguaglianze di Bell, che distinguono alcune previsioni quantistiche dai modelli locali L'articolo Che cos’è l’entanglement quantistico e quale ruolo ha lo spin proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-11-25T11:58:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-25"
-  },
-  {
-    "title": "Austria's Fastest Growing Company Mulls US Listing, CEO Says",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-25/austria-s-fastest-growing-company-mulls-us-listing-video",
-    "summary": "Austrian circuit-board maker AT&S is weighing re-listing in the US or Asia, its CEO Michael Mertin tells Bloomberg TV's Anna Edwards and Guy Johnson on \"The Opening Trade.\" The company, which supplies parts to AI chips used in data centers, has seen its stock soar this year. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-25T11:32:35+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-25"
-  },
-  {
-    "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
-    "url": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
-    "summary": "The “hardest remaining problem in classical physics” gets a boost from terabytes of crowdsourced data and new ways of using machine learning and AI.",
-    "source": "Wired",
-    "date": "2026-11-25T11:30:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-25"
-  },
-  {
-    "title": "Anthropic Expands in Zurich to Tap City’s AI Talent Pool",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-25/anthropic-expands-in-zurich-moving-to-tap-city-s-ai-talent-pool",
-    "summary": "Anthropic PBC is moving into a bigger office in Zurich, as the Claude chatbot maker seeks to tap into the city’s talent pool in AI research and proximity to some of the biggest healthcare companies.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-25T11:25:14+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-25"
-  },
-  {
-    "title": "An Indic Voice Agent with CUGA",
-    "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-11-25T10:22:09+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-25"
-  },
-  {
-    "title": "Not Just Nvidia: Inside Team Trump’s Takeover of Intel",
-    "url": "https://www.wired.com/story/inside-trumps-demands-to-another-chips-ceo/",
-    "summary": "Donald Trump’s dealings with Intel reveal yet another government-led pressure campaign involving a private company, court documents show.",
-    "source": "Wired",
-    "date": "2026-11-25T10:00:00+00:00",
-    "category": "policy_regulation",
     "_slot": "afternoon",
     "_slot_date": "2026-11-25"
   }
