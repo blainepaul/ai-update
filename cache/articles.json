@@ -1,5 +1,315 @@
 [
   {
+    "title": "Odd Lots: Ezra Klein on the Greek Tragedy at the Heart of Anthropic",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/odd-lots-ezra-klein-on-the-greek-tragedy-at-the-heart-of-anthropic",
+    "summary": "Why are the companies most worried about AI safety racing to build even more intelligent models?\n\nEzra Klein, New York Times columnist and host of the Ezra Klein Show, joins Joe Weisenthal and Tracy Alloway on the Odd Lots podcast to discuss AI regulation and why he thinks Anthropic resembles a Greek tragedy. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-03T16:41:50+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03T16:40:08+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+    "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03T16:27:49+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Warren, Huang Spar Over Past Comments",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/warren-and-huang-spar-over-past-comments-video",
+    "summary": "Nvidia CEO Jensen Huang testifies before the Senate Banking Committee. Senator Elizabeth Warren (D-MA) says Jensen Huang has repeatedly lied to the American people. “Nvidia’s actions represent and ongoing threat to the United States,” Warren stated. “We will put a stop to it.”\n\nWarren said Huang appears to have lied to the public and to the government. “You obviously don’t care about protecting the safety and security of the American people,” she charges, and says he should be prosecuted if his ",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-03T16:10:10+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+    "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C.  Kelleher, senior director and global head of business […]",
+    "source": "NVIDIA Blog",
+    "date": "2026-12-03T16:00:33+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "AI Safety Has a Lot to Learn From Aviation",
+    "url": "https://spectrum.ieee.org/ai-safety-aviation-lessons",
+    "summary": "In a post on X (formerly Twitter) on 1 October, AI pioneer Andrej Karpathy listed “thoughts, tips and tricks” for “trying to understand the outputs of language models.” Among the tricks, Karpathy said he told large language models (LLMs) he was working with to answer prompts using a constrained form of English called ASD-STE100 . ASD-STE100 is a version of Simplified Technical English, a specialized language that didn’t originate in an AI lab: It was created to keep air travel safe. It was devel",
+    "source": "IEEE Spectrum AI",
+    "date": "2026-12-03T16:00:02+00:00",
+    "category": "ethics_safety",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "summary": "",
+    "source": "HuggingFace Blog",
+    "date": "2026-12-03T15:55:32+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "MiniMax Unveils New AI Model Built to Run on Chinese Chips",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
+    "summary": "MiniMax Group Inc. launched its latest foundation model, marking the first major upgrade from a Chinese lab since the US slapped new curbs on the country’s access to cutting-edge AI accelerators.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-03T15:52:13+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Quantum Concerns Rattle Crypto, Prompt Call to Overhaul Encryption",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/quantum-concerns-prompt-call-to-overhaul-encryption-video",
+    "summary": "Bitcoin plunged to a two-year low after an urgent US government warning over digital security, making the cryptocurrency an early gauge of Wall Street’s anxiety that advances in artificial intelligence could undermine the technology that secures everything from global banking to online commerce.\nPeter Elstrom, Executive Editor with Bloomberg News, and Tom MacKenzie, host of Bloomberg Tech Europe, discuss AI risks battering the crypto and tech trade as Nvidia's Jensen Huang returns to Capitol Hil",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-03T15:50:11+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+    "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+    "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03T15:48:02+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Meta Considers Phone-Like Device in Hardware ‘Constellation’ Built Around Muse",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse",
+    "summary": "Meta Platforms Inc. is open to developing a smartphone-like device and is reviving previously shelved hardware projects as part of an overhaul centered on the Muse artificial intelligence agent.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-03T15:33:31+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Sen. Scott: ‘Our National Security Was Jeopardized’",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/sen-scott-our-national-security-was-jeopardized-video",
+    "summary": "Senator Tim Scott, a Republican from South Carolina and chairman of the Senate Banking Committee, delivers his opening statement Thursday at a hearing with Nvidia Chief Executive Officer Jensen Huang. Scott said, “profit will never come before patriotism and following the law has never been, nor will it ever be, optional. It is required.” (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-03T15:29:53+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "DeepSeek May Limit Open-Source Releases Citing Safety Issues",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
+    "summary": "DeepSeek said it may no longer make all of its models open source, citing safety concerns including cyberattacks.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-03T15:29:15+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Nscale Pushes Planned IPO to 2027, Piling Pressure on Finances",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances",
+    "summary": "Nscale Plc has pushed its initial public offering until next year, adding pressure on the British neocloud to secure financing to meet commitments to data center customers, including Anthropic PBC and Microsoft Corp.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-03T15:21:03+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Dew’s new web browser is an Arc alternative with AI agents",
+    "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+    "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03T15:17:42+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+    "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+    "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk. The joint […]",
+    "source": "The Verge AI",
+    "date": "2026-12-03T10:16:24-05:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Nvidia’s Conciliatory Shift Follows Year of Megaspeed Deflection",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-conciliatory-shift-follows-year-of-megaspeed-deflection",
+    "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang said he wants “to get to the bottom” of chip smuggling reports regarding Megaspeed International Pte, a customer that’s been under US investigation since 2024 over its suspected involvement in diversion of Nvidia hardware to China.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-03T15:16:05+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Bank of America CEO Moynihan on Buffett's Legacy, AI Safety",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/bofa-ceo-moynihan-on-buffett-s-legacy-ai-safety-video",
+    "summary": "Bank of America Chairman and CEO Brian Moynihan reflects on Warren Buffett's legacy. Speaking with David Westin on \"Bloomberg Open Interest,\" Moynihan also comments on encryption and AI safety. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-03T15:15:45+00:00",
+    "category": "ethics_safety",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "AI Risks Unite Tech Giants on Encryption Overhaul",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/ai-risks-unite-tech-giants-on-encryption-overhaul-video",
+    "summary": "Major technology companies backed a call by the US government to overhaul how encryption works due to rapidly evolving threats from artificial intelligence. Michael Shepard reports on Bloomberg Television. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-03T15:08:33+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Nvidia-Backed Baseten Raises $3 Billion to Help Firms Run AI",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai",
+    "summary": "Artificial intelligence startup Baseten has raised $3 billion in fresh capital at roughly double its prior valuation, the latest sign of surging demand for infrastructure services that help businesses run AI models. The financing, set to be announced Thursday, was split across two tranches — one that values the startup at $26 billion and the other at a $30 billion valuation. Sands Capital and Altimeter Capital Management co-led the round, with participation from other investors, including Nvidia",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-03T15:00:23+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "The head of Zocdoc is preparing for a world without websites",
+    "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+    "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a […]",
+    "source": "The Verge AI",
+    "date": "2026-12-03T10:00:00-05:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Oltre l’hype, cosa può fare oggi il Quantum Machine Learning per i modelli predittivi",
+    "url": "https://www.agendadigitale.eu/quantum-computing/cosa-puo-fare-il-quantum-machine-learning-per-i-modelli-predittivi/",
+    "summary": "Il QML esplora nuovi modi per analizzare dati complessi e migliorare le previsioni. Il confronto con reti classiche e AI generativa passa attraverso l'analisi comparata di costi e qualità dei risultati. Le evidenze disponibili aiutano a distinguere i vantaggi dimostrati dalle prospettive reali per le aziende L'articolo Oltre l’hype, cosa può fare oggi il Quantum Machine Learning per i modelli predittivi proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-03T14:59:12+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+    "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+    "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03T14:20:33+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+    "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+    "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+    "source": "Wired",
+    "date": "2026-12-03T14:00:00+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "source": "OpenAI Blog",
+    "date": "2026-12-03T14:00:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "AI nel coaching, ecco tutte le applicazioni",
+    "url": "https://www.agendadigitale.eu/people-and-change/ai-nel-coaching-ecco-tutte-le-applicazioni/",
+    "summary": "I coach usano l’intelligenza artificiale per preparare materiali, trovare domande per il cliente e accompagnarne la riflessione tra gli incontri. Nella rilevazione di ICF Italia l’analisi resta più marginale, mentre tra le esigenze espresse emergono la formazione tecnica e la disponibilità di linee guida etiche L'articolo AI nel coaching, ecco tutte le applicazioni proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-03T13:30:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Introducing Mistral Crash Dynamics.",
+    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+    "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+    "source": "Mistral AI Blog",
+    "date": "2026-12-03T12:00:09+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+    "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+    "summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
+    "source": "Wired",
+    "date": "2026-12-03T12:00:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+    "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]",
+    "source": "The Verge AI",
+    "date": "2026-12-03T05:28:30-05:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+    "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+    "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
+    "source": "Wired",
+    "date": "2026-12-03T10:00:00+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Anthropic, Apple Join Call to Overhaul Encryption on AI Risk",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat",
+    "summary": "Anthropic PBC, Apple Inc. and other major technology companies backed calls by the US government to overhaul how encryption works due to rapidly evolving threats from artificial intelligence, sending shares in major cybersecurity firms soaring on Thursday.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-03T08:20:24+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-03"
+  },
+  {
     "title": "Tumori, la radioterapia si adatta al paziente: il ruolo dell’AI",
     "url": "https://www.agendadigitale.eu/sanita/tumori-la-radioterapia-si-adatta-al-paziente-il-ruolo-dellai/",
     "summary": "Le condizioni anatomiche del paziente possono cambiare da una seduta all’altra. La radioterapia adattiva online usa immagini, intelligenza artificiale e calcolo della dose per valutare e, quando necessario, aggiornare il piano di trattamento, sotto il controllo di radioncologo, fisico medico e tecnico di radiologia L'articolo Tumori, la radioterapia si adatta al paziente: il ruolo dell’AI proviene da Agenda Digitale .",
@@ -2178,115 +2488,5 @@
     "category": "other",
     "_slot": "afternoon",
     "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "SAP Weighs Cutting at Least 10,000 Positions in AI Restructuring",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-26/sap-weighs-cutting-at-least-10-000-positions-in-ai-restructuring",
-    "summary": "SAP SE is preparing a plan to eliminate at least 10,000 positions to transform its software business for the artificial intelligence era, according to people familiar with the matter.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-26T16:15:48+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-26"
-  },
-  {
-    "title": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-    "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-26T16:00:00+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-26"
-  },
-  {
-    "title": "Il Codice dell’amministrazione digitale ai aggiorna, ma l’IA resta fuori",
-    "url": "https://www.agendadigitale.eu/documenti/il-codice-dellamministrazione-digitale-ai-aggiorna-ma-lia-resta-fuori/",
-    "summary": "Lo schema approvato in via preliminare dal Consiglio dei ministri apre a un uso più ampio della firma elettronica avanzata e introduce il sigillo qualificato per i documenti della PA a determinate condizioni. Restano aperti il riordino delle norme e il raccordo con la disciplina sull’intelligenza artificiale L'articolo Il Codice dell’amministrazione digitale ai aggiorna, ma l’IA resta fuori proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-11-26T16:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-26"
-  },
-  {
-    "title": "AI nelle imprese: il debito di conoscenza che i bilanci non misurano",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/ai-nelle-imprese-il-debito-di-conoscenza-che-i-bilanci-non-misurano/",
-    "summary": "L’intelligenza artificiale permette alle imprese di accelerare i processi e ridurre alcune attività operative ma può anche restringere le occasioni in cui i lavoratori giovani maturano esperienza. Tra studi sul mercato del lavoro, casi aziendali e scelte di governance emerge una sfida: conservare le competenze necessarie a generare valore nel tempo L'articolo AI nelle imprese: il debito di conoscenza che i bilanci non misurano proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-11-26T12:47:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-26"
-  },
-  {
-    "title": "Here’s Everything You Can Do With With the New Gemini AI on Android Auto",
-    "url": "https://www.wired.com/story/heres-everything-you-can-do-with-with-the-new-gemini-ai-on-android-auto/",
-    "summary": "Android Auto is now smarter than before, thanks to the addition of Gemini. You can navigate more easily and even bounce ideas off of it along the way.",
-    "source": "Wired",
-    "date": "2026-11-26T12:00:00+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-26"
-  },
-  {
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-11-26T11:37:17+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-26"
-  },
-  {
-    "title": "Crypto agility in azienda: come preparare i sistemi IT al post-quantum",
-    "url": "https://www.agendadigitale.eu/quantum-computing/crypto-agility-in-azienda-come-preparare-i-sistemi-it-al-post-quantum/",
-    "summary": "I dati aziendali cifrati oggi possono essere raccolti e conservati in vista di futuri tentativi di decifrazione. Per ridurre l’esposizione, i responsabili IT possono partire dall’inventario di chiavi e certificati, dare priorità ai dati più longevi e progettare sistemi in cui sostituire gli algoritmi senza riscrivere le applicazioni L'articolo Crypto agility in azienda: come preparare i sistemi IT al post-quantum proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-11-26T11:30:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-26"
-  },
-  {
-    "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-    "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-    "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - […]",
-    "source": "The Verge AI",
-    "date": "2026-11-26T04:54:40-05:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-26"
-  },
-  {
-    "title": "Marc Levinson on How UPS Created Modern Logistics",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-26/marc-levinson-on-how-ups-created-modern-logistics-video",
-    "summary": "UPS was founded nearly a century ago in the basement of a Seattle saloon by James E. Casey and his business partner Claude Ryan. It is now hard to imagine modern, globalized life, and the logistics required to prop it up, without the innovations Casey and his partners at UPS cooked up during the company's early decades. Marc Levinson has just written a biography of Casey and the company he founded — UPS Man: James E. Casey and the Creation of Modern Logistics — which was a lot harder to do than ",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-26T09:12:58+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-26"
-  },
-  {
-    "title": "AI Trade Rebounds in Late Buying Ahead of US Holiday",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-26/ai-trade-rebounds-in-late-buying-ahead-of-us-holiday-video",
-    "summary": "Stocks rose alongside US equity-index futures as investors returned to the artificial intelligence trade in the runup to the Thanksgiving holiday after a week of whipsawing. Bloomberg's Neil Campling has more. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-26T08:02:43+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-26"
-  },
-  {
-    "title": "Banks Risk Outages as They Contend With AI Threats",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-26/banks-risk-outages-as-they-contend-with-ai-threats-video",
-    "summary": "The risk of cyberattacks is forcing banks to contend with a growing number of technical hiccups as they race to adapt aging infrastructure and find vulnerabilities before they’re exploited. Artificial intelligence is advancing so fast that IT teams patch first and ask questions later, which can risk outages. Speaking to Bloomberg last week, Citigroup Inc. Chief Executive Officer Jane Fraser warned of a “tsunami” of patches. Bella Farr reports. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-26T07:18:36+00:00",
-    "category": "ethics_safety",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-26"
   }
 ]
