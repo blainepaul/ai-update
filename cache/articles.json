@@ -1,5 +1,435 @@
 [
   {
+    "title": "Vendite B2B, così la tecnologia cambia processi e lavoro",
+    "url": "https://www.agendadigitale.eu/documenti/vendite-b2b-cosi-la-tecnologia-cambia-processi-e-lavoro/",
+    "summary": "Nelle vendite B2B, tecnologia e intelligenza artificiale non sono destinate a sostituire il venditore ma a valorizzarne il ruolo. Dalla gestione della conoscenza alla configurazione delle offerte, fino al monitoraggio delle performance, ecco come cambia il processo commerciale quando la tecnologia libera tempo e competenze da dedicare al cliente L'articolo Vendite B2B, così la tecnologia cambia processi e lavoro proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-04T14:22:28+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company. Yet in my professional experience, they’ve paid the same amount of attention to security issues with ",
+    "source": "IEEE Spectrum AI",
+    "date": "2026-12-04T14:00:01+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "DoorDash systems were hacked using ‘automated AI tools’",
+    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+    "source": "The Verge AI",
+    "date": "2026-12-04T08:57:34-05:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Dan Ives Says a ‘Damaged’ Jensen Huang Is Still Irreplaceable",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-04/dan-ives-says-damaged-jensen-huang-still-irreplaceable-video",
+    "summary": "Dan Ives, partner at Yorkville Ives & Co., examines Nvidia CEO Jensen Huang’s Senate testimony, potential consequences for the company, and Huang’s relationship with President Donald Trump. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-04T13:09:14+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-04T13:00:00+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Amundi’s Mortier Says ‘Europe Is Not Dead’ for AI Investors",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/amundi-s-mortier-says-europe-is-not-dead-for-ai-investors",
+    "summary": "Europe is capable of harnessing artificial intelligence to its advantage and shouldn’t be written off, according to Vincent Mortier, chief investment officer at Amundi SA.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-04T12:52:02+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Stocks Fall After OpenAI Slowdown Report; Huang's Bruising Testimony; Jobs Report",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-brief-12-04-2026-video",
+    "summary": "US equity futures fall after a report that OpenAI is falling short of revenue goals, while the crypto selloff deepens over AI and quantum computing risks.  Nvidia CEO Jensen Huang's testimony on Capitol Hill reveals  bipartisan frustration over the company's security practices. Ali El Kaafarani, founder and CEO of PQShield joins \"Bloomberg Brief\" to discuss the crypto selloff. Veronica Clark of Citi looks ahead to the payrolls report. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-04T12:46:14+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "AI Encryption Threats Spark Crypto Rout",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-04/ai-encryption-threats-spark-crypto-rout-video",
+    "summary": "Bitcoin has extended its sharp decline as fears over the threat posed by advances in artificial intelligence and quantum computing to digital asset security intensified a broader cryptocurrency rout. Bloomberg crypto reporter Emily Nicolle and Bloomberg Opinion tech columnist Parmy Olson joined \"The Pulse with Francine Lacqua\" to discuss the impact.  (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-04T12:39:43+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "King Charles Gathers Nvidia, Anthropic in Push for AI Guardrails",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/king-charles-gathers-nvidia-anthropic-in-push-for-ai-guardrails",
+    "summary": "King Charles III is gathering executives from leading artificial intelligence firms as part of an initiative to hold tech giants accountable for the AI’s more dystopian potentials.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-04T12:31:40+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Nvidia’s Jensen Huang Ripped by Congress on Chip Smuggling, Extramarital Affairs",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/nvidia-s-jensen-huang-ripped-by-congress-on-chip-smuggling-extramarital-affairs",
+    "summary": "The Nvidia CEO was rebuked by lawmakers over chip smuggling and his extramarital affairs",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-04T12:02:01+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+    "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+    "source": "The Verge AI",
+    "date": "2026-12-04T07:00:00-05:00",
+    "category": "creativity",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "OpenAI Revenue Slowdown Report Sparks Global AI Slump",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-04/openai-revenue-slowdown-report-sparks-global-ai-slump-video",
+    "summary": "OpenAI’s growth has stalled since the end of the third quarter, according to a Wall Street Journal report, with the company trailing a revenue goal set for the final quarter. The report is helping to fuel a global selloff in artificial intelligence stocks. Matt Bloxham of Bloomberg Intelligence has more. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-04T11:43:16+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Apple, Google, DeepSeek Warn of Encryption Risks From AI Discoveries",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/apple-google-deepseek-warn-of-encryption-risks-from-ai-discoveries",
+    "summary": "The assumption is that AI models could poke holes in the methods used to shield communications and sensitive financial information from prying eyes.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-04T11:31:46+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Crittografia post-quantum: priorità per la sicurezza dell’Italia",
+    "url": "https://www.agendadigitale.eu/sicurezza/crittografia-post-quantum-priorita-per-la-sicurezza-dellitalia/",
+    "summary": "L’intelligenza artificiale rende più urgente l'evoluzione della crittografia. La transizione post-quantistica richiede inventari, investimenti e capacità di aggiornare gli algoritmi: ecco le implicazioni per la sicurezza nazionale e le tappe della roadmap ACN L'articolo Crittografia post-quantum: priorità per la sicurezza dell’Italia proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-04T10:40:16+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Autonomia degli agenti IA: sei criteri per delegare e controllare",
+    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/autonomia-degli-agenti-ia-sei-criteri-per-delegare-e-controllare/",
+    "summary": "Gli agenti IA passano dal suggerire all’agire, mettendo le organizzazioni davanti a una scelta: quanta autonomia concedere e come controllarla. Velocità, scala e responsabilità impongono limiti progettati in anticipo; sei criteri e una matrice aiutano a graduare la delega nei team composti da persone e sistemi artificiali L'articolo Autonomia degli agenti IA: sei criteri per delegare e controllare proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-04T10:37:31+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Cybersecurity Faces Cryptography Cracks: Market Snapshot",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-04/cybersecurity-faces-cryptography-cracks-market-snapshot-video",
+    "summary": "Artificial intelligence is exposing cybersecurity flaws at an unprecedented pace, but that same power is creating new risks.\nAs AI models become more capable of finding vulnerabilities, the cryptographic foundations protecting everything from cryptocurrencies to digital wallets are coming under greater scrutiny. 'Bloomberg’s The Opening Trade' spoke to tech leaders and industry experts about how AI is reshaping the global approach to cybersecurity. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-04T10:18:03+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Here’s how AI is hijacking the drug industry from the inside",
+    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+    "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+    "source": "MIT Tech Review",
+    "date": "2026-12-04T10:00:00+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
+    "url": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
+    "summary": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.",
+    "source": "Wired",
+    "date": "2026-12-04T10:00:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Emerging-Market Assets Slide on AI Doubts Before US Jobs Data",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data",
+    "summary": "Developing-nation stocks and currencies fell as fresh doubts about the artificial intelligence trade weighed on risk sentiment, while investors awaited US jobs data for clues on the Federal Reserve’s interest-rate path.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-04T06:10:12+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+    "summary": "OpenAI is trailing a revenue goal set for the final quarter, the Wall Street Journal reported, sparking a global slump in artificial intelligence stocks on concern the technology’s payoff may prove disappointing.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-04T04:12:01+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-04T00:35:52+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-04T00:14:12+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://huggingface.co/blog/qwen4",
+    "summary": "",
+    "source": "HuggingFace Blog",
+    "date": "2026-12-04T00:00:00+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+    "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
+    "source": "NVIDIA Blog",
+    "date": "2026-12-03T23:53:06+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+    "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+    "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
+    "source": "NVIDIA Blog",
+    "date": "2026-12-03T23:41:53+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Anthropic IPO Gave $1 Billion Income Tax Boost to California",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-ipo-delivers-1-billion-income-tax-boost-to-california",
+    "summary": "Anthropic PBC’s stock market debut gave California’s tax coffers a $1 billion boost.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-03T23:22:19+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Silicon Valley, is this your king?",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
+    "source": "The Verge AI",
+    "date": "2026-12-03T18:15:00-05:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Rumors of the encryption AI apocalypse keep coming",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
+    "source": "The Verge AI",
+    "date": "2026-12-03T17:59:14-05:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03T22:22:38+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Jensen Huang’s Story Keeps Changing",
+    "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+    "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+    "source": "Wired",
+    "date": "2026-12-03T22:13:08+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
+    "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+    "summary": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA.",
+    "source": "Wired",
+    "date": "2026-12-03T21:35:43+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
+    "source": "The Verge AI",
+    "date": "2026-12-03T15:22:46-05:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03T19:59:55+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03T19:52:11+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+    "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+    "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer […]",
+    "source": "The Verge AI",
+    "date": "2026-12-03T13:00:00-05:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "summary": "Mid-conversation instruction and tool changes preview",
+    "source": "Google AI Blog",
+    "date": "2026-12-03T18:00:00+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+    "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, […]",
+    "source": "NVIDIA Blog",
+    "date": "2026-12-03T17:43:50+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "My AI shopping agent failed me on Black Friday",
+    "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+    "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves […]",
+    "source": "The Verge AI",
+    "date": "2026-12-03T12:42:52-05:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03T17:36:34+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "LinkedIn still has a ton of AI posts",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+    "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on […]",
+    "source": "The Verge AI",
+    "date": "2026-12-03T12:30:05-05:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "The latest AI news we announced in November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+    "source": "Google AI Blog",
+    "date": "2026-12-03T17:00:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+    "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
+    "summary": "arXiv | Apollo Blog | Data | Code This is the second of two posts. The first describes Apollo Research’s vision for RL dynamics. The research agenda and broader judgments about the role of RL dynamics in reducing AI risk are those of the Apollo Research authors and do not necessarily reflect the views of the other authors or their institutions. TL;DR. Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressur",
+    "source": "AI Alignment Forum",
+    "date": "2026-12-03T16:57:23+00:00",
+    "category": "ethics_safety",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
+    "title": "Toward a science of RL dynamics",
+    "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
+    "summary": "TL;DR . In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety [1] to enable principled mitigations that remain robust for future RL training. [2] This is the first post in a series of two. In our second post ( arXiv ), we describe a specific direction we pursued. Which training pressures cause misaligned traits to change during RL? Are proposed mitigation techniques sufficient to eliminate all of these pressures, and will they remain successful post- RSI ? Ans",
+    "source": "AI Alignment Forum",
+    "date": "2026-12-03T16:46:24+00:00",
+    "category": "ethics_safety",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
+  },
+  {
     "title": "Odd Lots: Ezra Klein on the Greek Tragedy at the Heart of Anthropic",
     "url": "https://www.bloomberg.com/news/videos/2026-12-03/odd-lots-ezra-klein-on-the-greek-tragedy-at-the-heart-of-anthropic",
     "summary": "Why are the companies most worried about AI safety racing to build even more intelligent models?\n\nEzra Klein, New York Times columnist and host of the Ezra Klein Show, joins Joe Weisenthal and Tracy Alloway on the Odd Lots podcast to discuss AI regulation and why he thinks Anthropic resembles a Greek tragedy. (Source: Bloomberg)",
@@ -28,6 +458,16 @@
     "category": "business_investment",
     "_slot": "afternoon",
     "_slot_date": "2026-12-03"
+  },
+  {
+    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+    "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+    "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is […]",
+    "source": "The Verge AI",
+    "date": "2026-12-03T11:24:27-05:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-04"
   },
   {
     "title": "Warren, Huang Spar Over Past Comments",
@@ -2315,176 +2755,6 @@
     "summary": "Fatture, riconciliazioni e controlli formali assorbono tempo che gli studi potrebbero dedicare alla consulenza. L’intelligenza artificiale può ridurre il carico delle attività ripetitive e aiutare le strutture più piccole a seguire più clienti. Il caso dei forfettari mostra dove intervenire L'articolo AI per commercialisti, le soluzioni che cambiano il lavoro in studio proviene da Agenda Digitale .",
     "source": "Agenda Digitale",
     "date": "2026-11-27T15:30:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-    "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-    "summary": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Companies wanted people who knew how to coax the best answers from large language models (LLMs) by carefully wording instructions, supplying examples, and giving the systems personas or other context. Dinesh Rai Employer: Boston Children’s Hospital Occ",
-    "source": "IEEE Spectrum AI",
-    "date": "2026-11-27T14:00:01+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-    "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-    "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
-    "source": "The Verge AI",
-    "date": "2026-11-27T09:00:00-05:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "Giocattoli con chatbot vietati a New York: cosa accade in Europa",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/etica-regole-societa/giocattoli-con-chatbot-vietati-a-new-york-cosa-accade-in-europa/",
-    "summary": "New York ha vietato per cinque anni i giocattoli con chatbot connessi a internet, mentre in Europa non è prevista una moratoria analoga. Tra AI Act, regolamento sui giocattoli e test sulle risposte ai bambini, resta aperta la questione delle verifiche prima della vendita L'articolo Giocattoli con chatbot vietati a New York: cosa accade in Europa proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-11-27T12:50:00+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "I don’t expect superposition in transformer MLP neurons",
-    "url": "https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons",
-    "summary": "I currently believe that in a typical (well trained and under-parametrized) transformer model, there is something like superposition-type compression in the residual stream, but not in the MLP neurons. By \"superposition-type compression\", I mean some way of storing extra features using the fact that you can have almost orthogonal directions embedded in . [1] I've included the caveats \"well trained and under-parametrized [2] \" because I'm talking about networks that are at or close to full capaci",
-    "source": "AI Alignment Forum",
-    "date": "2026-11-27T12:44:01+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-video",
-    "summary": "A pair of Chinese firms installed Nvidia Corp.’s powerful Blackwell semiconductors in a Shanghai data center linked to Alice Huang, the woman at the heart of a controversy surrounding the US chipmaker. \nThe gear installed at the Yangtze River Delta Project included a GB300 NVL72 rack, among Nvidia’s most powerful products, according to a serial number specified in documents submitted to Chinese regulators in November. Shanghai Shuoyao offered the hardware as collateral to obtain a 96 million yua",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-27T12:43:02+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "Poland Signs $300 Million Palantir Deal to Use AI in Defense",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense",
-    "summary": "Poland will use artificial intelligence-based software from Palantir Technologies Inc. to analyze battlefield data, bucking a push by some European allies to reduce their reliance on US technology for critical defense capabilities.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-27T12:30:04+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "Blackwell Chips Found at Alice Huang-Linked China Site",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-27/blackwell-chips-found-at-alice-huang-linked-china-site-video",
-    "summary": "A Bloomberg investigation found Chinese firms installed an Nvidia GB300 Blackwell rack at a Shanghai data center linked to Alice Huang, despite US restrictions on the hardware.  (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-27T12:06:34+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "Navi invisibili, come satelliti e AI cambiano la sorveglianza",
-    "url": "https://www.agendadigitale.eu/mercati-digitali/navi-invisibili-come-satelliti-e-ai-cambiano-la-sorveglianza/",
-    "summary": "Le navi che non trasmettono e i segnali di navigazione manipolati mettono alla prova la sicurezza marittima. Satelliti, radar e intelligenza artificiale possono aiutare a rilevare anomalie, ma servono verifiche indipendenti, procedure affidabili e capacità industriali per trasformare i dati in decisioni L'articolo Navi invisibili, come satelliti e AI cambiano la sorveglianza proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-11-27T11:53:57+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "Robot umanoidi, nuova frontiera dell’AI: ecco che sanno fare",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/soluzioni/robot-umanoidi-ai-e-automazione-integrate-le-applicazioni-pratiche/",
-    "summary": "I robot umanoidi combinano intelligenza artificiale e robotica avanzata, migliorando l'interazione con l'ambiente umano. L'adozione di modelli Vision-Language-Action permette loro di imparare e adattarsi autonomamente a vari contesti operativi L'articolo Robot umanoidi, nuova frontiera dell’AI: ecco che sanno fare proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-11-27T11:51:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "AI Data-Center Developer LIAN Picks London for $500 Million IPO",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-27/ai-data-center-developer-lian-picks-london-for-500-million-ipo",
-    "summary": "LIAN Group, a developer of infrastructure for artificial intelligence and computing, has chosen London as the venue for a potential initial public offering next year, in what would be a boost to the city’s lackluster market for new listings.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-27T11:49:21+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "Nvidia Blackwell Tech Used at China Site Tied to Alice Huang",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
-    "summary": "A pair of Chinese firms installed Nvidia Corp.’s powerful Blackwell semiconductors in a Shanghai data center linked to Alice Huang, the woman at the heart of a controversy surrounding the US chipmaker.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-27T11:45:46+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "Nvidia, AI Fears Jolt Markets: Market Snapshot",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-ai-fears-jolt-markets-market-snapshot-video",
-    "summary": "Nvidia reinstated Jensen Huang as CEO, sending tech stocks soaring. But it wasn't enough to quell jitters in the artificial intelligence trade. Bloomberg's \"The Opening Trade\" spoke to global strategists and tech leaders about whether recent volatility signals a new era for AI investment. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-27T08:26:29+00:00",
-    "category": "ethics_safety",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "Stabilizing Forces Make Europe an AI-Storm Shelter: Taking Stock",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-27/stabilizing-forces-make-europe-an-ai-storm-shelter-taking-stock",
-    "summary": "Europe’s appeal has far from dimmed for investors, with its stocks providing shelter from the wild swings driven by the artificial intelligence trade elsewhere.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-27T07:20:55+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "SAP Prepares Plan to Cut at Least 10,000 Positions",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-27/sap-prepares-plan-to-cut-at-least-10-000-positions-video",
-    "summary": "SAP is weighing a plan to eliminate at least 10,000 positions to transform its software business for the artificial intelligence era, according to people familiar with the matter. Bloomberg’s Ruhell Amin reports. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-27T07:01:31+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-    "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-    "summary": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
-    "source": "Wired",
-    "date": "2026-11-27T07:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "url": "https://huggingface.co/blog/video-trainium3",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-11-27T00:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-27"
-  },
-  {
-    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-26T20:03:54+00:00",
     "category": "other",
     "_slot": "afternoon",
     "_slot_date": "2026-11-27"
