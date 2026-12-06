@@ -1,5 +1,145 @@
 [
   {
+    "title": "Apple Discusses AI Agent App Store, Exploring Leather-Like TechWoven Replacement",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+    "summary": "The company discusses building an App Store for AI agents.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-06T15:00:01+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-06"
+  },
+  {
+    "title": "Investors Look Beyond AI Stocks for 2027",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-06/investors-look-beyond-ai-stocks-for-2027-video",
+    "summary": "Bloomberg’s Suzanne Woolley and investor Barry Ritholtz join hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss ways investors can diversify beyond AI stocks, including bonds, precious metals and less prominent semiconductor companies. They also explain why investors should consider rebalancing portfolios after years of strong stock market gains, reassessing retirement accounts and managing risk ahead of 2027. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-06T13:54:06+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-06"
+  },
+  {
+    "title": "China’s Moore Threads Delivers 20,000 GPUs for AI Cluster",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
+    "summary": "Moore Threads Technology Co. said it completed delivery of 20,000 graphics processing units for a single artificial intelligence computing cluster, its largest batch delivery for such a project.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-06T09:41:25+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-06"
+  },
+  {
+    "title": "China Police Find AI Data Issues at Over 60% of Firms Inspected",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected",
+    "summary": "More than 60% of companies inspected by Chinese police had issues with the sourcing, labeling or use of artificial intelligence training data, exposing compliance gaps in the country’s AI industry.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-06T05:35:14+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-06"
+  },
+  {
+    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+    "source": "The Verge AI",
+    "date": "2026-12-05T17:46:47-05:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-06"
+  },
+  {
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-05T20:22:40+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-06"
+  },
+  {
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+    "source": "The Verge AI",
+    "date": "2026-12-05T14:49:32-05:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-06"
+  },
+  {
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-05T18:51:03+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-06"
+  },
+  {
+    "title": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+    "summary": "Anthropic PBC and OpenAI said Saturday they will accelerate their systems’ migration to post-quantum cryptography standards by the end of the first half of 2027 in response to newly discovered vulnerabilities in current internet security standards.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-05T17:38:22+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-06"
+  },
+  {
+    "title": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+    "summary": "The Federal Bureau of Investigation warned that hackers are increasingly using artificial intelligence to conduct cyberattacks against US government agencies and private companies, allowing them to probe computer systems and steal data at speeds that would be difficult for human operators to match.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-05T17:27:40+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-06"
+  },
+  {
+    "title": "What Huang Said Behind Closed Doors, Live at Reagan National Defense Forum",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-05/bloomberg-this-weekend-12-05-2026-video",
+    "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by former US Ambassador to EU Gordon Soldland,  former US Ambassador to NATO Julianne Smith, eBay CEO Jamie Iannone, and Yorkville Ives & Co. Partner & Sr Managing Director Dan Ives. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-05T17:23:31+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-06"
+  },
+  {
+    "title": "Jensen Huang does not recall",
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-05T16:45:11+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-06"
+  },
+  {
+    "title": "Why Growing AI Adoption Raises Alarms About Privacy",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy",
+    "summary": "After a court battle, Alphabet Inc.’s Google won approval in November to pay $10 million for a trove of internal data from bankrupt Spirit Airlines — including employee emails, Microsoft Teams chats and calendars — that the tech giant plans to use to develop products and train AI models.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-05T16:00:00+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-06"
+  },
+  {
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+    "source": "The Verge AI",
+    "date": "2026-12-05T10:00:00-05:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-06"
+  },
+  {
     "title": "Trump Puts Chips at Center of National Security",
     "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-puts-chips-at-center-of-national-security-video",
     "summary": "Joining Bloomberg This Weekend are host David Gura, on site at The Reagan National Defense Forum, and Bloomberg News White House correspondent Jeff Mason to discuss President Donald Trump’s emphasis on semiconductor chips as a national security priority, amid mounting congressional scrutiny of Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick. They join hosts Christina Ruffini and Tim Stenovec to examine Trump’s selection of Mike Waltz as White House press secretary, his efforts to e",
@@ -2948,35 +3088,5 @@
     "category": "business_investment",
     "_slot": "afternoon",
     "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-28T20:45:00+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-29"
-  },
-  {
-    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-    "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
-    "source": "The Verge AI",
-    "date": "2026-11-28T13:54:58-05:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-29"
-  },
-  {
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-28T17:46:47+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-29"
   }
 ]
