@@ -1,5 +1,475 @@
 [
   {
+    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
+    "source": "The Verge AI",
+    "date": "2026-12-07T13:26:12-05:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Billions of AI Junk Bonds on Deck From Applied Digital, TeraWulf",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/billions-of-ai-junk-bonds-on-deck-from-applied-digital-terawulf",
+    "summary": "Data center developers are making a comeback in the junk-bond market, ending a two-month drought in issuance tied to the artificial intelligence infrastructure buildout.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-07T18:11:58+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Meta Brings Muse AI Assistant to the EU, Upping Global Rivalry",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/meta-brings-muse-ai-assistant-to-the-eu-upping-global-rivalry",
+    "summary": "Meta Platforms Inc. is making its artificial intelligence assistant, Muse, available to users in the European Union, extending competition with similar products from OpenAI and Google outside the US.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-07T17:45:02+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "From JPMorgan to LG: Tracking Global Cyberattacks and Outages",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/from-jpmorgan-to-lg-tracking-global-cyberattacks-and-outages",
+    "summary": "In the last quarter of the year, a wave of tech outages and warnings from officials about looming cybersecurity threats has exposed growing concerns that artificial intelligence is creating a crisis unlike any that industry and governments have faced before.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-07T17:34:57+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+    "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+    "summary": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-up turn from cache at sub-millisecond latency.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-07T17:08:31+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Nvidia Hires Russell Reynolds to Find Its First-Ever Chief Compliance Officer",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-hires-russell-reynolds-to-find-its-first-ever-chief-compliance-officer",
+    "summary": "Nvidia Corp. has tapped executive recruitment and leadership advisory firm Russell Reynolds Associates in the hunt for its first-ever chief compliance officer.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-07T17:06:12+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Stocks Slide as Pressure on Nvidia Keeps Mounting",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-07/stocks-slide-as-pressure-on-nvidia-keeps-mounting-video",
+    "summary": "US stocks started the week on a downbeat note as fears of further turmoil around Nvidia Corp. heaped fresh pressure on the artificial intelligence trade.\nPaisley Nardini, Head: Investment Strategy at Tema ETFs, gives her market outlook and discusses Wall Street's new 23-hour trading day. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-07T17:01:37+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+    "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+    "summary": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-07T16:54:18+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs",
+    "summary": "A Nvidia Corp. investor filed a lawsuit claiming that the company’s directors breached their duties by reinstating founder Jensen Huang as chief executive officer despite revelations of his affair with a woman who US officials reportedly suspect of being a Chinese intelligence asset.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-07T16:53:22+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "How Commonwealth Bank of Australia built agentic data lineage",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+    "summary": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-07T16:45:13+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Magic Leap Cuts Jobs as Saudi Bet on Augmented Reality Falters",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/magic-leap-cuts-jobs-as-saudi-bet-on-augmented-reality-falters",
+    "summary": "Magic Leap Inc., an augmented-reality startup that’s raised about $3.5 billion, has cut hundreds of jobs this year while searching for a viable commercial strategy for its technology.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-07T16:38:48+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Crittografia post-quantistica, il CERT-AGID indica la strada alla PA",
+    "url": "https://www.agendadigitale.eu/documenti/crittografia-post-quantistica-il-cert-agid-indica-la-strada-alla-pa/",
+    "summary": "Il CERT-AGID indica nove azioni per preparare la pubblica amministrazione alla crittografia post-quantistica. Dall’inventario dei servizi ai contratti, il percorso coinvolge RTD, fornitori e prestatori fiduciari per proteggere dati, firme digitali e documenti nel tempo L'articolo Crittografia post-quantistica, il CERT-AGID indica la strada alla PA proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-07T16:37:22+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Bitcoin e le altre crypto alla prova dell’AI: che c’è in ballo",
+    "url": "https://www.agendadigitale.eu/cultura-digitale/bitcoin-i-rischi-aperti-dallai-e-i-piani-per-parlarli/",
+    "summary": "Le scoperte riservate di OpenAI e Anthropic accelerano la migrazione della crittografia di Bitcoin e delle altre blockchain. Non c’è prova pubblica di una violazione, ma chiavi esposte, monete dormienti e rischi del consenso richiedono soluzioni diverse L'articolo Bitcoin e le altre crypto alla prova dell’AI: che c’è in ballo proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-07T16:30:07+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+    "summary": "Nvidia Corp., Microsoft Corp. and OpenAI are forming a new consortium focused on ensuring users can exchange data between various artificial intelligence agents, potentially making the technology easier to adopt and manage.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-07T16:30:00+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+    "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+    "summary": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or start a user group in your city.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-07T16:25:10+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+    "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+    "summary": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents into one AWS Quick conversation, using MCP and Amazon Bedrock AgentCore so the right source answers each question without the user naming it.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-07T16:24:34+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+    "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+    "summary": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick: choosing a skill or an agent, capturing the source configuration, remapping knowledge and tools, and evaluating the result.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-07T16:24:27+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+    "summary": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway boundary and block harmful content before it reaches your agent, without adding agent code.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-07T16:22:10+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+    "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+    "summary": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language pipelines.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-07T16:20:50+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+    "summary": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lake with citations, while content stays inside CNX's own environment. See the three decisions that let a second workload reuse the foundation.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-07T16:20:15+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
+    "summary": "Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token, throughput, and cost savings on real-time endpoints.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-07T16:19:03+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+    "summary": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's existing permissions before results are returned, with no data duplication and no new governance model.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-07T16:16:39+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+    "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+    "summary": "AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents. Reinforcement learning raised accuracy from 47.8% to 73.2%, and delegating database tasks cut frontier-model token usage by 75%.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-07T16:15:32+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+    "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+    "summary": "AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coordinated. This post walks through how it works, from the coordinator to deep research, and how we open-sourced it in Strands Agents and AI Functions.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-07T16:13:29+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Foundation first: an agentic approach to foundation model development",
+    "url": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/",
+    "summary": "Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself. Combine an existing model with your data, tools, and guardrails, prove business value quickly, and train a custom model only when your evaluations show the system can't close the gap.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-07T16:12:16+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+    "summary": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas, enforced in IAM and AWS STS.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-07T16:10:22+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T15:47:33+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Artigianato 5.0: il mestiere del fabbro alla prova dell’AI",
+    "url": "https://www.agendadigitale.eu/people-and-change/artigianato-5-0-il-mestiere-del-fabbro-alla-prova-dellai/",
+    "summary": "L’artigianato 5.0 mette alla prova il rapporto tra competenze manuali e intelligenza artificiale. Il mestiere del fabbro mostra come la fabbricazione digitale possa amplificare il sapere artigiano, a condizione che il giudizio umano rimanga centrale L'articolo Artigianato 5.0: il mestiere del fabbro alla prova dell’AI proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-07T14:30:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T14:09:15+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Sovranità digitale, il cloud europeo cresce ma resta in mano agli USA",
+    "url": "https://www.agendadigitale.eu/infrastrutture/sovranita-digitale-il-cloud-europeo-cresce-ma-resta-in-mano-agli-usa/",
+    "summary": "L’Europa affianca alle regole una strategia industriale per cloud e intelligenza artificiale, ma gli investimenti restano concentrati in Nord America e il mercato europeo è dominato dai provider statunitensi. In Italia la spesa cloud cresce, mentre le organizzazioni cercano maggiore autonomia senza rinunciare all’innovazione L'articolo Sovranità digitale, il cloud europeo cresce ma resta in mano agli USA proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-07T14:02:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Cohere updates its open source transcription model, launches a nano version",
+    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T14:00:00+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Crittografia post-quantum: perché le reti della ricerca si preparano ora",
+    "url": "https://www.agendadigitale.eu/quantum-computing/crittografia-post-quantum-perche-le-reti-della-ricerca-si-preparano-ora/",
+    "summary": "L’intelligenza artificiale accelera la scoperta e lo sfruttamento delle vulnerabilità, mentre il calcolo quantistico minaccia la crittografia a chiave pubblica. Per le reti della ricerca la risposta passa dagli algoritmi post-quantum alla capacità di aggiornare i sistemi, secondo il calendario europeo e attraverso la collaborazione scientifica L'articolo Crittografia post-quantum: perché le reti della ricerca si preparano ora proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-07T13:32:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "L’AI progetta proteine e studia le cellule: la sfida delle Big Tech",
+    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/lai-progetta-proteine-e-studia-le-cellule-la-sfida-delle-big-tech/",
+    "summary": "Google DeepMind, OpenAI e Anthropic sviluppano strumenti di AI per prevedere le risposte delle cellule, interpretare il DNA e progettare proteine. Dai test sulle CAR-T ai laboratori automatizzati emergono nuove possibilità per la ricerca biologica, ma i risultati richiedono verifiche indipendenti e ulteriori studi prima di eventuali applicazioni L'articolo L’AI progetta proteine e studia le cellule: la sfida delle Big Tech proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-07T13:21:00+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+    "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
+    "source": "MIT Tech Review",
+    "date": "2026-12-07T13:10:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T13:00:00+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Welcome to the age of AI paranoia",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+    "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't […]",
+    "source": "The Verge AI",
+    "date": "2026-12-07T07:30:00-05:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "How a Secret Longevity Project in Bhutan Fell Apart",
+    "url": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
+    "summary": "The Gelephu Frontier was supposed to be a place where startups could enjoy loose regulations and low taxes to test anti-aging treatments, but it never got off the ground.",
+    "source": "Wired",
+    "date": "2026-12-07T12:00:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+    "source": "MIT Tech Review",
+    "date": "2026-12-07T11:21:08+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "The Potential Case—Sorry, Cases—Against Jensen Huang",
+    "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
+    "summary": "Revelations in the Nvidia CEO’s congressional testimony, combined with a late SEC filing, add up to an incredible amount of legal exposure for Huang. WIRED digs in.",
+    "source": "Wired",
+    "date": "2026-12-07T11:00:00+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Harness Adapters for All, Now!",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "summary": "",
+    "source": "HuggingFace Blog",
+    "date": "2026-12-07T00:00:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Nvidia’s Huang to Confront More Questions as Crisis Worsens",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
+    "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang has tried to contain the crisis engulfing his company since returning to the helm two weeks ago. Instead, it has only worsened.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-06T23:52:29+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-06T21:42:49+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "summary": "This was probably inevitable.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-06T21:03:40+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-06T20:29:22+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Apple could build an App Store for AI agents",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+    "source": "The Verge AI",
+    "date": "2026-12-06T14:11:59-05:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+    "source": "TechCrunch AI",
+    "date": "2026-12-06T16:32:36+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "YouTube is demonetizing AI music",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+    "source": "The Verge AI",
+    "date": "2026-12-06T11:21:15-05:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-07"
+  },
+  {
     "title": "Apple Discusses AI Agent App Store, Exploring Leather-Like TechWoven Replacement",
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
     "summary": "The company discusses building an App Store for AI agents.",
@@ -2638,455 +3108,5 @@
     "category": "policy_regulation",
     "_slot": "morning",
     "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-    "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-    "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
-    "source": "Wired",
-    "date": "2026-11-30T18:02:03+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Nvidia’s Jensen Huang Heads to Washington",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-30/open-interest-11-30-2026-video",
-    "summary": "Get a jump start on the US trading day with Dani Burger on \"Bloomberg Open Interest.\" Jensen Huang heads to Washington for high-stakes hearings as Nvidia hosts its GTC conference. And Nvidia tightens its export controls and national-security compliance as scrutiny grows. Meanwhile, Elon Musk’s empire could get even bigger, with SpaceX and Tesla reportedly closing in on a blockbuster merger. And Black Friday doesn’t disappoint as spending jumps nearly 6%. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T17:55:44+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Amazon desafía a Nvidia con sus chips de inteligencia artificial",
-    "url": "https://www.bloomberg.com/news/features/2026-11-30/amazon-desafia-a-nvidia-con-sus-chips-de-inteligencia-artificial",
-    "summary": "El gigante de la computación en la nube se prepara para vender sus chips a otras empresas, pero primero tendrá que convencerlas de que están a la altura.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T17:24:18+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Core Scientific Gets $1.1 Billion Bridge Loan for Data Centers",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/core-scientific-gets-1-1-billion-bridge-loan-for-data-centers",
-    "summary": "Core Scientific Inc. has secured a $1.1 billion bridge loan to finance its AI infrastructure buildout, giving it funding flexibility as elevated borrowing costs have narrowed longer-term financing options for junk-rated data center developers.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T17:11:33+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-    "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30T17:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Israel to Install 200,000 Nvidia Chips in Data Centers by 2030",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/israel-to-install-200-000-nvidia-chips-in-data-centers-by-2030",
-    "summary": "Israel will install more than 200,000 advanced Nvidia Corp. graphics processing units by 2030 in a major expansion of the country’s artificial intelligence data centers.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T17:00:00+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "How agents are reshaping software engineering",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-    "source": "Google AI Blog",
-    "date": "2026-11-30T17:00:00+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "Apple Teams Up With News Publishers to Improve Siri AI Responses",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-teams-up-with-news-publishers-to-improve-siri-ai-responses",
-    "summary": "Apple Inc. has struck commercial partnerships with news publishers so that the Siri AI assistant can provide more timely and accurate responses, part of a broader push to improve the company’s artificial intelligence features.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T16:48:33+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Google backtracks on controversial AI training policy",
-    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-    "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30T16:44:41+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Robot, stretta della Cina sull’export: un problema per i piani UE",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/robot-stretta-della-cina-sullexport-un-problema-per-lue/",
-    "summary": "Dal 29 dicembre la Cina sottoporrà a licenza alcuni robot mobili, giunti e tecnologie AI. La misura espone le fragilità della filiera europea, dai magneti al software, e rende urgente una strategia industriale per l'Italia, secondo mercato dell'UE per installazioni di robot industriali L'articolo Robot, stretta della Cina sull’export: un problema per i piani UE proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-11-30T16:19:51+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "url": "https://huggingface.co/blog/allenai/olmicro",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-11-30T16:17:39+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-    "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30T16:15:45+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Pressure on Nvidia CEO Huang Is Bipartisan, Chkaiban Says",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-30/could-export-controls-slow-nvidia-video",
-    "summary": "Antoine Chkaiban, New Street Technology Infrastructure Analyst, joined Bloomberg Open Interest to analyze how tighter export controls and tracking of overseas chips could impact Nvidia’s sales in Asia. He also talks about what lawmakers will be asking Nvidia CEO Jensen Huang during congressional hearings this week in Washington. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T16:15:05+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-    "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30T15:59:45+00:00",
-    "category": "ethics_safety",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Market Must Move Beyond ‘AI Stocks’: Sherry Paul",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-30/market-must-move-beyond-ai-stocks-sherry-paul-video",
-    "summary": "Sherry Paul, managing director and private wealth advisor at Morgan Stanley, says AI’s economic impact is broadening beyond the companies that built its infrastructure as commercial adoption accelerates. “We have to move on from this concept of AI stocks,” Paul says on “Bloomberg Surveillance.” (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T15:57:17+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-    "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-    "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30T15:45:19+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Amodei Endorses Burnham’s Push for Global AI Safety Deal",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/burnham-seeks-urgent-global-guardrails-on-ai-after-cyber-attack",
-    "summary": "Anthropic PBC chief executive officer Dario Amodei endorsed a push by UK Prime Minister Andy Burnham’s to place global guardrails on artificial intelligence, saying: “no company or country can do this alone.”",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T15:18:46+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Nigeria to Tax AI, Streaming Firms on Local Revenue From 2027",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/nigeria-to-tax-ai-streaming-firms-on-local-revenue-from-2027",
-    "summary": "Artificial intelligence, online gaming, streaming and other digital companies earning revenue from users in Nigeria will be required to pay tax locally from next year.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T15:16:38+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-    "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-    "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that […]",
-    "source": "The Verge AI",
-    "date": "2026-11-30T10:15:41-05:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-    "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […]",
-    "source": "The Verge AI",
-    "date": "2026-11-30T10:10:04-05:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-11-30T15:10:01+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Anthropic Delays AI Model, Urges Rules to Slow Development",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development",
-    "summary": "Anthropic PBC’s Chief Executive Officer Dario Amodei said the company has delayed the release of a new AI model and called for the US government to be empowered to temporarily halt development of advanced artificial intelligence systems for safety reasons.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T15:09:19+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-    "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-    "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30T15:05:53+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-    "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]",
-    "source": "The Verge AI",
-    "date": "2026-11-30T10:03:11-05:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "We're rolling out a new model training control for Search Services History.",
-    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-    "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-    "source": "Google AI Blog",
-    "date": "2026-11-30T15:00:00+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Morgan Stanley Wants in on Anthropic",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-30/opinion-morgan-stanley-wants-in-on-anthropic-video",
-    "summary": "Thousands of Anthropic’s staff are suddenly richer than they ever dreamed, following the company’s record-breaking IPO. But now those employees face an army of client-hungry financial advisers desperate to become their friends, Bloomberg Opinion columnist Paul J. Davies explains. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T14:25:51+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "This startup uses AI to predict building and bridge collapses from space",
-    "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-    "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30T14:23:06+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Nvidia Enhances National Security, Export Control Compliance",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance",
-    "summary": "Nvidia Corp. is overhauling its export control and national-security-related compliance procedures on the eve of Chief Executive Officer Jensen Huang’s appearance before Congress, a step toward addressing concerns that its advanced AI chips have ended up in China.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T14:22:07+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "My recent talks on the state of post-training & open models",
-    "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
-    "summary": "Some things I’ve spent a lot of time on in the last few months.",
-    "source": "Interconnects",
-    "date": "2026-11-30T14:15:28+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-    "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30T14:11:43+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Rischio cyber nella PA: l’AI può rendere più affidabili le valutazioni?",
-    "url": "https://www.agendadigitale.eu/sicurezza/rischio-cyber-nella-pa-lai-puo-rendere-piu-affidabili-le-valutazioni/",
-    "summary": "La NIS2 chiede agli enti di gestire i rischi informatici, mentre gli attacchi continuano a colpire la pubblica amministrazione. L’intelligenza artificiale può sostenere alcune fasi dell’assessment, dalla preparazione dei dati al monitoraggio, senza sostituire le valutazioni e le decisioni delle persone L'articolo Rischio cyber nella PA: l’AI può rendere più affidabili le valutazioni? proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-11-30T14:03:33+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "AutoFA: Towards Targeted AI Improvement",
-    "url": "https://huggingface.co/blog/nvidia/autofa",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-11-30T13:56:10+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-    "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-    "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30T13:47:50+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-    "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-    "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]",
-    "source": "The Verge AI",
-    "date": "2026-11-30T08:14:30-05:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Greater Zurich: A frontier lab for physical AI",
-    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-    "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
-    "source": "MIT Tech Review",
-    "date": "2026-11-30T13:00:00+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Introducing Mistral Multimodal Embed",
-    "url": "https://mistral.ai/news/mistral-multimodal-embed/",
-    "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
-    "source": "Mistral AI Blog",
-    "date": "2026-11-30T12:00:18+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Edge AI in wonderland",
-    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-11-30T11:16:32+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-    "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-    "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
-    "source": "Wired",
-    "date": "2026-11-30T08:00:00+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Netomi unlocks the agentic web for the enterprise",
-    "url": "https://openai.com/business/customer-stories/netomi-2026",
-    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-    "source": "OpenAI Blog",
-    "date": "2026-11-30T08:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
-    "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-    "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
-    "source": "Wired",
-    "date": "2026-11-30T07:00:00+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-    "source": "OpenAI Blog",
-    "date": "2026-11-30T00:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-    "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-29T21:54:57+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Jensen Huang scheduled to testify before Congress this week",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-    "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
-    "source": "The Verge AI",
-    "date": "2026-11-29T16:43:48-05:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-    "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-    "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-29T21:29:31+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
-  },
-  {
-    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-    "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-29T15:36:00+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-11-30"
   }
 ]
