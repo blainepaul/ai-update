@@ -1,5 +1,175 @@
 [
   {
+    "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
+    "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
+    "summary": "In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia’s efforts to comply with US export controls.",
+    "source": "Wired",
+    "date": "2026-12-08T00:15:08+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
+  },
+  {
+    "title": "AI Quantum Computing Discoveries Presents Threats to World’s Secrets",
+    "url": "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets",
+    "summary": "From spies to bankers, everyone is rushing to shore up their encryptions as AI models, quantum computing and cybersecurity events have drastically sped up timelines to ensure security.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-08T00:08:32+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
+  },
+  {
+    "title": "Trump Administration Moves to Boost Cyber Threat Reporting",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/trump-administration-moves-to-boost-cyber-threat-reporting",
+    "summary": "The Trump administration is issuing a memo intended to encourage US industry to better share information on cyber threats amid rising concern regarding the use of AI tools to target government agencies and private companies.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-08T00:00:29+00:00",
+    "category": "policy_regulation",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
+  },
+  {
+    "title": "Nvidia Gave China Assurances to Win Approval to Buy Israeli Firm",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-gave-china-assurances-to-win-approval-to-buy-israeli-firm",
+    "summary": "Nvidia Corp. secured regulatory approval from China to acquire Mellanox Technologies Ltd. in 2020 by promising not to move any resources of the Israel-based company to the US, General Counsel Tim Teter told lawmakers last week.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-07T23:44:44+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
+  },
+  {
+    "title": "Nvidia's Teter Surprised by CEO Huang's Non-Answers",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-teter-surprised-by-huang-s-non-answers-video",
+    "summary": "The 183-page transcript of Nvidia General Counsel Tim Teter's private briefing with House lawmakers it now out. In it, we learn a little bit about what Teter thought about Jensen Huang returning to the company as CEO. Bloomberg's Mike Shepard reports on what we know so far.  (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-07T23:28:28+00:00",
+    "category": "business_investment",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
+  },
+  {
+    "title": "Nvidia Blocked Some Super Micro Deals Over Concerns About Smuggled Chips",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips",
+    "summary": "Nvidia Corp. blocked several sales deals with server-computer provider Super Micro Computer Inc. over concerns about the potential end users of the chipmaker’s technology, according to testimony from its top lawyer.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-07T23:23:35+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
+  },
+  {
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T23:21:34+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
+  },
+  {
+    "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+    "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+    "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible.  But […]",
+    "source": "NVIDIA Blog",
+    "date": "2026-12-07T23:05:46+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
+  },
+  {
+    "title": "OpenAI Says Canadian School Shooter Used Grok, Other AI Chatbots",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots",
+    "summary": "OpenAI says the teenager accused of a fatal shooting at a school in Canada may have used other artificial intelligence chatbots — including Grok — in addition to ChatGPT prior to carrying out the attack this year that killed five students and a teacher.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-07T22:58:28+00:00",
+    "category": "models_research",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
+  },
+  {
+    "title": "Anima Anandkumar on AI’s Impact on Physics",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-07/anima-anandkumar-on-ai-s-impact-on-physics-video",
+    "summary": "Anima Anandkumar, a Professor at Caltech and Co-Founder of AI startup Accelerated Understanding, discussed building AI models that simulate and understand physics to support invention and discovery. She contrasted these models with language models, noting that real-world ideas are harder to verify because their success often cannot be known without physical tests. She speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-07T22:38:59+00:00",
+    "category": "business_investment",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
+  },
+  {
+    "title": "Open Machine CEO Reveals 2027 AI Predictions",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-07/open-machine-ceo-reveals-2027-ai-predictions-video",
+    "summary": "Allie Miller, CEO of Open Machine, predicts that AI use will shift from building agents to accessing agent capabilities through ready-made tools such as Muse, Duet and Dots. She says 2025 was the year of AI agents and 2026 the year of multiple-agent systems, with broader access expected to let tens or hundreds of millions use agents in 2027. Adoption will remain uneven: Miller says fewer than 1% of roughly two billion AI users get major value from AI, and fewer than 5% of workers at the Fortune ",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-07T22:30:28+00:00",
+    "category": "business_investment",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
+  },
+  {
+    "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+    "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+    "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]",
+    "source": "NVIDIA Blog",
+    "date": "2026-12-07T22:09:17+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
+  },
+  {
+    "title": "RSI's human factors",
+    "url": "https://www.interconnects.ai/p/rsis-human-factors",
+    "summary": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+    "source": "Interconnects",
+    "date": "2026-12-07T22:01:39+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
+  },
+  {
+    "title": "Nvidia Board Asked If Top Lawyer Would Resign When CEO Came Back",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back",
+    "summary": "Nvidia Corp. asked its top lawyer whether he would resign if the company moved to reinstate Jensen Huang as chief executive officer, suggesting it was concerned about fallout from the decision.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-07T21:42:01+00:00",
+    "category": "business_investment",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
+  },
+  {
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T21:23:35+00:00",
+    "category": "policy_regulation",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
+  },
+  {
+    "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+    "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-07T21:20:42+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
+  },
+  {
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T20:00:00+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
+  },
+  {
     "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
     "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
@@ -18,6 +188,16 @@
     "category": "business_investment",
     "_slot": "afternoon",
     "_slot_date": "2026-12-07"
+  },
+  {
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "summary": "Abstract intersecting boxes",
+    "source": "Google AI Blog",
+    "date": "2026-12-07T18:00:00+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-08"
   },
   {
     "title": "Meta Brings Muse AI Assistant to the EU, Upping Global Rivalry",
@@ -2926,186 +3106,6 @@
     "source": "Bloomberg Tech",
     "date": "2026-12-01T04:08:39+00:00",
     "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "Anthropic Delays AI Model, Renews Calls for Safeguards",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/anthropic-delays-ai-model-renews-calls-for-safeguards-video",
-    "summary": "Anthropic Chief Executive Officer Dario Amodei says his company has delayed the release of a new AI model and advocated for the US government to be empowered to temporarily halt development of advanced artificial intelligence systems for safety reasons. Bloomberg's Annabelle Droulers has more. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-01T03:42:33+00:00",
-    "category": "policy_regulation",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "US ‘Impressed’ With Singapore’s Export Control Cooperation",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-impressed-with-singapore-s-export-control-cooperation",
-    "summary": "Under Secretary of State for Economic Affairs Jacob Helberg praised Singapore’s cooperation with US export controls, weeks after Washington imposed new restrictions on advanced artificial intelligence chips shipped to the city-state and other countries.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-01T02:33:18+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "With Trainium4 Chips, Amazon Hopes to Compete With Nvidia",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/with-trainium4-chips-amazon-hopes-to-compete-with-nvidia",
-    "summary": "Amazon joins AMD, Microsoft and the other companies hoping to dethrone Nvidia or, at least, put a dent in its dominance. Can they make a chip good enough?",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-01T00:33:53+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "Anthropic Finds Cryptography Flaws, Says No Immediate Threat",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems",
-    "summary": "Anthropic PBC revealed on Monday that its Claude AI system found flaws in some advanced encryption standards, while noting that none of the weaknesses identified thus far pose an imminent threat to today’s computer systems.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T23:54:36+00:00",
-    "category": "models_research",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "Moody’s Sees $1 Trillion AI Spending Boom Raising Lender Risks",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/moody-s-sees-1-trillion-ai-spending-boom-raising-lender-risks",
-    "summary": "The five biggest US hyperscalers and CoreWeave Inc. are expected to spend more than $1 trillion in 2027, increasing their reliance on debt and raising risks for lenders financing the artificial intelligence boom, according to Moody’s Ratings.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T23:52:42+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "Apple Alleges OpenAI Stole 481 Secrets, Calls Out Hardware Chief",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg",
-    "summary": "Apple Inc. has identified at least 481 trade secrets that it alleges were stolen in a talent raid by OpenAI — with the AI company’s hardware chief taking a key role in the alleged heist.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T23:40:57+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "Anthropic says its AI hasn’t broken current encryption standards",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-    "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
-    "source": "The Verge AI",
-    "date": "2026-11-30T18:06:28-05:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "Stocks Rally as Anthropic Rebounds & AI Optimism Returns",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-30/the-close-11-30-2026-video",
-    "summary": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are RockCreek Founder & CEO Afsaneh Beschloss, Bloomingdale’s CEO Olivier Bron, Klaviyo CEO & Co-Founder Andrew Bialecki, Shopify President Harley Finkelstein, Interactive Brokers Chief Strategist Steve Sosnick, Bokeh Capital Partners Founder & CIO Kim Forrest, NFIB Executive Director, Research Center Holly Wade, & Caddix CEO & Founder Jac",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T22:56:48+00:00",
-    "category": "business_investment",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "Australia Delays Review of Anthropic Data Hub That Drew Flak",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/queensland-pauses-review-of-anthropic-data-center-to-study-impact",
-    "summary": "Australia’s Queensland state has extended its review of a planned data center that has Anthropic PBC as its main tenant to study the facility’s impact on electricity and water resources and the local community.",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T22:43:52+00:00",
-    "category": "business_investment",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-11-30T22:15:02+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "The Organizational AI Gap",
-    "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-    "summary": "Single-player AIs in a multiplayer world",
-    "source": "One Useful Thing",
-    "date": "2026-11-30T22:03:20+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-30/anthropic-delays-new-model-calls-for-new-ai-guardrails-video",
-    "summary": "Anthropic PBC’s Chief Executive Officer Dario Amodei said the company has delayed the release of a new AI model and called for the US government to be empowered to temporarily halt development of advanced artificial intelligence systems for safety reasons. In a wide-ranging essay released Monday, Amodei outlined what he saw as the top priorities for AI safety legislation that US lawmakers should take up. We discuss with Maggie Eastland, Bloomberg News Tech Reporter. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-11-30T21:58:12+00:00",
-    "category": "policy_regulation",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-    "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30T21:17:40+00:00",
-    "category": "policy_regulation",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "The College Board says SAT test taker data was breached with help from AI",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-    "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
-    "source": "The Verge AI",
-    "date": "2026-11-30T15:32:52-05:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "Amazon takes another shot at productivity software, this time with AI agents",
-    "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-    "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-    "source": "Ars Technica",
-    "date": "2026-11-30T20:13:36+00:00",
-    "category": "tools_products",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-    "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-    "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30T20:09:28+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-    "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […]",
-    "source": "The Verge AI",
-    "date": "2026-11-30T14:14:07-05:00",
-    "category": "tools_products",
-    "_slot": "morning",
-    "_slot_date": "2026-12-01"
-  },
-  {
-    "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-    "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
-    "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
-    "source": "AWS ML Blog",
-    "date": "2026-11-30T18:55:54+00:00",
-    "category": "policy_regulation",
     "_slot": "morning",
     "_slot_date": "2026-12-01"
   }
