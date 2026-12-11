@@ -1,5 +1,95 @@
 [
   {
+    "title": "China Warns of Possible Retaliation After Nvidia Curbs",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-11/china-warns-of-possible-retaliation-after-nvidia-curbs-video",
+    "summary": "Washington and Beijing are sending contrasting signals on trade ahead of next week’s G20 summit in Florida, where President Donald Trump and Chinese President Xi Jinping are expected to meet. While Trump says the bilateral trade truce due to expire January 10 will be extended and China will buy more US soybeans, China is warning it could retaliate against bills intending to curb exports of advanced chips to China. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-11T05:55:27+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-11"
+  },
+  {
+    "title": "MiniMax Says New AI Model Surprisingly Adept at Cryptography",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/minimax-says-new-ai-model-surprisingly-adept-at-cryptography",
+    "summary": "MiniMax Group Inc. says its latest foundation model shows unexpected capabilities in frontier research, including cryptography, which it’s now opening only to select organizations and developers.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-11T04:53:25+00:00",
+    "category": "models_research",
+    "_slot": "morning",
+    "_slot_date": "2026-12-11"
+  },
+  {
+    "title": "Nvidia’s stock gives back its Huang bump entirely",
+    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-11T00:55:42+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-11"
+  },
+  {
+    "title": "China Elevates Jobs and AI Risks in 2027 Policy Agenda",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-11/china-elevates-jobs-and-ai-risks-in-2027-policy-agenda-video",
+    "summary": "Chinese leaders led by President Xi Jinping have elevated employment and the potential impact of artificial intelligence on the labor market in their 2027 economic policy agenda following the Central Economic Work Conference in Beijing. Bloomberg's Stephen Engle has more. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-11T00:54:20+00:00",
+    "category": "policy_regulation",
+    "_slot": "morning",
+    "_slot_date": "2026-12-11"
+  },
+  {
+    "title": "RBA Note Warns of AI Spillover as US Rout Hits Australian Stocks",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/rba-note-warns-of-ai-spillover-as-us-rout-hits-australian-stocks",
+    "summary": "Australian central bank researchers warned that a sharp selloff in artificial intelligence stocks could tighten financial conditions and ripple through Australian markets.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-11T00:30:26+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-11"
+  },
+  {
+    "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+    "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+    "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+    "source": "Wired",
+    "date": "2026-12-11T00:00:13+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-11"
+  },
+  {
+    "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+    "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+    "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+    "source": "Wired",
+    "date": "2026-12-10T23:21:20+00:00",
+    "category": "business_investment",
+    "_slot": "morning",
+    "_slot_date": "2026-12-11"
+  },
+  {
+    "title": "Texas Grid Postpones 18 AI Projects in Abbott-Mandated Audit",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit",
+    "summary": "The Texas power grid is delaying 18 artificial intelligence-related developments, potentially adding to worries about a slowdown in the buildout of data centers.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-10T23:11:03+00:00",
+    "category": "business_investment",
+    "_slot": "morning",
+    "_slot_date": "2026-12-11"
+  },
+  {
+    "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+    "summary": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security and observability behind it.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-10T22:29:27+00:00",
+    "category": "tools_products",
+    "_slot": "morning",
+    "_slot_date": "2026-12-11"
+  },
+  {
     "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
     "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
     "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
@@ -3106,126 +3196,6 @@
     "source": "Wired",
     "date": "2026-12-04T10:00:00+00:00",
     "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-04"
-  },
-  {
-    "title": "Emerging-Market Assets Slide on AI Doubts Before US Jobs Data",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data",
-    "summary": "Developing-nation stocks and currencies fell as fresh doubts about the artificial intelligence trade weighed on risk sentiment, while investors awaited US jobs data for clues on the Federal Reserve’s interest-rate path.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-04T06:10:12+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-04"
-  },
-  {
-    "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
-    "summary": "OpenAI is trailing a revenue goal set for the final quarter, the Wall Street Journal reported, sparking a global slump in artificial intelligence stocks on concern the technology’s payoff may prove disappointing.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-04T04:12:01+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-04"
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-04T00:35:52+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-04"
-  },
-  {
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-04T00:14:12+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-04"
-  },
-  {
-    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-    "url": "https://huggingface.co/blog/qwen4",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-12-04T00:00:00+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-04"
-  },
-  {
-    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-    "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
-    "source": "NVIDIA Blog",
-    "date": "2026-12-03T23:53:06+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-04"
-  },
-  {
-    "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-    "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-    "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
-    "source": "NVIDIA Blog",
-    "date": "2026-12-03T23:41:53+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-04"
-  },
-  {
-    "title": "Anthropic IPO Gave $1 Billion Income Tax Boost to California",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-ipo-delivers-1-billion-income-tax-boost-to-california",
-    "summary": "Anthropic PBC’s stock market debut gave California’s tax coffers a $1 billion boost.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-03T23:22:19+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-04"
-  },
-  {
-    "title": "Silicon Valley, is this your king?",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-    "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
-    "source": "The Verge AI",
-    "date": "2026-12-03T18:15:00-05:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-04"
-  },
-  {
-    "title": "Rumors of the encryption AI apocalypse keep coming",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-    "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
-    "source": "The Verge AI",
-    "date": "2026-12-03T17:59:14-05:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-04"
-  },
-  {
-    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-    "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-03T22:22:38+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-04"
-  },
-  {
-    "title": "Jensen Huang’s Story Keeps Changing",
-    "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-    "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
-    "source": "Wired",
-    "date": "2026-12-03T22:13:08+00:00",
-    "category": "business_investment",
     "_slot": "afternoon",
     "_slot_date": "2026-12-04"
   }
