@@ -1,5 +1,125 @@
 [
   {
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-12T20:50:56+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-12"
+  },
+  {
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+    "source": "The Verge AI",
+    "date": "2026-12-12T14:13:02-05:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-12"
+  },
+  {
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-12T18:00:00+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-12"
+  },
+  {
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-12T17:27:55+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-12"
+  },
+  {
+    "title": "OpenAI’s new water and power numbers are missing the big picture",
+    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+    "source": "The Verge AI",
+    "date": "2026-12-12T12:24:57-05:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-12"
+  },
+  {
+    "title": "Nvidia, mossa anti contrabbando: si fa garante dei propri clienti",
+    "url": "https://www.agendadigitale.eu/infrastrutture/nvidia-mossa-anti-contrabbando-si-fa-garante-dei-propri-clienti/",
+    "summary": "Il 10 dicembre Jensen Huang ha proposto al Congresso americano di tenere la proprietà dei sistemi che i cloud regionali usano, contro il rischio contrabbando capacità AI verso la Cina. Intanto il rapporto trimestrale di Nvidia mostra 118 miliardi di dollari di garanzie, mentre Nscale ferma un cantiere pensato per Anthropic L'articolo Nvidia, mossa anti contrabbando: si fa garante dei propri clienti proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-12T15:40:21+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-12"
+  },
+  {
+    "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+    "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+    "summary": "See also: https://www.apolloresearch.ai/blog/scheming-assessments Summary In this post, we describe Scheming assessments, which is our program for embedded evaluations. It includes Part 1: Training run assessments: Understand the dynamics of the training process and whether they reinforce scheming cognition. Part 2: Evaluation assessments: Check whether the developer's evaluations and red teaming would have caught a scheming model. Part 3: Oversight assessments: Check whether a scheming model ac",
+    "source": "AI Alignment Forum",
+    "date": "2026-12-12T14:06:06+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-12"
+  },
+  {
+    "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+    "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+    "summary": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful chips is one thing. Enforcing where the chips are and who is using them is another. Last month IEEE Spectrum reported on a handful of efforts to locate restricted AI chips. Some of those methods involved requiring the chip to send a signal t",
+    "source": "IEEE Spectrum AI",
+    "date": "2026-12-12T14:00:01+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-12"
+  },
+  {
+    "title": "Nvidia’s Business Model Faces Major Overhaul",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video",
+    "summary": "Bloomberg News Senior Editor for Technology and Strategic Industries Mike Shepard joins Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss Nvidia’s plans to retain ownership of chips supplied to regional cloud providers to prevent illegal diversion to China and the potential implications for its business model. Shepard also examines the divide between Nvidia CEO Jensen Huang and Anthropic CEO Dario Amodei over AI export controls and the scrutiny facing Commerce Secretary Howard Lu",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-12T12:53:21+00:00",
+    "category": "ethics_safety",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-12"
+  },
+  {
+    "title": "AI fan films have none of their low-budget predecessors’ human charm",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+    "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+    "source": "The Verge AI",
+    "date": "2026-12-12T07:00:00-05:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-12"
+  },
+  {
+    "title": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
+    "summary": "Anthropic PBC and four other companies are set to join the Nasdaq 100 during the index’s annual reconstitution, the benchmark’s overseer said Friday.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-12T01:43:33+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-12"
+  },
+  {
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-12T00:11:21+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-12"
+  },
+  {
     "title": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
     "summary": "OpenAI has lagged on fourth quarter revenue goals for many key parts of its business, including missing its enterprise product’s sales target by 42%, the Wall Street Journal reported.",
@@ -2948,205 +3068,5 @@
     "category": "business_investment",
     "_slot": "afternoon",
     "_slot_date": "2026-12-06"
-  },
-  {
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-05T20:22:40+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-06"
-  },
-  {
-    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
-    "source": "The Verge AI",
-    "date": "2026-12-05T14:49:32-05:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-06"
-  },
-  {
-    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-05T18:51:03+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-06"
-  },
-  {
-    "title": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
-    "summary": "Anthropic PBC and OpenAI said Saturday they will accelerate their systems’ migration to post-quantum cryptography standards by the end of the first half of 2027 in response to newly discovered vulnerabilities in current internet security standards.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-05T17:38:22+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-06"
-  },
-  {
-    "title": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
-    "summary": "The Federal Bureau of Investigation warned that hackers are increasingly using artificial intelligence to conduct cyberattacks against US government agencies and private companies, allowing them to probe computer systems and steal data at speeds that would be difficult for human operators to match.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-05T17:27:40+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-06"
-  },
-  {
-    "title": "What Huang Said Behind Closed Doors, Live at Reagan National Defense Forum",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-05/bloomberg-this-weekend-12-05-2026-video",
-    "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by former US Ambassador to EU Gordon Soldland,  former US Ambassador to NATO Julianne Smith, eBay CEO Jamie Iannone, and Yorkville Ives & Co. Partner & Sr Managing Director Dan Ives. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-05T17:23:31+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-06"
-  },
-  {
-    "title": "Jensen Huang does not recall",
-    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-    "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-05T16:45:11+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-06"
-  },
-  {
-    "title": "Why Growing AI Adoption Raises Alarms About Privacy",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy",
-    "summary": "After a court battle, Alphabet Inc.’s Google won approval in November to pay $10 million for a trove of internal data from bankrupt Spirit Airlines — including employee emails, Microsoft Teams chats and calendars — that the tech giant plans to use to develop products and train AI models.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-05T16:00:00+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-06"
-  },
-  {
-    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-    "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
-    "source": "The Verge AI",
-    "date": "2026-12-05T10:00:00-05:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-06"
-  },
-  {
-    "title": "Trump Puts Chips at Center of National Security",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-puts-chips-at-center-of-national-security-video",
-    "summary": "Joining Bloomberg This Weekend are host David Gura, on site at The Reagan National Defense Forum, and Bloomberg News White House correspondent Jeff Mason to discuss President Donald Trump’s emphasis on semiconductor chips as a national security priority, amid mounting congressional scrutiny of Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick. They join hosts Christina Ruffini and Tim Stenovec to examine Trump’s selection of Mike Waltz as White House press secretary, his efforts to e",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-05T13:55:16+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-05"
-  },
-  {
-    "title": "Bitcoin’s Security Faces a Test From New Technology",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-05/bitcoin-s-security-faces-a-test-from-new-technology-video",
-    "summary": "Bloomberg News senior executive editor stacy-marie ishmael tells hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend how advances in artificial intelligence and quantum computing are fueling fears about cryptocurrency security following Bitcoin’s sharp selloff. She explains why the threat to encryption remains theoretical, how Bitcoin’s decentralized structure complicates security upgrades and what the risks could mean for the broader financial system. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-05T13:31:41+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-05"
-  },
-  {
-    "title": "Nvidia’s Legal Risks Grow as Shares Slide",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-05/nvidia-s-legal-risks-grow-as-shares-slide-video",
-    "summary": "Bloomberg Intelligence’s global head of technology research, Mandeep Singh, tells hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend that Nvidia’s delayed quarterly filing and congressional testimony raise serious questions about internal controls, corporate governance and potential legal exposure. Singh explains why accounting issues and possible criminal investigations pose significant risks for investors, even as strong demand for AI chips continues to support Nvidia’s busines",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-05T13:23:31+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-05"
-  },
-  {
-    "title": "MI6 Chief Urges AI Crisis Hotline for ‘Unprecedented Danger’",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
-    "summary": "The head of Britain’s foreign intelligence service, MI6, has called for crisis hotlines to be established between the West and China to address threats posed by rapid advances in artificial intelligence.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-05T08:45:26+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-05"
-  },
-  {
-    "title": "Hon Hai Reports 49% Increase in Revenue on Sustained AI Demand",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand",
-    "summary": "Hon Hai Precision Industry Co.’s monthly sales rose 49% from a year earlier, signaling that demand from the global artificial intelligence infrastructure buildout remained strong.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-05T08:06:08+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-05"
-  },
-  {
-    "title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
-    "summary": "Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny over how its most advanced artificial intelligence chips reached China despite American export restrictions.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-05T07:25:30+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-05"
-  },
-  {
-    "title": "Key Takeaways From Jensen Huang’s 11-Hour Hearing Transcript",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript",
-    "summary": "The transcript of the 11-hour, closed-door interview between embattled Nvidia Corp. Chief Executive Officer Jensen Huang and four US House lawmakers has been publicly released.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-05T03:47:11+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-05"
-  },
-  {
-    "title": "Nvidia’s Brutal Week Shows Challenge of Containing Huang Crisis",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-brutal-week-shows-challenge-of-containing-huang-crisis",
-    "summary": "Nvidia Corp.’s rough week ended on a particularly painful note Friday, with revelations about its financial reporting, board investigations and unflattering congressional testimony signaling that the company’s crisis is far from over.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-05T03:17:33+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-05"
-  },
-  {
-    "title": "Nvidia Evaluates 50 to 100 Investments Per Year, Huang Says",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says",
-    "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang offered new detail on the chipmaker’s approach to dealmaking, telling lawmakers in a congressional interview that he is often personally involved in the process.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-05T01:49:45+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-05"
-  },
-  {
-    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-    "source": "TechCrunch AI",
-    "date": "2026-12-05T01:29:08+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-05"
-  },
-  {
-    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-05T00:14:47+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-05"
   }
 ]
