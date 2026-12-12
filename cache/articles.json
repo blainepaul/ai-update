@@ -1,5 +1,25 @@
 [
   {
+    "title": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+    "summary": "OpenAI has lagged on fourth quarter revenue goals for many key parts of its business, including missing its enterprise product’s sales target by 42%, the Wall Street Journal reported.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-11T23:53:57+00:00",
+    "category": "business_investment",
+    "_slot": "morning",
+    "_slot_date": "2026-12-12"
+  },
+  {
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+    "source": "The Verge AI",
+    "date": "2026-12-11T18:13:05-05:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-12"
+  },
+  {
     "title": "Chanos Talks Nvidia, AI, & PE; Wealth Tax",
     "url": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-money-12-11-2026-video",
     "summary": "Bloomberg Money takes the pulse of your financial life, powered by the reporting of our global newsroom. Today's guests: PwC US Partner & Chief Economist Alexis Crow and Chanos & Company President & Founder Jim Chanos. (Source: Bloomberg)",
@@ -3125,16 +3145,6 @@
     "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
     "source": "TechCrunch AI",
     "date": "2026-12-05T00:14:47+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-05"
-  },
-  {
-    "title": "Nvidia Plunges as Weak Jobs Report Sparks Market Selloff",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-04/the-close-12-4-2026-video",
-    "summary": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are Laffer Tengler Investments CEO & CIO Nancy Tengler, BNP Paribas Head of US Rates Strategy Guneet Dhingra, Netskope CEO Sanjay Beri, Center for a New American Security Senior Fellow & Director Emily Kilcrease, Envestnet CIO, EVP of Wealth Solutions Dana D’Auria, Harvard Business School Professor of Management Practice Willy Shih, VSORA ",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-04T23:11:14+00:00",
     "category": "business_investment",
     "_slot": "afternoon",
     "_slot_date": "2026-12-05"
