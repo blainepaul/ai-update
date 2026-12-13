@@ -1,5 +1,55 @@
 [
   {
+    "title": "Claude users’ biggest request is AI safety",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-13T19:33:17+00:00",
+    "category": "ethics_safety",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-13"
+  },
+  {
+    "title": "Microsoft President Calls on Congress to Move Faster on AI Rules",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules",
+    "summary": "Microsoft Corp. President Brad Smith called on the incoming Democratic-led Congress to speed up the pace of artificial intelligence regulation, saying legal guardrails are needed to give Americans confidence that AI can be a force for good.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-13T18:25:35+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-13"
+  },
+  {
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-13T16:00:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-13"
+  },
+  {
+    "title": "Rep Quigley Seeks Nvidia National Security Assessment",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video",
+    "summary": "Democratic Representative Mike Quigley of Illinois tells Bloomberg This Weekend hosts David Gura and Lisa Mateo why he is calling for an independent investigation and an intelligence assessment of the alleged diversion of Nvidia chips to China following CEO Jensen Huang’s congressional testimony. Quigley also questions the Trump administration’s handling of semiconductor export controls and discusses the prospects for additional US military aid to Ukraine. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-13T15:44:44+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-13"
+  },
+  {
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-13T15:00:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-13"
+  },
+  {
     "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
     "url": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders",
     "summary": "Australian Prime Minister Anthony Albanese will seek assurances from top artificial intelligence leaders that they are helping to strengthen online security after a wave of cyberassaults on some of the nation’s companies and public services.",
@@ -2978,85 +3028,5 @@
     "category": "business_investment",
     "_slot": "afternoon",
     "_slot_date": "2026-12-07"
-  },
-  {
-    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-    "summary": "This was probably inevitable.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-06T21:03:40+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-07"
-  },
-  {
-    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-06T20:29:22+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-07"
-  },
-  {
-    "title": "Apple could build an App Store for AI agents",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
-    "source": "The Verge AI",
-    "date": "2026-12-06T14:11:59-05:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-07"
-  },
-  {
-    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-    "source": "TechCrunch AI",
-    "date": "2026-12-06T16:32:36+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-07"
-  },
-  {
-    "title": "YouTube is demonetizing AI music",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-    "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
-    "source": "The Verge AI",
-    "date": "2026-12-06T11:21:15-05:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-07"
-  },
-  {
-    "title": "Apple Discusses AI Agent App Store, Exploring Leather-Like TechWoven Replacement",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
-    "summary": "The company discusses building an App Store for AI agents.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-06T15:00:01+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-06"
-  },
-  {
-    "title": "Investors Look Beyond AI Stocks for 2027",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-06/investors-look-beyond-ai-stocks-for-2027-video",
-    "summary": "Bloomberg’s Suzanne Woolley and investor Barry Ritholtz join hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss ways investors can diversify beyond AI stocks, including bonds, precious metals and less prominent semiconductor companies. They also explain why investors should consider rebalancing portfolios after years of strong stock market gains, reassessing retirement accounts and managing risk ahead of 2027. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-06T13:54:06+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-06"
-  },
-  {
-    "title": "China’s Moore Threads Delivers 20,000 GPUs for AI Cluster",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
-    "summary": "Moore Threads Technology Co. said it completed delivery of 20,000 graphics processing units for a single artificial intelligence computing cluster, its largest batch delivery for such a project.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-06T09:41:25+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-06"
   }
 ]
