@@ -1,5 +1,55 @@
 [
   {
+    "title": "Is AI Having Its Dot-Com Moment?",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-14/is-ai-having-its-dot-com-moment-mxmt13xx",
+    "summary": "Barry Norris says investors are asking the wrong question about artificial intelligence. The Argonaut Capital founder isn’t disputing the demand for the technology — he questions whether the companies spending enormous sums to build it can ever generate enough profit to justify the investment.\nNorris joins Merryn Somerset Webb to explain why he believes the AI CapEx boom could end in a deflationary bust, why falling token prices and open-source competition threaten the economics of frontier larg",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-14T05:00:42+00:00",
+    "category": "business_investment",
+    "_slot": "morning",
+    "_slot_date": "2026-12-14"
+  },
+  {
+    "title": "Anthropic’s Amodei Says US Must Overtake China on AI",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video",
+    "summary": "Anthropic CEO and cofounder Dario Amodei has told CBS’s 60 Minutes that the US must maintain its lead over China in artificial intelligence, saying dictatorships could deploy the technology for hacking, mass surveillance and military domination. Bloomberg’s Yvonne Man and Annabelle Droulers discuss. (Corrects name of show in description.) (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-14T02:49:16+00:00",
+    "category": "ethics_safety",
+    "_slot": "morning",
+    "_slot_date": "2026-12-14"
+  },
+  {
+    "title": "Anthropic CEO Says None of Its AI Too Risky to Release",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
+    "summary": "Anthropic PBC Chief Executive Officer Dario Amodei said the artificial intelligence company has no models that it considers too dangerous or unpredictable to release, as it continues to assess the risks posed by increasingly powerful AI systems.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-14T01:24:25+00:00",
+    "category": "ethics_safety",
+    "_slot": "morning",
+    "_slot_date": "2026-12-14"
+  },
+  {
+    "title": "AI Trade Doubts Lift Treasury Demand as Growth Cools",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video",
+    "summary": "Bloomberg's Sunny Bangia says enduring doubts over the artificial intelligence trade and uncertainty over Federal Reserve policy are weighing on year-end equity sentiment and boosting demand for US treasuries. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-14T01:09:45+00:00",
+    "category": "policy_regulation",
+    "_slot": "morning",
+    "_slot_date": "2026-12-14"
+  },
+  {
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-13T21:51:05+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-14"
+  },
+  {
     "title": "Claude users’ biggest request is AI safety",
     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
     "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
@@ -2996,36 +3046,6 @@
     "source": "Wired",
     "date": "2026-12-07T11:00:00+00:00",
     "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-07"
-  },
-  {
-    "title": "Harness Adapters for All, Now!",
-    "url": "https://huggingface.co/blog/harness-adapters-for-all",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-12-07T00:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-07"
-  },
-  {
-    "title": "Nvidia’s Huang to Confront More Questions as Crisis Worsens",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
-    "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang has tried to contain the crisis engulfing his company since returning to the helm two weeks ago. Instead, it has only worsened.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-06T23:52:29+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-07"
-  },
-  {
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-06T21:42:49+00:00",
-    "category": "business_investment",
     "_slot": "afternoon",
     "_slot_date": "2026-12-07"
   }
