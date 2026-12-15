@@ -1,5 +1,205 @@
 [
   {
+    "title": "Can you trust Hugging Face downloads as a metric of success?",
+    "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "summary": "+ a constant acceleration in local model adoption across 2026.",
+    "source": "Interconnects",
+    "date": "2026-12-15T12:02:51+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "Startup Investors Target Robotics, AI Agents for Next Breakout Hits",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/startup-investors-target-robotics-ai-agents-for-next-breakout-hits",
+    "summary": "After Anthropic’s IPO, venture capital investors seek the next AI success stories",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-15T12:02:01+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "AI Agent Wars Could Leave Consumers With Fewer Choices",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/ai-agent-wars-could-leave-consumers-with-fewer-choices",
+    "summary": "Tech giants are rolling out agentic AI but not everyone is granting rival agents admission",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-15T11:32:00+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+    "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+    "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device […]",
+    "source": "The Verge AI",
+    "date": "2026-12-15T06:30:59-05:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "Dalle frodi all’AI: le tre mosse per proteggere il settore finanziario",
+    "url": "https://www.agendadigitale.eu/sicurezza/dalle-frodi-allai-le-tre-mosse-per-proteggere-il-settore-finanziario/",
+    "summary": "Le minacce al settore finanziario attraversano i confini tra cybersecurity, frodi e sicurezza fisica, mettendo in discussione le difese organizzate per compartimenti. Una strategia convergente punta su collaborazione tra funzioni, resilienza operativa e uso dell’intelligenza artificiale sotto la supervisione dei professionisti L'articolo Dalle frodi all’AI: le tre mosse per proteggere il settore finanziario proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-15T11:24:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "AI e marketing nelle PMI: tre errori che compromettono i risultati",
+    "url": "https://www.agendadigitale.eu/mercati-digitali/ai-e-marketing-nelle-pmi-tre-errori-che-compromettono-i-risultati/",
+    "summary": "L’intelligenza artificiale può accelerare marketing e vendite, ma non risolve le inefficienze organizzative. Qualità dei dati, responsabilità condivise e revisione dei processi sono le condizioni per trasformare l’automazione in valore per le PMI L'articolo AI e marketing nelle PMI: tre errori che compromettono i risultati proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-15T11:21:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "IA nella PA, perché ascoltare conta prima di automatizzare",
+    "url": "https://www.agendadigitale.eu/cittadinanza-digitale/ia-nella-pa-perche-ascoltare-conta-prima-di-automatizzare/",
+    "summary": "La pubblica amministrazione affronta attese, servizi diseguali e una crescente adozione dell’intelligenza artificiale. Distinguere la lentezza subita da quella dedicata all’ascolto può aiutare a progettare servizi più vicini ai bisogni di cittadini e dipendenti, evitando che la tecnologia automatizzi problemi mai compresi L'articolo IA nella PA, perché ascoltare conta prima di automatizzare proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-15T11:10:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "Nvidia’s Stock Swings Wildly as Huang Scrutiny Lingers Over Firm",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm",
+    "summary": "The drama surrounding Nvidia Corp. is making its stock historically volatile, and there’s no end in sight as the intense public scrutiny of Chief Executive Officer Jensen Huang refuses to die down.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-15T11:01:57+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "Agenti AI, che problema il lancio ritardato in UE",
+    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/soluzioni/agenti-ai-che-problema-il-lancio-ritardato-in-ue/",
+    "summary": "Il 14 dicembre OpenAI e Google hanno lanciato agenti AI che agiscono al posto dell’utente e hanno lasciato fuori lo Spazio economico europeo, senza spiegare perché. I precedenti di agosto e luglio mostrano che la data di arrivo dipende da una scelta aziendale e sposta potere dai regolatori ai fornitori, con effetti sull’applicazione delle regole. L'articolo Agenti AI, che problema il lancio ritardato in UE proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-15T10:52:28+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "Google Search e AI nelle scuole: il caso che interroga anche l’Europa",
+    "url": "https://www.agendadigitale.eu/scuola-digitale/google-search-e-ai-nelle-scuole-il-caso-che-interroga-anche-leuropa/",
+    "summary": "Google ha annunciato nuove condizioni per Search e le funzioni di intelligenza artificiale negli account scolastici statunitensi. La vicenda solleva interrogativi sulla libertà di scelta degli istituti, sulla dipendenza dalle piattaforme e sugli strumenti europei per tutelare concorrenza, dati degli studenti e autonomia educativa L'articolo Google Search e AI nelle scuole: il caso che interroga anche l’Europa proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-15T10:25:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+    "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+    "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+    "source": "Wired",
+    "date": "2026-12-15T10:00:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "Fabbriche intelligenti, quali responsabilità per la sicurezza sul lavoro",
+    "url": "https://www.agendadigitale.eu/people-and-change/fabbriche-intelligenti-quali-responsabilita-per-la-sicurezza-sul-lavoro/",
+    "summary": "L'Industria 5.0 pone la sicurezza sul lavoro al centro delle strategie di innovazione industriale. Intelligenza artificiale, automazione e collaborazione tra persone e macchine possono migliorare la qualità del lavoro, a condizione che il management integri la prevenzione nelle decisioni tecnologiche, organizzative e produttive L'articolo Fabbriche intelligenti, quali responsabilità per la sicurezza sul lavoro proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-15T09:46:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+    "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+    "summary": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now underway elsewhere: on real production lines. TARSBOT contends that embodied intelligence will not mature merely by attaching a large language model (LLM) to a robot. Industrial dep",
+    "source": "IEEE Spectrum AI",
+    "date": "2026-12-15T09:00:02+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "Alleged Nvidia Chip Smuggler Resigns Following US Charges",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling",
+    "summary": "A Chinese businessman accused of smuggling Nvidia Corp. chips into the country has stepped down as chairman of his electronics company just days after the US named him in an indictment.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-15T08:48:01+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "Nvidia Said to Give Amazon Buy Now, Pay Later Chips Deal",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-15/nvidia-said-to-give-amazon-buy-now-pay-later-chips-deal-video",
+    "summary": "Nvidia is giving Amazon up to a year to pay for its AI hardware, according to a report by the Financial Times. The contract gives Amazon 364 days to pay for deliveries of Nvidia’s most advanced graphics processing units, the FT said, citing unnamed people familiar with the terms. Bloomberg's Anthony Stephens has more. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-15T07:44:53+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "Alibaba Exec’s Firm Was Alleged Nvidia Smuggler's Client",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-15/alibaba-exec-s-firm-was-alleged-nvidia-smuggler-s-client-video",
+    "summary": "A Shanghai firm controlled by an Alibaba Group Holding Ltd. executive was a big customer for computing from companies affiliated with Megaspeed founder Alice Huang and Shuwei “Sam” Shao. Previously unreported corporate data and government filings illustrate how Alibaba is connected within China to a network of companies associated with Huang and Shao, central figures of investigations into diversion of Nvidia Corp. chips to China. Bloomberg's Stephen Carroll has more details. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-15T07:19:53+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "Nvidia Lets Amazon Delay AI Chip Payments for Up to a Year, FT Reports",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says",
+    "summary": "Nvidia Corp. is giving Amazon.com Inc. up to a year to pay for its AI hardware, helping the e-commerce company lower upfront costs, according to a report by the Financial Times.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-15T06:55:51+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "Oracle’s Cloud Revenue Doubles",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-15/oracle-s-cloud-revenue-doubles-video",
+    "summary": "Oracle reported quarterly cloud sales that more than doubled on demand for artificial intelligence work. Revenue in the cloud infrastructure jumped to $10 billion in the fiscal second quarter, which ended Nov. 30. Bloomberg's Neil Campling reports. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-15T06:46:29+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "Alibaba Exec’s Firm Was a Client of Alleged Nvidia Smuggler",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/alibaba-executive-firm-client-alleged-nvidia-smuggler-megaspeed-alice-huang-shuwei-sam-shao",
+    "summary": "A Shanghai firm controlled by an Alibaba Group Holding Ltd. executive was a big customer for computing from companies affiliated with Megaspeed founder Alice Huang and Shuwei “Sam” Shao, central figures of investigations into diversion of Nvidia Corp. chips to China.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-15T06:36:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
+    "title": "OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+    "summary": "OpenAI has begun tapping Chinese advertising firms in an effort to boost revenue ahead of a closely watched stock market debut next year.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-15T04:00:03+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-15"
+  },
+  {
     "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
     "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
     "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
@@ -2776,106 +2976,6 @@
     "source": "Bloomberg Tech",
     "date": "2026-12-08T12:17:43+00:00",
     "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-08"
-  },
-  {
-    "title": "Nvidia Lawyer Testimony Counters CEO Huang’s Memory Failures",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/nvidia-lawyer-testimony-counters-huang-s-memory-failures-video",
-    "summary": "Nvidia General Counsel Tim Teter’s sworn testimony to lawmakers last Wednesday conflicts sharply with CEO Jensen Huang’s responses from a day earlier. The billionaire CEO said “I don’t know” or “I don’t recall” 260 times in response to legislators’ questions, while Teter pointed to Huang’s command over a range of information. Tyler Kendall reports on Bloomberg Television. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-08T11:54:30+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-08"
-  },
-  {
-    "title": "O'Hanley: AI Investment Goes Beyond Infrastructure",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/o-hanley-ai-investment-should-go-beyond-infrastructure-video",
-    "summary": "State Street's Chairman & CEO Ron O’Hanley spoke to Bloomberg’s Abeer Abu Omar on Horizons Middle East & Africa on the sidelines of Abu Dhabi Finance Week to discuss the firm’s regional ambitions, his 2027 market outlook, asset allocation strategies and concentration risks in the AI trade. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-08T11:42:13+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-08"
-  },
-  {
-    "title": "New York Times sues SpaceX over Grok copyright infringement",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-    "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely […]",
-    "source": "The Verge AI",
-    "date": "2026-12-08T06:35:34-05:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-08"
-  },
-  {
-    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-    "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08T11:00:00+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-08"
-  },
-  {
-    "title": "GenAI in azienda: rischi, controlli e strategie di Security AI",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/cybersecurity/genai-in-azienda-rischi-controlli-e-strategie-di-security-ai/",
-    "summary": "L’uso della GenAI in azienda amplia la superficie di rischio: dati riservati nei prompt, strumenti non autorizzati e attacchi ai modelli richiedono controlli specifici. Dalla mappatura dei servizi alle policy, fino al supporto degli MSP, la Security AI aiuta a governare accessi, informazioni e interazioni L'articolo GenAI in azienda: rischi, controlli e strategie di Security AI proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-08T10:00:00+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-08"
-  },
-  {
-    "title": "Agentic AI, come cambia il cybercrime quando gli attacchi si adattano",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/cybersecurity/agentic-ai-come-cambia-il-cybercrime-quando-gli-attacchi-si-adattano/",
-    "summary": "Un agente AI può cambiare comportamento in base a ciò che accade mentre svolge un compito. Nel cybercrime questa autonomia potrebbe rendere più difficili da riconoscere il phishing e le intrusioni. Per imprese e pubbliche amministrazioni crescono il peso del monitoraggio e la necessità di governare permessi e responsabilità L'articolo Agentic AI, come cambia il cybercrime quando gli attacchi si adattano proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-08T09:24:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-08"
-  },
-  {
-    "title": "Token Volume Is Problem in AI Trade, BofA's Raedler Says",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/token-volume-is-problem-in-ai-trade-bofa-s-raedler-says-video",
-    "summary": "Sebastian Raedler, Bank of America's global research European equity strategy head, discusses the current market situation and artificial intelligence trade. \"Effectively, you have a very strong global growth environment, but sitting on a very fragile foundation,\" he tells Bloomberg Television. Raedler adds that AI token prices are down 50% due to competition and \"revenues have flatlined since effectively late June.\" (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-08T09:04:45+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-08"
-  },
-  {
-    "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-    "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-    "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
-    "source": "Wired",
-    "date": "2026-12-08T08:53:06+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-08"
-  },
-  {
-    "title": "AI Act, l’esenzione per la ricerca non ferma i rischi degli agenti AI in azienda",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/ai-act-lesenzione-per-la-ricerca-non-ferma-i-rischi-degli-agenti-ai-in-azienda/",
-    "summary": "L’AI Act prevede due esclusioni per la ricerca. In azienda, però, il profilo di rischio cambia quando un agente accede a dati riservati, modifica il CRM o contatta i clienti. Permessi, registri e procedure di arresto rendono quel passaggio verificabile L'articolo AI Act, l’esenzione per la ricerca non ferma i rischi degli agenti AI in azienda proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-08T08:00:00+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-08"
-  },
-  {
-    "title": "Millennium expands access to OpenAI models and expertise",
-    "url": "https://openai.com/index/millennium-expands-openai-access",
-    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-    "source": "OpenAI Blog",
-    "date": "2026-12-08T05:00:00+00:00",
-    "category": "tools_products",
     "_slot": "afternoon",
     "_slot_date": "2026-12-08"
   }
