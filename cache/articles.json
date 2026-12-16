@@ -1,5 +1,265 @@
 [
   {
+    "title": "Trust in Depth at work: Let agents do more, on your terms",
+    "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+    "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you delegate work that's hard to undo.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-16T16:43:51+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "OpenAI thinks AI agents need to get simpler",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+    "source": "The Verge AI",
+    "date": "2026-12-16T11:33:19-05:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-16/nvidia-plunges-50-from-high-on-huang-scrutiny-video",
+    "summary": "The drama surrounding Nvidia Corp. sent the stock tumbling 50% from its all-time high on Tuesday, as its historically volatile run continues amid intense public scrutiny of Chief Executive Officer Jensen Huang.\nThe rout has erased about $2.9 trillion in market valuation. Meanwhile, a measure of 30-day realized volatility in Nvidia’s stock is the highest it has been at any time in the last 20 years, aside from the Covid pandemic in 2020 and the global financial crisis in 2008, according to data c",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-16T16:15:23+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "Anthropic Rebounds; STMicroelectronics Moves on Amazon Deal | Stock Movers",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-16/anthropic-rebounds-stmicroelectronics-amazon-deal-video",
+    "summary": "On this episode of Stock Movers:\n\n- Anthropic (ANT) shares are rebounding along with the general tech sector this morning. Technology stocks drove US equity futures higher in the latest attempt at a recovery after strong early gains gave way to losses in each of the past two sessions.\n- STMicroelectronics (STM) sis moving after it announced it has expanded its relationship with Amazon Web Services, adding a second multibillion-dollar supply deal with the US tech company to deliver lasers for art",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-16T16:08:59+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "The Solution to AI Slop Code May Be Formal Verification",
+    "url": "https://spectrum.ieee.org/formal-verification-code",
+    "summary": "Step aside, vibe coding —software has entered its “ vericoding ” era. As generative AI tools produce code faster, software developers struggle to keep up with reviewing the deluge of AI-generated code . AI models are also swiftly exposing hidden code vulnerabilities , while hackers increasingly exploit AI to create and circulate vibecoded cyberattacks . The need to prove software accuracy and security has never been more vital. This is where formal verification comes in. It entails writing a mat",
+    "source": "IEEE Spectrum AI",
+    "date": "2026-12-16T16:00:02+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "Anthropic, Arm Partner on Standard for AI to Operate Devices",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices",
+    "summary": "Anthropic PBC is partnering with Arm Holdings Plc on a software standard that allows artificial intelligence tools like Claude to work better with robotics, science, manufacturing and other hardware, letting its technology control devices across industries.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-16T16:00:00+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "summary": "Gemini Titanium logo on a metallic blue background",
+    "source": "Google AI Blog",
+    "date": "2026-12-16T16:00:00+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+    "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T15:54:58+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "Photoshop and Lightroom will let you disable generative AI",
+    "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+    "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]",
+    "source": "The Verge AI",
+    "date": "2026-12-16T10:45:27-05:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+    "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+    "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T15:34:04+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "AI nella manifattura, come cambiare l’impresa partendo dalle persone",
+    "url": "https://www.agendadigitale.eu/industria-5-0/ai-nella-manifattura-come-cambiare-limpresa-partendo-dalle-persone/",
+    "summary": "L’intelligenza artificiale nella manifattura può creare valore quando l’impresa parte dai problemi reali e coinvolge chi conosce i processi. Un caso aziendale mette al centro formazione, governance e sperimentazione L'articolo AI nella manifattura, come cambiare l’impresa partendo dalle persone proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-16T15:22:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "Nvidia Would Remain ‘Exceptional Company’ Without Huang, Ferragu Says",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-16/nvidia-would-remain-exceptional-without-huang-ferragu-video",
+    "summary": "“Jensen is not worth half Nvidia,” says Pierre Ferragu, managing director at New Street Research. “What’s priced into the stock price goes far, far beyond the risk of Jensen moving on,” Ferragu says on “Bloomberg Surveillance.” (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-16T15:01:04+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
+    "summary": "OpenAI said it’s been able to persuade more website owners to unblock its artificial intelligence assistant, a key development in its push to bring so-called AI agents into the mainstream.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-16T14:44:46+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "Nvidia Moves Part of Healthcare Role to New VP in Huang Fallout",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-promotes-healthcare-executive-after-huang-affair-with-vp",
+    "summary": "Nvidia Corp. has given some of healthcare Vice President Kimberly Powell’s responsibilities to another executive on an interim basis while she’s on leave following revelations of an affair with Chief Executive Officer Jensen Huang, a person familiar with the matter said.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-16T14:38:14+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "Complessità industriale, il costo nascosto che frena la competitività",
+    "url": "https://www.agendadigitale.eu/industria-5-0/complessita-industriale-il-costo-nascosto-che-frena-la-competitivita/",
+    "summary": "Processi stratificati, eccezioni ricorrenti e sistemi ridondanti generano costi nascosti e riducono la competitività industriale. Come distinguere la complessità utile da quella superflua e recuperare il controllo operativo attraverso standardizzazione, digitalizzazione e intelligenza artificiale L'articolo Complessità industriale, il costo nascosto che frena la competitività proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-16T14:29:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T14:00:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "Lutnick Avoiding ‘Responsibility for Anything,’ Says Sen. Tillis",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-avoiding-responsibility-for-anything-tillis-video",
+    "summary": "Senator Thom Tillis, a Republican from North Carolina, previews Thursday’s Senate hearing on Nvidia and what he wants to hear from Commerce Secretary Howard Lutnick. Tillis also says the “gap is widening” between Congressional Republicans and the White House on chip controls to China. He speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-16T13:55:09+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "ChatGPT nelle sentenze, perché il Csm ha censurato la giudice di Torino",
+    "url": "https://www.agendadigitale.eu/documenti/giustizia-digitale/chatgpt-nelle-sentenze-perche-il-csm-ha-censurato-la-giudice-di-torino/",
+    "summary": "L’uso dell'AI nelle sentenze pone una questione di responsabilità: anche quando l’intelligenza artificiale interviene soltanto sulla forma, spetta al magistrato verificarne il risultato. Il caso disciplinare di Torino rende concreto questo rischio L'articolo ChatGPT nelle sentenze, perché il Csm ha censurato la giudice di Torino proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-16T13:30:00+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
+    "source": "The Verge AI",
+    "date": "2026-12-16T08:13:06-05:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]",
+    "source": "The Verge AI",
+    "date": "2026-12-16T08:00:00-05:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "Making data security an advantage in the AI era",
+    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+    "source": "MIT Tech Review",
+    "date": "2026-12-16T13:00:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "Hugging Face Memo Series",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "summary": "",
+    "source": "HuggingFace Blog",
+    "date": "2026-12-16T12:20:44+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "AI shopping is glitchy, messy, and maybe great for business",
+    "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+    "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]",
+    "source": "The Verge AI",
+    "date": "2026-12-16T07:00:00-05:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
+    "url": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
+    "summary": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.",
+    "source": "Wired",
+    "date": "2026-12-16T11:30:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+    "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+    "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
+    "source": "Wired",
+    "date": "2026-12-16T11:00:00+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
+    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "summary": "Muse app will be available only on iOS in India at launch",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T03:42:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-16"
+  },
+  {
     "title": "Japan Unicorn’s 80% Valuation Cut Is a Lesson in the Power of AI",
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/japan-unicorn-s-80-valuation-cut-is-a-lesson-in-the-power-of-ai",
     "summary": "A stock exchange listing is often a catalyst in the growth of a rising company. For news aggregator app developer SmartNews Inc. it marked a surrender to the devastation its business model faces from artificial intelligence.",
@@ -2715,156 +2975,6 @@
     "summary": "Electricity supply is the biggest constraint on the AI infrastructure boom, according to executives from Brookfield Asset Management and Apollo Global Management Inc.",
     "source": "Bloomberg Tech",
     "date": "2026-12-09T16:58:16+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-09"
-  },
-  {
-    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-    "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-    "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-09T16:30:00+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-09"
-  },
-  {
-    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-    "source": "OpenAI Blog",
-    "date": "2026-12-09T16:00:00+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-09"
-  },
-  {
-    "title": "Venture Investor Warns of ‘Some Truly Catastrophic Losses’ in AI",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/startup-investor-warns-of-truly-catastrophic-losses-in-ai",
-    "summary": "Venture capitalists will make “truly catastrophic losses” from some of their investments in artificial intelligence because the biggest technology firms can copy and outspend the most successful startups, an early-stage AI investor has warned.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-09T15:50:54+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-09"
-  },
-  {
-    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-    "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-09T15:25:26+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-09"
-  },
-  {
-    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-    "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
-    "source": "MIT Tech Review",
-    "date": "2026-12-09T14:54:05+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-09"
-  },
-  {
-    "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-    "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-    "summary": "Google has launched its own breed of cute little AI helpers.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-09T14:30:00+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-09"
-  },
-  {
-    "title": "Google is rolling out its Gemini AI agent for work",
-    "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-    "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]",
-    "source": "The Verge AI",
-    "date": "2026-12-09T09:30:00-05:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-09"
-  },
-  {
-    "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-    "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-    "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-09T14:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-09"
-  },
-  {
-    "title": "Data center, energia e territori: le scelte per l’Italia",
-    "url": "https://www.agendadigitale.eu/infrastrutture/data-center/data-center-energia-e-territori-le-scelte-per-litalia/",
-    "summary": "La crescita dei data center alimentati dall’intelligenza artificiale porta investimenti e nuova domanda elettrica, ma concentra costi e pressioni sulle reti in territori specifici. In Italia il consenso dipenderà dalla trasparenza sui consumi, dalla distribuzione dei benefici e dalla capacità di pianificare gli insediamenti L'articolo Data center, energia e territori: le scelte per l’Italia proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-09T13:12:00+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-09"
-  },
-  {
-    "title": "The Download: AI maps the world, and reverse game theory",
-    "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into…",
-    "source": "MIT Tech Review",
-    "date": "2026-12-09T13:10:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-09"
-  },
-  {
-    "title": "Testi generati con l’AI negli uffici pubblici: quando serve dichiararlo?",
-    "url": "https://www.agendadigitale.eu/cittadinanza-digitale/testi-generati-con-lai-negli-uffici-pubblici-quando-serve-dichiararlo/",
-    "summary": "L’obbligo di dichiarare i contenuti generati con l’IA mette le amministrazioni davanti a un equilibrio delicato: garantire trasparenza senza ridurre il controllo umano a una formalità. Tra AI Act e norme italiane, il fascicolo informatico può documentare l’uso degli algoritmi e la verifica delle decisioni pubbliche L'articolo Testi generati con l’AI negli uffici pubblici: quando serve dichiararlo? proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-09T13:09:00+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-09"
-  },
-  {
-    "title": "Formazione AI Act, l’articolo 4 non basta: gli obblighi da conoscere",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/formazione-ai-act-larticolo-4-non-basta-gli-obblighi-da-conoscere/",
-    "summary": "La riscrittura dell’articolo 4 dell’AI Act rende più flessibili le misure di alfabetizzazione, ma non cancella gli obblighi di formazione per chi supervisiona sistemi ad alto rischio. Tra trasparenza, responsabilità degli enti e norme ISO, le imprese devono integrare competenze e procedure operative L'articolo Formazione AI Act, l’articolo 4 non basta: gli obblighi da conoscere proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-09T12:56:00+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-09"
-  },
-  {
-    "title": "Il passaggio alle medie nell’era dell’AI, come si impara a diventare autonomi",
-    "url": "https://www.agendadigitale.eu/scuola-digitale/il-passaggio-alle-medie-nellera-dellai-come-si-impara-a-diventare-autonomi/",
-    "summary": "Alle medie cambiano insegnanti, regole e amicizie. Mentre gli studenti imparano a organizzarsi e cercano il proprio posto nel gruppo, l’intelligenza artificiale entra nello studio quotidiano. La sfida per la scuola è insegnare a usare quell’aiuto senza delegare il ragionamento L'articolo Il passaggio alle medie nell’era dell’AI, come si impara a diventare autonomi proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-09T12:45:55+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-09"
-  },
-  {
-    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-    "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-    "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
-    "source": "TechCrunch AI",
-    "date": "2026-12-09T12:00:00+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-09"
-  },
-  {
-    "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-    "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across […]",
-    "source": "The Verge AI",
-    "date": "2026-12-09T07:00:00-05:00",
     "category": "other",
     "_slot": "afternoon",
     "_slot_date": "2026-12-09"
