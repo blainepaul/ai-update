@@ -1,5 +1,125 @@
 [
   {
+    "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+    "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+    "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+    "source": "Wired",
+    "date": "2026-12-20T10:30:00+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-20"
+  },
+  {
+    "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+    "url": "https://www.alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks",
+    "summary": "I recommend reading this post on METR's notes post page. Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of reward hacking include finding and using a hidden answer key , exploiting the grader’s blind spots , and tampering with the evaluation itself . In this post, I investigate reward hacking behaviors of 14 LLMs released between February and September 2026 on 39 tasks from METR’s Ti",
+    "source": "AI Alignment Forum",
+    "date": "2026-12-19T23:45:21+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-20"
+  },
+  {
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "source": "TechCrunch AI",
+    "date": "2026-12-19T20:43:28+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-20"
+  },
+  {
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "source": "TechCrunch AI",
+    "date": "2026-12-19T20:05:57+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-20"
+  },
+  {
+    "title": "AI Investment Cycle Faces New Financing Challenges",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video",
+    "summary": "Ann Miletti, Head of Equity Investments at Allspring Global Investments, joins Bloomberg This Weekend to discuss why she believes the AI earnings cycle has peaked as investors increasingly scrutinize the financing of AI infrastructure and returns on capital spending. Speaking with hosts David Gura and Christina Ruffini, Miletti highlights investment opportunities beyond megacap technology stocks, including health care, and explains why she expects market volatility to persist in 2027. (Source: B",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-19T18:24:13+00:00",
+    "category": "business_investment",
+    "_slot": "morning",
+    "_slot_date": "2026-12-20"
+  },
+  {
+    "title": "US Chip Export Controls Face Mounting Scrutiny",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-19/us-chip-export-controls-face-mounting-scrutiny-video",
+    "summary": "Emily Harding, Director of the Intelligence, National Security and Technology Program at the Center for Strategic and International Studies, joins Bloomberg This Weekend to discuss weaknesses in US chip export controls and the uncertainty surrounding potential espionage charges against Alice Huang. Speaking with hosts David Gura and Christina Ruffini, Harding explains how stronger legislation, corporate accountability and multiple layers of security could help prevent advanced AI chips from reac",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-19T17:20:38+00:00",
+    "category": "policy_regulation",
+    "_slot": "morning",
+    "_slot_date": "2026-12-20"
+  },
+  {
+    "title": "The year AI got better, and the backlash got worse",
+    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+    "source": "The Verge AI",
+    "date": "2026-12-19T10:00:00-05:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-20"
+  },
+  {
+    "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+    "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "summary": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+    "source": "Interconnects",
+    "date": "2026-12-19T14:24:43+00:00",
+    "category": "ethics_safety",
+    "_slot": "morning",
+    "_slot_date": "2026-12-20"
+  },
+  {
+    "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+    "url": "https://spectrum.ieee.org/california-deepfake-law",
+    "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the ",
+    "source": "IEEE Spectrum AI",
+    "date": "2026-12-19T14:00:01+00:00",
+    "category": "ethics_safety",
+    "_slot": "morning",
+    "_slot_date": "2026-12-20"
+  },
+  {
+    "title": "Of course AI can’t make GTA VI",
+    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+    "source": "The Verge AI",
+    "date": "2026-12-19T09:00:00-05:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-20"
+  },
+  {
+    "title": "Trump’s Asia Policy Raises Risks for US Allies",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video",
+    "summary": "Bloomberg’s Jeff Mason and Adam Farrar join Bloomberg This Weekend to discuss President Donald Trump’s suggestion that he could withdraw US troops from South Korea and how his remarks on Taiwan’s semiconductor industry raise questions about US foreign policy and American AI ambitions. Speaking with hosts David Gura and Christina Ruffini, they also examine tensions between Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick amid the ongoing controversy surrounding Nvidia. (Sour",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-19T13:12:02+00:00",
+    "category": "policy_regulation",
+    "_slot": "morning",
+    "_slot_date": "2026-12-20"
+  },
+  {
+    "title": "Our favorite Installer things of 2026",
+    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+    "source": "The Verge AI",
+    "date": "2026-12-19T08:00:00-05:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-20"
+  },
+  {
     "title": "China’s Wang Warns Against Unchecked AI Development, Competition",
     "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
     "summary": "Chinese Foreign Minister Wang Yi warned against unchecked artificial intelligence development and competition, and called for stronger international safeguards to address risks posed by the technology.",
@@ -2458,105 +2578,5 @@
     "category": "other",
     "_slot": "afternoon",
     "_slot_date": "2026-12-13"
-  },
-  {
-    "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders",
-    "summary": "Australian Prime Minister Anthony Albanese will seek assurances from top artificial intelligence leaders that they are helping to strengthen online security after a wave of cyberassaults on some of the nation’s companies and public services.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-13T00:07:45+00:00",
-    "category": "policy_regulation",
-    "_slot": "morning",
-    "_slot_date": "2026-12-13"
-  },
-  {
-    "title": "Google may have paused its work with data labeling startup Mercor",
-    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-    "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-12T20:50:56+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-12"
-  },
-  {
-    "title": "Researchers derailed AI cyberattacks with video games",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-    "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
-    "source": "The Verge AI",
-    "date": "2026-12-12T14:13:02-05:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-12"
-  },
-  {
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-12T18:00:00+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-12"
-  },
-  {
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-    "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-12T17:27:55+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-12"
-  },
-  {
-    "title": "OpenAI’s new water and power numbers are missing the big picture",
-    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-    "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
-    "source": "The Verge AI",
-    "date": "2026-12-12T12:24:57-05:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-12"
-  },
-  {
-    "title": "Nvidia, mossa anti contrabbando: si fa garante dei propri clienti",
-    "url": "https://www.agendadigitale.eu/infrastrutture/nvidia-mossa-anti-contrabbando-si-fa-garante-dei-propri-clienti/",
-    "summary": "Il 10 dicembre Jensen Huang ha proposto al Congresso americano di tenere la proprietà dei sistemi che i cloud regionali usano, contro il rischio contrabbando capacità AI verso la Cina. Intanto il rapporto trimestrale di Nvidia mostra 118 miliardi di dollari di garanzie, mentre Nscale ferma un cantiere pensato per Anthropic L'articolo Nvidia, mossa anti contrabbando: si fa garante dei propri clienti proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-12T15:40:21+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-12"
-  },
-  {
-    "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
-    "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
-    "summary": "See also: https://www.apolloresearch.ai/blog/scheming-assessments Summary In this post, we describe Scheming assessments, which is our program for embedded evaluations. It includes Part 1: Training run assessments: Understand the dynamics of the training process and whether they reinforce scheming cognition. Part 2: Evaluation assessments: Check whether the developer's evaluations and red teaming would have caught a scheming model. Part 3: Oversight assessments: Check whether a scheming model ac",
-    "source": "AI Alignment Forum",
-    "date": "2026-12-12T14:06:06+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-12"
-  },
-  {
-    "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
-    "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
-    "summary": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful chips is one thing. Enforcing where the chips are and who is using them is another. Last month IEEE Spectrum reported on a handful of efforts to locate restricted AI chips. Some of those methods involved requiring the chip to send a signal t",
-    "source": "IEEE Spectrum AI",
-    "date": "2026-12-12T14:00:01+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-12"
-  },
-  {
-    "title": "Nvidia’s Business Model Faces Major Overhaul",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video",
-    "summary": "Bloomberg News Senior Editor for Technology and Strategic Industries Mike Shepard joins Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss Nvidia’s plans to retain ownership of chips supplied to regional cloud providers to prevent illegal diversion to China and the potential implications for its business model. Shepard also examines the divide between Nvidia CEO Jensen Huang and Anthropic CEO Dario Amodei over AI export controls and the scrutiny facing Commerce Secretary Howard Lu",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-12T12:53:21+00:00",
-    "category": "ethics_safety",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-12"
   }
 ]
