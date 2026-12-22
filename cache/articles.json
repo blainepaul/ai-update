@@ -1,5 +1,445 @@
 [
   {
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-22T13:33:18+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Chip Selloff Stalls Year-End Rally; Congress Passes China Chip Curbs; Trump to Meet Eisenkot",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-brief-12-22-2026-video",
+    "summary": "US equity futures fall as the prospect of tighter restrictions on chip exports to China fuels a global selloff in semiconductor stocks. Legislation restricting China’s access to AI chips clears the House and heads to President Trump’s desk, while China threatens to retaliate. President Trump is also set to meet Israeli Prime Minister Gadi Eisenkot for the first time since Eisenkot unseated Benjamin Netanyahu. State Street’s Cayla Seder joins “Bloomberg Brief” to discuss the chip selloff. (Source",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-22T12:50:32+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Investors See AI Capex Peaking by 2028, Barclays Survey Shows",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/investors-see-ai-capex-peaking-by-2028-barclays-survey-shows",
+    "summary": "The artificial intelligence spending boom that has fueled record-breaking equity rallies and bouts of sharp volatility will peak by 2028, according to most investors in a Barclays Plc survey.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-22T12:35:09+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Anthropic, OpenAI Costs Force Changes at Tech Firms Like Perplexity, Harvey",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey",
+    "summary": "A look inside the balance sheets of some of tech’s hottest companies.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-22T12:00:12+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Dagli operai ai dirigenti, come l’AI ribalta le gerarchie del lavoro",
+    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/etica-regole-societa/dagli-operai-ai-dirigenti-come-lai-ribalta-le-gerarchie-del-lavoro/",
+    "summary": "Dirigenti finanziari, statistici e analisti dei dati figurano tra i profili più esposti all’intelligenza artificiale. Ma esposizione e rischio di sostituzione non coincidono. In Italia, le imprese che adottano l’IA investono più spesso nel welfare e nella sicurezza sul lavoro L'articolo Dagli operai ai dirigenti, come l’AI ribalta le gerarchie del lavoro proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-22T12:00:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Come orchestrare la supply chain con AI e piattaforme integrate",
+    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/come-orchestrare-la-supply-chain-con-ai-e-piattaforme-integrate/",
+    "summary": "L’orchestrazione della supply chain richiede più della digitalizzazione delle singole attività. In uno scenario incerto, intelligenza artificiale, software aggiornabili e coordinamento dei flussi logistici diventano leve di resilienza e competitività L'articolo Come orchestrare la supply chain con AI e piattaforme integrate proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-22T11:39:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Psicologi e AI, quasi sei su dieci la usano: ora servono regole",
+    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/etica-regole-societa/psicologi-e-ai-quasi-sei-su-dieci-la-usano-ora-servono-regole/",
+    "summary": "Quasi sei psicologi su dieci dichiarano di aver già usato strumenti di intelligenza artificiale nel lavoro, ma formazione e indicazioni condivise restano nodi aperti. Dalla protezione dei dati alla relazione con i pazienti, la professione si confronta con opportunità, rischi e responsabilità L'articolo Psicologi e AI, quasi sei su dieci la usano: ora servono regole proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-22T11:34:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "AI, chi decide i limiti alla velocità dello sviluppo",
+    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/etica-regole-societa/chi-decide-i-limiti-alla-velocita-dello-sviluppo-dellai/",
+    "summary": "Anthropic ha sperimentato un periodo di attesa di 14 giorni per limitare l’uso di un nuovo modello nello sviluppo dell’AI. OpenAI propone invece la perplexity come parametro condiviso. L’Europa dispone di un terzo criterio, basato sulla potenza di calcolo impiegata. L'articolo AI, chi decide i limiti alla velocità dello sviluppo proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-22T11:24:54+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Video AI scritti come codice: la marcatura europea rischia di perderli",
+    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/etica-regole-societa/video-ai-scritti-come-codice-la-marcatura-europea-rischia-di-perderli/",
+    "summary": "Claude Opus 5.6 produce video realistici scrivendo software. Gli orientamenti europei escludono il codice sorgente dall’obbligo di marcatura: un possibile punto debole delle regole sulla trasparenza dei contenuti sintetici L'articolo Video AI scritti come codice: la marcatura europea rischia di perderli proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-22T11:22:18+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "OpenAI’s New Tool Is Futuristic But Impractical",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-22/openai-s-new-tool-is-futuristic-but-impractical",
+    "summary": "Last week, OpenAI released Skydive, a futuristic ChatGPT feature that lets users control their computers by voice at speeds meant to match or exceed what humans are capable of. Natalie Lung got hands-on with the tool. Here’s what she found. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-22T11:00:39+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "OpenAI Skydive Review: How Well Can ChatGPT Run Your Computer by Voice?",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice",
+    "summary": "The voice control feature has promise, but high costs and privacy concerns make it better suited for specific tasks, not all-day assistance.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-22T11:00:18+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Meta Muses can now talk to each other",
+    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]",
+    "source": "The Verge AI",
+    "date": "2026-12-22T05:41:22-05:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "AI Cyberattacks Are Overwhelming the World's Cyber Defense Firms",
+    "url": "https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms",
+    "summary": "New AI tools have changed the speed, scale and cost of cyberattacks.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-22T10:30:14+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Soaring AI Costs Fuel a New Market for Stolen Computing Power",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/soaring-ai-costs-fuel-a-new-market-for-stolen-computing-power",
+    "summary": "AI startups are on the hunt for a new type of attack targeting an increasingly valuable asset: computing power.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-22T10:04:05+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "SAP in Talks to Buy Pigment in Biggest Deal Under CEO Klein",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/sap-in-exclusive-talks-to-buy-french-excel-challenger-pigment",
+    "summary": "SAP SE is in exclusive talks to acquire Pigment, a French startup developing artificial intelligence software for enterprises that was valued at $2.3 billion in an October financing round.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-22T08:39:49+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Japan Says US Chip Curbs Could Hurt Others’ Sovereignty",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/japan-says-us-chip-curbs-could-hurt-other-nations-sovereignty",
+    "summary": "New US measures to further curb China’s access to AI chip technology may undermine the right of other nations to make decisions over export controls, Japan’s Trade Minister Ryosei Akazawa said.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-22T06:56:27+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Nvidia Supplier Ibiden’s Capacity Is Almost Fully Booked to 2035",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
+    "summary": "Nvidia Corp. supplier Ibiden Co.’s existing and planned production capacity is nearly fully booked through 2035, according to its chief executive officer, who stressed that AI hardware demand remains strong despite recent market volatility.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-22T03:37:16+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "UK Mulls How to Tax AI Before Profits Shift From Workers to Bots",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-mulls-how-to-tax-ai-before-profits-shift-from-workers-to-bots",
+    "summary": "The UK faces growing calls to tax artificial intelligence while the technology risks tearing a hole in the public finances.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-22T00:01:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+    "source": "The Verge AI",
+    "date": "2026-12-21T18:05:26-05:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T21:55:48+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+    "source": "Wired",
+    "date": "2026-12-21T21:52:38+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T21:35:40+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+    "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+    "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-21T21:20:55+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T20:14:47+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+    "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-21T19:58:28+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+    "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-21T19:48:44+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Machines I Built in My Sleep",
+    "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+    "summary": "Led by Opus 5.6, things are changing fast",
+    "source": "One Useful Thing",
+    "date": "2026-12-21T19:38:51+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "summary": "Pricing will remain the same for both models.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T19:30:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Why biologists sense an AI reckoning ahead",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+    "source": "MIT Tech Review",
+    "date": "2026-12-21T19:26:41+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+    "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-21T19:01:49+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+    "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+    "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each linkage decision traceable and cheap to repeat at scale.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-21T19:00:09+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+    "source": "The Verge AI",
+    "date": "2026-12-21T14:00:00-05:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Cyber security LLM training and long-context inference at TrendAI",
+    "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+    "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-21T18:57:41+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+    "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+    "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-21T18:55:13+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T18:13:37+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "summary": "",
+    "source": "HuggingFace Blog",
+    "date": "2026-12-21T18:12:39+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T18:05:35+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Proton takes on Google Translate with a privacy-focused translation service",
+    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T17:42:29+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "summary": "",
+    "source": "HuggingFace Blog",
+    "date": "2026-12-21T17:08:49+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T17:00:00+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T16:42:11+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+    "source": "Google AI Blog",
+    "date": "2026-12-21T16:00:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
+    "source": "The Verge AI",
+    "date": "2026-12-21T10:00:00-05:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
+    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T14:52:36+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-22"
+  },
+  {
     "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
     "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
     "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
@@ -2128,595 +2568,5 @@
     "category": "tools_products",
     "_slot": "morning",
     "_slot_date": "2026-12-16"
-  },
-  {
-    "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
-    "url": "https://spectrum.ieee.org/tiny-ai-models-china-startup",
-    "summary": "3.4 billion people did not have access to mobile internet in 2025, according to an estimate from the GSM Association , a mobile communications industry group. Many of them are in lower-income countries, where an entry-level phone can cost some people up to 44 percent of their monthly income. For them, the first device capable of running AI models will not be a US $1,000 phone. Most everyday tasks, such as medication reminders or navigation, do not need large AI models, says Thomas Kenny , a seni",
-    "source": "IEEE Spectrum AI",
-    "date": "2026-12-15T13:00:01+00:00",
-    "category": "business_investment",
-    "_slot": "morning",
-    "_slot_date": "2026-12-16"
-  },
-  {
-    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T12:41:58+00:00",
-    "category": "tools_products",
-    "_slot": "morning",
-    "_slot_date": "2026-12-16"
-  },
-  {
-    "title": "Claude now lets you create widgets on iOS and Android",
-    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-    "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T12:24:20+00:00",
-    "category": "models_research",
-    "_slot": "morning",
-    "_slot_date": "2026-12-16"
-  },
-  {
-    "title": "Dai GPT e Gems alle skill per l’AI: come cambia la condivisione",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/soluzioni/dai-gpt-e-gems-alle-skill-per-lai-come-cambia-la-condivisione/",
-    "summary": "Il passaggio dagli assistenti personalizzati alle skill per l’AI consente di distribuire istruzioni, documentazione e strumenti in un formato standard. Ma la condivisione pubblica via link resta un problema di sicurezza: all’Università di Pisa una soluzione sperimentale affida ai prompt il compito di avviare le conversazioni L'articolo Dai GPT e Gems alle skill per l’AI: come cambia la condivisione proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-15T12:12:06+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-16"
-  },
-  {
-    "title": "Can you trust Hugging Face downloads as a metric of success?",
-    "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
-    "summary": "+ a constant acceleration in local model adoption across 2026.",
-    "source": "Interconnects",
-    "date": "2026-12-15T12:02:51+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Startup Investors Target Robotics, AI Agents for Next Breakout Hits",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/startup-investors-target-robotics-ai-agents-for-next-breakout-hits",
-    "summary": "After Anthropic’s IPO, venture capital investors seek the next AI success stories",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-15T12:02:01+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-    "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T12:00:00+00:00",
-    "category": "business_investment",
-    "_slot": "morning",
-    "_slot_date": "2026-12-16"
-  },
-  {
-    "title": "In 2026, AI entertainment was still too sloppy for its own good",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-    "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how […]",
-    "source": "The Verge AI",
-    "date": "2026-12-15T07:00:00-05:00",
-    "category": "business_investment",
-    "_slot": "morning",
-    "_slot_date": "2026-12-16"
-  },
-  {
-    "title": "AI Agent Wars Could Leave Consumers With Fewer Choices",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/ai-agent-wars-could-leave-consumers-with-fewer-choices",
-    "summary": "Tech giants are rolling out agentic AI but not everyone is granting rival agents admission",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-15T11:32:00+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-    "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-    "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device […]",
-    "source": "The Verge AI",
-    "date": "2026-12-15T06:30:59-05:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Dalle frodi all’AI: le tre mosse per proteggere il settore finanziario",
-    "url": "https://www.agendadigitale.eu/sicurezza/dalle-frodi-allai-le-tre-mosse-per-proteggere-il-settore-finanziario/",
-    "summary": "Le minacce al settore finanziario attraversano i confini tra cybersecurity, frodi e sicurezza fisica, mettendo in discussione le difese organizzate per compartimenti. Una strategia convergente punta su collaborazione tra funzioni, resilienza operativa e uso dell’intelligenza artificiale sotto la supervisione dei professionisti L'articolo Dalle frodi all’AI: le tre mosse per proteggere il settore finanziario proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-15T11:24:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "AI e marketing nelle PMI: tre errori che compromettono i risultati",
-    "url": "https://www.agendadigitale.eu/mercati-digitali/ai-e-marketing-nelle-pmi-tre-errori-che-compromettono-i-risultati/",
-    "summary": "L’intelligenza artificiale può accelerare marketing e vendite, ma non risolve le inefficienze organizzative. Qualità dei dati, responsabilità condivise e revisione dei processi sono le condizioni per trasformare l’automazione in valore per le PMI L'articolo AI e marketing nelle PMI: tre errori che compromettono i risultati proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-15T11:21:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "IA nella PA, perché ascoltare conta prima di automatizzare",
-    "url": "https://www.agendadigitale.eu/cittadinanza-digitale/ia-nella-pa-perche-ascoltare-conta-prima-di-automatizzare/",
-    "summary": "La pubblica amministrazione affronta attese, servizi diseguali e una crescente adozione dell’intelligenza artificiale. Distinguere la lentezza subita da quella dedicata all’ascolto può aiutare a progettare servizi più vicini ai bisogni di cittadini e dipendenti, evitando che la tecnologia automatizzi problemi mai compresi L'articolo IA nella PA, perché ascoltare conta prima di automatizzare proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-15T11:10:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Nvidia’s Stock Swings Wildly as Huang Scrutiny Lingers Over Firm",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm",
-    "summary": "The drama surrounding Nvidia Corp. is making its stock historically volatile, and there’s no end in sight as the intense public scrutiny of Chief Executive Officer Jensen Huang refuses to die down.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-15T11:01:57+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Agenti AI, che problema il lancio ritardato in UE",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/soluzioni/agenti-ai-che-problema-il-lancio-ritardato-in-ue/",
-    "summary": "Il 14 dicembre OpenAI e Google hanno lanciato agenti AI che agiscono al posto dell’utente e hanno lasciato fuori lo Spazio economico europeo, senza spiegare perché. I precedenti di agosto e luglio mostrano che la data di arrivo dipende da una scelta aziendale e sposta potere dai regolatori ai fornitori, con effetti sull’applicazione delle regole. L'articolo Agenti AI, che problema il lancio ritardato in UE proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-15T10:52:28+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Google Search e AI nelle scuole: il caso che interroga anche l’Europa",
-    "url": "https://www.agendadigitale.eu/scuola-digitale/google-search-e-ai-nelle-scuole-il-caso-che-interroga-anche-leuropa/",
-    "summary": "Google ha annunciato nuove condizioni per Search e le funzioni di intelligenza artificiale negli account scolastici statunitensi. La vicenda solleva interrogativi sulla libertà di scelta degli istituti, sulla dipendenza dalle piattaforme e sugli strumenti europei per tutelare concorrenza, dati degli studenti e autonomia educativa L'articolo Google Search e AI nelle scuole: il caso che interroga anche l’Europa proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-15T10:25:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-    "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-    "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
-    "source": "Wired",
-    "date": "2026-12-15T10:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Fabbriche intelligenti, quali responsabilità per la sicurezza sul lavoro",
-    "url": "https://www.agendadigitale.eu/people-and-change/fabbriche-intelligenti-quali-responsabilita-per-la-sicurezza-sul-lavoro/",
-    "summary": "L'Industria 5.0 pone la sicurezza sul lavoro al centro delle strategie di innovazione industriale. Intelligenza artificiale, automazione e collaborazione tra persone e macchine possono migliorare la qualità del lavoro, a condizione che il management integri la prevenzione nelle decisioni tecnologiche, organizzative e produttive L'articolo Fabbriche intelligenti, quali responsabilità per la sicurezza sul lavoro proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-15T09:46:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-    "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-    "summary": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now underway elsewhere: on real production lines. TARSBOT contends that embodied intelligence will not mature merely by attaching a large language model (LLM) to a robot. Industrial dep",
-    "source": "IEEE Spectrum AI",
-    "date": "2026-12-15T09:00:02+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Alleged Nvidia Chip Smuggler Resigns Following US Charges",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling",
-    "summary": "A Chinese businessman accused of smuggling Nvidia Corp. chips into the country has stepped down as chairman of his electronics company just days after the US named him in an indictment.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-15T08:48:01+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Nvidia Said to Give Amazon Buy Now, Pay Later Chips Deal",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-15/nvidia-said-to-give-amazon-buy-now-pay-later-chips-deal-video",
-    "summary": "Nvidia is giving Amazon up to a year to pay for its AI hardware, according to a report by the Financial Times. The contract gives Amazon 364 days to pay for deliveries of Nvidia’s most advanced graphics processing units, the FT said, citing unnamed people familiar with the terms. Bloomberg's Anthony Stephens has more. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-15T07:44:53+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Alibaba Exec’s Firm Was Alleged Nvidia Smuggler's Client",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-15/alibaba-exec-s-firm-was-alleged-nvidia-smuggler-s-client-video",
-    "summary": "A Shanghai firm controlled by an Alibaba Group Holding Ltd. executive was a big customer for computing from companies affiliated with Megaspeed founder Alice Huang and Shuwei “Sam” Shao. Previously unreported corporate data and government filings illustrate how Alibaba is connected within China to a network of companies associated with Huang and Shao, central figures of investigations into diversion of Nvidia Corp. chips to China. Bloomberg's Stephen Carroll has more details. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-15T07:19:53+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Nvidia Lets Amazon Delay AI Chip Payments for Up to a Year, FT Reports",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says",
-    "summary": "Nvidia Corp. is giving Amazon.com Inc. up to a year to pay for its AI hardware, helping the e-commerce company lower upfront costs, according to a report by the Financial Times.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-15T06:55:51+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Oracle’s Cloud Revenue Doubles",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-15/oracle-s-cloud-revenue-doubles-video",
-    "summary": "Oracle reported quarterly cloud sales that more than doubled on demand for artificial intelligence work. Revenue in the cloud infrastructure jumped to $10 billion in the fiscal second quarter, which ended Nov. 30. Bloomberg's Neil Campling reports. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-15T06:46:29+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Alibaba Exec’s Firm Was a Client of Alleged Nvidia Smuggler",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/alibaba-executive-firm-client-alleged-nvidia-smuggler-megaspeed-alice-huang-shuwei-sam-shao",
-    "summary": "A Shanghai firm controlled by an Alibaba Group Holding Ltd. executive was a big customer for computing from companies affiliated with Megaspeed founder Alice Huang and Shuwei “Sam” Shao, central figures of investigations into diversion of Nvidia Corp. chips to China.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-15T06:36:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
-    "summary": "OpenAI has begun tapping Chinese advertising firms in an effort to boost revenue ahead of a closely watched stock market debut next year.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-15T04:00:03+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
-    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-    "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T00:46:47+00:00",
-    "category": "business_investment",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "OpenAI’s Skydive Brings Mac Voice Control, Privacy Risks",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-15/openai-s-skydive-brings-mac-voice-control-privacy-risks-video",
-    "summary": "OpenAI is rolling out a new ChatGPT feature called Skydive that lets users control their Mac computers by voice, enabling actions such as opening applications, writing messages and managing windows. Bloomberg’s Mark Gurman says the tool is arriving at a time when Apple is still struggling to compete in the AI field, noting that the iPhone and computer maker risks becoming a hardware platform for rival software agents. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-15T00:17:44+00:00",
-    "category": "tools_products",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Zscaler CEO Chaudhry on Crowdstrike Deal",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-14/zscaler-ceo-chaudhry-on-crowdstrike-deal-video",
-    "summary": "Zscaler CEO Jay Chaudhry says the company has been helping customers find and fix vulnerabilities exposed by powerful AI tools, while using zero-trust security to protect them. He described the agreement to combine Zscaler with CrowdStrike as a way to bring together complementary cybersecurity platforms: attackers exploit gaps between products, he argued, and a combined offering could provide stronger protection and create greater shareholder value. Chaudhry speaks with Romaine Bostick on \"The C",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-14T22:41:43+00:00",
-    "category": "business_investment",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Oracle Credit Risk Gauge Eases After Revenue Tops Estimates",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-credit-risk-gauge-eases-after-revenue-tops-estimates",
-    "summary": "A key gauge of Oracle Corp.’s credit risk improved further on Monday after the database giant’s quarterly report helped ease concerns about its unprecedented borrowing for artificial intelligence.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-14T22:16:20+00:00",
-    "category": "business_investment",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "US Backs $3.5 Billion AI Push in Argentina’s Vast Shale Region",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-backs-3-5-billion-ai-push-in-argentina-s-vast-shale-region",
-    "summary": "The US Export-Import Bank signaled its willingness to provide as much as $3.5 billion in funding for an artificial intelligence computing campus in Argentina’s Vaca Muerta shale region, in a show of support from President Donald Trump for his Argentine counterpart Javier Milei.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-14T22:05:46+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-12-14T21:49:44+00:00",
-    "category": "models_research",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-14/oracle-posts-revenue-that-tops-estimates-on-cloud-demand-video",
-    "summary": "Oracle Corp. reported cloud growth that topped analysts’ estimates, suggesting the company is successfully delivering on massive data center projects for customers like OpenAI. Sales in the closely watched cloud infrastructure business more than doubled to $10 billion in the quarter, which ended Nov. 30, the company said Monday in a statement. We get reaction from Anurag Rana, Senior Tech Analyst for Bloomberg Intelligence. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-14T21:47:34+00:00",
-    "category": "business_investment",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Anthropic’s Arrival Comes With New Leveraged ETFs",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-14/anthropic-s-arrival-comes-with-new-leveraged-etfs-video",
-    "summary": "Oktay Kavrak, head of communications & strategy with Leverage Shares Europe, joins Scarlet Fu and Eric Balchunas on “Bloomberg ETF IQ.” They discuss the Leverage Shares 2x Short Anthropic Daily ETF (ticker: ANDD) and educating investors on the dangers tied to leveraged funds. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-14T21:40:24+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "OpenAI Will Let Users Control Computers by Voice at Human Speed",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-14/openai-will-let-users-control-computers-by-voice-at-human-speed",
-    "summary": "OpenAI is rolling out a new ChatGPT feature that lets users control their computers by voice at speeds meant to match or exceed those of a person, part of the startup’s bid to make AI more useful across a range of applications and devices. Bloomberg's  Mark Gurman joins to discuss.  (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-14T21:33:28+00:00",
-    "category": "business_investment",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Oracle’s Cloud Revenue Doubled But Delivery Concerns Persist",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand",
-    "summary": "Oracle Corp. reported quarterly cloud sales that more than doubled on demand for artificial intelligence work, sending a positive signal to skeptical investors amid concerns about the future of its data center build-out.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-14T21:09:11+00:00",
-    "category": "business_investment",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-    "summary": "Perplexity's pivot to enterprise AI is working.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-14T20:41:52+00:00",
-    "category": "business_investment",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Europe Looks to China’s Xi to Manage Global AI Risks Together",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/leaders-sound-alarm-on-ai-at-g20-dancing-around-trump-s-rebrand",
-    "summary": "European leaders discussed artificial intelligence governance with Chinese President Xi Jinping at a Group of 20 summit, where they delivered stark warnings about the technology.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-14T20:11:05+00:00",
-    "category": "ethics_safety",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
-    "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
-    "summary": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-14T20:02:11+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "url": "https://openai.com/index/norad-tracks-santa-2026",
-    "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-    "source": "OpenAI Blog",
-    "date": "2026-12-14T20:00:00+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-    "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-14T19:38:11+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-    "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-14T19:32:28+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-    "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
-    "source": "The Verge AI",
-    "date": "2026-12-14T14:00:00-05:00",
-    "category": "models_research",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
-    "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
-    "summary": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-14T18:44:07+00:00",
-    "category": "tools_products",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Apple’s iOS 27.3 update expands Siri AI",
-    "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-    "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
-    "source": "The Verge AI",
-    "date": "2026-12-14T13:32:19-05:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Apple is delaying Siri Recap and Live Rewind",
-    "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-    "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson […]",
-    "source": "The Verge AI",
-    "date": "2026-12-14T13:16:12-05:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Meet Skydive",
-    "url": "https://openai.com/index/meet-skydive",
-    "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-    "source": "OpenAI Blog",
-    "date": "2026-12-14T18:00:00+00:00",
-    "category": "tools_products",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Is insurance the answer?",
-    "url": "https://openai.com/index/is-insurance-the-answer",
-    "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-    "source": "OpenAI Blog",
-    "date": "2026-12-14T18:00:00+00:00",
-    "category": "tools_products",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-    "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-    "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]",
-    "source": "The Verge AI",
-    "date": "2026-12-14T12:37:01-05:00",
-    "category": "business_investment",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Modelli AI, la classifica dopo Astra 6.3",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/soluzioni/modelli-ai-la-classifica-dopo-astra-6-3/",
-    "summary": "GPT-6.3 Astra di OpenAI è secondo dietro Claude Fable 5.2 nei test di Artificial Analysis, ma costa circa un quarto per prova. La classifica dei modelli AI a dicembre 2026 mette a confronto capacità, velocità e prezzi API, dai leader Google e Anthropic alle alternative più economiche L'articolo Modelli AI, la classifica dopo Astra 6.3 proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-14T17:27:51+00:00",
-    "category": "models_research",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Google Takes on Meta’s Muse With Gemini Agent",
-    "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-    "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
-    "source": "Wired",
-    "date": "2026-12-14T17:01:57+00:00",
-    "category": "models_research",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-    "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-    "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
-    "source": "NVIDIA Blog",
-    "date": "2026-12-14T17:00:57+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-    "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-14T17:00:00+00:00",
-    "category": "business_investment",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Google’s new Gemini agent takes on Muse and Instinct",
-    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-    "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-14T17:00:00+00:00",
-    "category": "models_research",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Gemini AI is getting a Muse-like agentic makeover",
-    "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-    "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]",
-    "source": "The Verge AI",
-    "date": "2026-12-14T12:00:00-05:00",
-    "category": "models_research",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Burnham Urges Trump, Xi to Embrace ‘AI for Good’ Approach",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/burnham-courts-xi-ai-bosses-in-delicate-bid-for-safety-accord",
-    "summary": "Prime Minister Andy Burnham called on world leaders to embrace guardrails for artificial intelligence as he warned that a dangerous incident involving the technology could be as little as “weeks away.”",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-14T17:00:00+00:00",
-    "category": "policy_regulation",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
-    "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
-    "summary": "This article is part of our exclusive IEEE Journal Watch series in partnership with IEEE Xplore. Vincent Van Gogh’s The Starry Night has long captivated audiences around the world in large part due to the dynamic brushstrokes the artist used across the canvas. Long swirling brushstrokes make up the iconic sky, while short, rhythmic dashes give life to the dancing wind. Can AI ever replicate this sort of intricate and captivating detail that the most talented artists have achieved? In a recent st",
-    "source": "IEEE Spectrum AI",
-    "date": "2026-12-14T15:30:01+00:00",
-    "category": "tools_products",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-    "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-    "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at […]",
-    "source": "The Verge AI",
-    "date": "2026-12-14T10:27:04-05:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
-  },
-  {
-    "title": "Stack Overflow’s boss insists it isn’t dying",
-    "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-    "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack […]",
-    "source": "The Verge AI",
-    "date": "2026-12-14T10:00:00-05:00",
-    "category": "business_investment",
-    "_slot": "morning",
-    "_slot_date": "2026-12-15"
   }
 ]
