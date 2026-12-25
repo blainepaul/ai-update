@@ -1,5 +1,75 @@
 [
   {
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+    "source": "The Verge AI",
+    "date": "2026-12-25T07:00:00-05:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-25"
+  },
+  {
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-24T22:32:42+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-25"
+  },
+  {
+    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+    "source": "The Verge AI",
+    "date": "2026-12-24T13:00:00-05:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-25"
+  },
+  {
+    "title": "AI Trade Faces Test on Returns Says Troy Gayeski",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-24/ai-trade-faces-test-on-returns-says-troy-gayeski-video",
+    "summary": "Troy Gayeski, chief market strategist at Future Standard, said that he's already looking ahead to 2028 to see how 'sustainable and durable' the capex spending on AI proves to be and if there will be good returns for the US economy. Gayeski said that diversification has become even more important as AI investment takes up more of the market given the historic risk of a boom-bust cycle. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-24T16:19:29+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-25"
+  },
+  {
+    "title": "Why tech made us feel insane this year",
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-24T16:01:28+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-25"
+  },
+  {
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-24T15:00:00+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-25"
+  },
+  {
+    "title": "Key-Man Risk Returns to Nvidia After Reports of More Jensen Huang Affairs",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs",
+    "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-24T13:31:08+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-25"
+  },
+  {
     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
     "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
@@ -1698,535 +1768,5 @@
     "category": "models_research",
     "_slot": "morning",
     "_slot_date": "2026-12-19"
-  },
-  {
-    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-    "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
-    "source": "The Verge AI",
-    "date": "2026-12-18T08:00:03-05:00",
-    "category": "models_research",
-    "_slot": "morning",
-    "_slot_date": "2026-12-19"
-  },
-  {
-    "title": "Lutnick Shifts Blame on Nvidia Chip Smuggling",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/lutnick-shifts-blame-on-nvidia-chip-smuggling",
-    "summary": "The commerce secretary says the company needed to do more to keep its chips from China",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-18T12:02:02+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Dai chip al cloud: cosa è già possibile con i computer quantistici",
-    "url": "https://www.agendadigitale.eu/quantum-computing/dai-chip-al-cloud-cosa-e-gia-possibile-con-i-computer-quantistici/",
-    "summary": "I processori quantistici sono accessibili via cloud, ma poterli programmare non significa aver dimostrato un vantaggio pratico. Nel 2026 esperimenti su circuiti, errori e collegamenti tra chip mostrano progressi distinti, da valutare rispetto ai metodi classici, alla precisione ottenuta e alle risorse necessarie L'articolo Dai chip al cloud: cosa è già possibile con i computer quantistici proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-18T11:49:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "url": "https://openai.com/index/human-oversight-of-ai-research",
-    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-    "source": "OpenAI Blog",
-    "date": "2026-12-18T11:30:00+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-19"
-  },
-  {
-    "title": "Dai modelli linguistici all’IA investigativa: la via europea",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/dai-modelli-linguistici-allia-investigativa-la-via-europea/",
-    "summary": "I modelli linguistici producono risposte sulla base di ciò che hanno appreso, mentre un approccio investigativo può cercare nei dati le tracce di ciò che deve ancora accadere. Il libro Intelligenza artificiale. La via europea confronta le due forme di AI e riflette sul peso economico delle grandi piattaforme L'articolo Dai modelli linguistici all’IA investigativa: la via europea proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-18T11:29:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Trasparenza dell’AI: perché dire “è un chatbot” non basta",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/trasparenza-dellai-perche-dire-e-un-chatbot-non-basta/",
-    "summary": "Un avviso può dire all’utente che sta parlando con un sistema di intelligenza artificiale, ma non chiarisce come vengono usati i suoi dati o quale peso abbia la risposta. Tra AI Act e GDPR, la trasparenza richiede spiegazioni utili, scelte reali e possibilità di revisione L'articolo Trasparenza dell’AI: perché dire “è un chatbot” non basta proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-18T11:12:00+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Se le regole sull’AI non bastano: come difendersi dalle truffe",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/cybersecurity/se-le-regole-sullai-non-bastano-come-difendersi-dalle-truffe/",
-    "summary": "Le norme sull’intelligenza artificiale impongono obblighi a fornitori e organizzazioni, ma non fermano chi sceglie di violarle. Tra deepfake, furti di dati e attacchi basati sull’impersonificazione, la sicurezza dipende anche dalla capacità di verificare le identità, rafforzare i processi e coordinare le autorità L'articolo Se le regole sull’AI non bastano: come difendersi dalle truffe proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-18T10:49:00+00:00",
-    "category": "ethics_safety",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Oura Rival Whoop Plans New AI Features to Predict Health, Optimize Fitness",
-    "url": "https://www.bloomberg.com/news/features/2026-12-18/oura-rival-whoop-plans-new-ai-features-to-predict-health-optimize-fitness",
-    "summary": "The fitness hardware maker is betting on even more artificial intelligence features as it pushes to be a bigger player in healthcare.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-18T10:45:09+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Anthropic’s UK Workers Averaged About £1.2 Million in Pay",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay",
-    "summary": "Anthropic PBC’s UK workers earned about £1.2 million ($1.5 million) on average in 2025, more than double the previous year’s figure, highlighting the wealth on offer to staff working in artificial intelligence.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-18T10:10:40+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Why people aren’t always onboard with longevity research",
-    "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-    "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
-    "source": "MIT Tech Review",
-    "date": "2026-12-18T10:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "The shocking methane math of the data center boom",
-    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-    "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power…",
-    "source": "MIT Tech Review",
-    "date": "2026-12-18T10:00:00+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Tusk Says AI Is Increasingly Used in Cyber Attacks on Poland",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/tusk-says-ai-is-increasingly-used-in-cyber-attacks-on-poland",
-    "summary": "Polish Prime Minister Donald Tusk said artificial intelligence is increasingly being used in escalating cyber attacks on the country.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-18T09:29:50+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Neocloud Stocks Struggle With AI Doubts But Analysts Don’t Care",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/neocloud-stocks-struggle-with-ai-doubts-but-analysts-don-t-care",
-    "summary": "Neocloud stocks have been battered over the past few months as doubts about the wave of spending to develop artificial intelligence raise existential questions about companies like CoreWeave Inc. and Nebius Group NV.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-18T09:00:04+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Ragazzi, social e AI: perché il benessere digitale va oltre i divieti",
-    "url": "https://www.agendadigitale.eu/scuola-digitale/ragazzi-social-e-ai-perche-il-benessere-digitale-va-oltre-i-divieti/",
-    "summary": "Le competenze digitali dei giovani non dipendono soltanto dal tempo trascorso online: contano la qualità delle esperienze, le relazioni e la capacità di valutare le informazioni. Tra social e intelligenza artificiale, famiglie, scuole, istituzioni e piattaforme condividono la responsabilità di costruire ambienti più sicuri e consapevoli L'articolo Ragazzi, social e AI: perché il benessere digitale va oltre i divieti proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-18T09:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-12-18T05:00:13+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-    "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
-    "source": "The Verge AI",
-    "date": "2026-12-17T21:01:55-05:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-18T01:32:25+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-18T01:02:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-    "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T22:16:36+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Congress found a guy they’re madder at than Jensen Huang",
-    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-    "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
-    "source": "The Verge AI",
-    "date": "2026-12-17T16:56:23-05:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Micron Slides After Sales Outlook Fails to Impress Investors",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally",
-    "summary": "Micron Technology Inc. slipped in postmarket trading after the largest US memory-chip maker delivered an underwhelming sales forecast, a sign some investors were hoping for a bigger payoff from artificial intelligence spending.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-17T21:08:08+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Build and refine dashboards through conversation in AWS Quick",
-    "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
-    "summary": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-17T21:02:54+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Mercor acknowledges customers paused projects after security incident",
-    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-    "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T20:58:38+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-    "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T20:52:29+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-    "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T19:55:41+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
-    "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
-    "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
-    "source": "Wired",
-    "date": "2026-12-17T19:36:49+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Small pipes could be a big business—if Autofac can automate it",
-    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-    "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T19:30:32+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-12-17T19:24:18+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-    "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
-    "source": "The Verge AI",
-    "date": "2026-12-17T13:53:08-05:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-    "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-    "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-    "source": "Wired",
-    "date": "2026-12-17T18:42:51+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
-    "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
-    "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-17T18:31:34+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Mistral takes aim at China’s open AI dominance with two new models",
-    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T18:29:37+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-    "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-    "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-    "source": "Wired",
-    "date": "2026-12-17T18:16:09+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "How operations teams use AWS Quick to achieve operational excellence",
-    "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
-    "summary": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering questions from your team's collective knowledge in natural language.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-17T18:12:48+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "You can use Claude to dictate text in other apps and websites now",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-    "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
-    "source": "The Verge AI",
-    "date": "2026-12-17T13:12:25-05:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Lovable now lets you vibe-code native iOS and Android apps",
-    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-    "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T18:09:35+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Meta’s Muse wants to be the voice of your app",
-    "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-    "summary": "The same model powering Muse's voice interactions is now available to developers.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T18:00:31+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Claude will now let you trigger tasks and write emails by voice",
-    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-    "summary": "Claude can also now live translate a conversation with another person",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T18:00:08+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-12-17T17:52:43+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-    "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-    "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T17:42:57+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-    "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T17:00:00+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-    "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-    "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
-    "source": "Wired",
-    "date": "2026-12-17T17:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Global post-election report",
-    "url": "https://openai.com/index/global-post-election-report",
-    "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-    "source": "OpenAI Blog",
-    "date": "2026-12-17T17:00:00+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "summary": "EmbeddingGemma for Biomedicine",
-    "source": "Google AI Blog",
-    "date": "2026-12-17T17:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-    "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-    "source": "Google AI Blog",
-    "date": "2026-12-17T17:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Where to split large models across GPU nodes, Part 1: Training",
-    "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
-    "summary": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon EKS and SageMaker HyperPod: verify your EFA transport, read the network topology, choose the layout, order ranks, and schedule for placement.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-17T16:07:20+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Where to split large models across GPU nodes, Part 2: Inference",
-    "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
-    "summary": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA, disaggregate prefill and decode, and keep each replica close.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-17T16:07:06+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
-    "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
-    "summary": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, and model hosting features on an intent classification use case.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-17T16:02:12+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-    "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-    "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T15:21:16+00:00",
-    "category": "ethics_safety",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-    "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-    "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
-    "source": "The Verge AI",
-    "date": "2026-12-17T10:00:00-05:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-    "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-    "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T14:30:22+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "Could Hardwired Hardware Pause Frontier AI Development?",
-    "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
-    "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry leaders have continued to warn that the technology is advancing too quickly. But there has been little agreement on how to make a pause stick. Now, a group of more than two dozen researchers has proposed ",
-    "source": "IEEE Spectrum AI",
-    "date": "2026-12-17T14:00:01+00:00",
-    "category": "ethics_safety",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
-  },
-  {
-    "title": "What artists taught us about creative tools in 2026",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-    "summary": "Scrolling collage of various artistic works",
-    "source": "Google AI Blog",
-    "date": "2026-12-17T14:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-18"
   }
 ]
