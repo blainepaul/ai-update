@@ -1,5 +1,55 @@
 [
   {
+    "title": "It’s Official. I’m a Widget Guy Now",
+    "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+    "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+    "source": "Wired",
+    "date": "2026-12-27T10:30:00+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-27"
+  },
+  {
+    "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+    "summary": "SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics Co. intensifies in the race to supply makers of artificial intelligence accelerators.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-27T02:16:55+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-27"
+  },
+  {
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-26T21:30:32+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-27"
+  },
+  {
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-26T18:25:12+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-27"
+  },
+  {
+    "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+    "url": "https://spectrum.ieee.org/analog-ai-chips",
+    "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea. It operates right on the computer memory, eliminating the time- and energy-consuming wait for data to move between memory and logic chips. Researchers have explored it for edge devic",
+    "source": "IEEE Spectrum AI",
+    "date": "2026-12-26T15:00:02+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-27"
+  },
+  {
     "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
     "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
     "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
@@ -1458,145 +1508,5 @@
     "category": "other",
     "_slot": "afternoon",
     "_slot_date": "2026-12-21"
-  },
-  {
-    "title": "Walmart Heiress Speaks Out About Her Fears for Humanity",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-20/walmart-heiress-speaks-out-about-her-fears-for-humanity",
-    "summary": "Christy Walton, an heiress to the fortune left by the founder of Walmart Inc., says she’s alarmed at the rate of spending on artificial intelligence and warns that the technology will ultimately harm humanity and the planet.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-20T12:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-20"
-  },
-  {
-    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
-    "source": "The Verge AI",
-    "date": "2026-12-20T06:59:15-05:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-20"
-  },
-  {
-    "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-    "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-    "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-    "source": "Wired",
-    "date": "2026-12-20T10:30:00+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-20"
-  },
-  {
-    "title": "Five Basic Questions About Reward Hacking on METR Tasks",
-    "url": "https://www.alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks",
-    "summary": "I recommend reading this post on METR's notes post page. Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of reward hacking include finding and using a hidden answer key , exploiting the grader’s blind spots , and tampering with the evaluation itself . In this post, I investigate reward hacking behaviors of 14 LLMs released between February and September 2026 on 39 tasks from METR’s Ti",
-    "source": "AI Alignment Forum",
-    "date": "2026-12-19T23:45:21+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-20"
-  },
-  {
-    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-    "source": "TechCrunch AI",
-    "date": "2026-12-19T20:43:28+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-20"
-  },
-  {
-    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-    "source": "TechCrunch AI",
-    "date": "2026-12-19T20:05:57+00:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-20"
-  },
-  {
-    "title": "AI Investment Cycle Faces New Financing Challenges",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video",
-    "summary": "Ann Miletti, Head of Equity Investments at Allspring Global Investments, joins Bloomberg This Weekend to discuss why she believes the AI earnings cycle has peaked as investors increasingly scrutinize the financing of AI infrastructure and returns on capital spending. Speaking with hosts David Gura and Christina Ruffini, Miletti highlights investment opportunities beyond megacap technology stocks, including health care, and explains why she expects market volatility to persist in 2027. (Source: B",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-19T18:24:13+00:00",
-    "category": "business_investment",
-    "_slot": "morning",
-    "_slot_date": "2026-12-20"
-  },
-  {
-    "title": "US Chip Export Controls Face Mounting Scrutiny",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-19/us-chip-export-controls-face-mounting-scrutiny-video",
-    "summary": "Emily Harding, Director of the Intelligence, National Security and Technology Program at the Center for Strategic and International Studies, joins Bloomberg This Weekend to discuss weaknesses in US chip export controls and the uncertainty surrounding potential espionage charges against Alice Huang. Speaking with hosts David Gura and Christina Ruffini, Harding explains how stronger legislation, corporate accountability and multiple layers of security could help prevent advanced AI chips from reac",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-19T17:20:38+00:00",
-    "category": "policy_regulation",
-    "_slot": "morning",
-    "_slot_date": "2026-12-20"
-  },
-  {
-    "title": "The year AI got better, and the backlash got worse",
-    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-    "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
-    "source": "The Verge AI",
-    "date": "2026-12-19T10:00:00-05:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-20"
-  },
-  {
-    "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-    "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-    "summary": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
-    "source": "Interconnects",
-    "date": "2026-12-19T14:24:43+00:00",
-    "category": "ethics_safety",
-    "_slot": "morning",
-    "_slot_date": "2026-12-20"
-  },
-  {
-    "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-    "url": "https://spectrum.ieee.org/california-deepfake-law",
-    "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the ",
-    "source": "IEEE Spectrum AI",
-    "date": "2026-12-19T14:00:01+00:00",
-    "category": "ethics_safety",
-    "_slot": "morning",
-    "_slot_date": "2026-12-20"
-  },
-  {
-    "title": "Of course AI can’t make GTA VI",
-    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
-    "source": "The Verge AI",
-    "date": "2026-12-19T09:00:00-05:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-20"
-  },
-  {
-    "title": "Trump’s Asia Policy Raises Risks for US Allies",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video",
-    "summary": "Bloomberg’s Jeff Mason and Adam Farrar join Bloomberg This Weekend to discuss President Donald Trump’s suggestion that he could withdraw US troops from South Korea and how his remarks on Taiwan’s semiconductor industry raise questions about US foreign policy and American AI ambitions. Speaking with hosts David Gura and Christina Ruffini, they also examine tensions between Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick amid the ongoing controversy surrounding Nvidia. (Sour",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-19T13:12:02+00:00",
-    "category": "policy_regulation",
-    "_slot": "morning",
-    "_slot_date": "2026-12-20"
-  },
-  {
-    "title": "Our favorite Installer things of 2026",
-    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-    "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
-    "source": "The Verge AI",
-    "date": "2026-12-19T08:00:00-05:00",
-    "category": "other",
-    "_slot": "morning",
-    "_slot_date": "2026-12-20"
   }
 ]
