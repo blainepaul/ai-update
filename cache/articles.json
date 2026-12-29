@@ -1,5 +1,75 @@
 [
   {
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-28T22:30:28+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "Can a word-guessing game keep AI under control?",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-28T21:27:00+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-28T20:33:01+00:00",
+    "category": "business_investment",
+    "_slot": "morning",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+    "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-28T18:05:17+00:00",
+    "category": "tools_products",
+    "_slot": "morning",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+    "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-28T17:08:11+00:00",
+    "category": "models_research",
+    "_slot": "morning",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+    "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-28T16:30:45+00:00",
+    "category": "models_research",
+    "_slot": "morning",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+    "source": "Google AI Blog",
+    "date": "2026-12-28T16:00:00+00:00",
+    "category": "other",
+    "_slot": "morning",
+    "_slot_date": "2026-12-29"
+  },
+  {
     "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
     "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
@@ -1135,256 +1205,6 @@
     "summary": "Nvidia Corp. supplier Ibiden Co.’s existing and planned production capacity is nearly fully booked through 2035, according to its chief executive officer, who stressed that AI hardware demand remains strong despite recent market volatility.",
     "source": "Bloomberg Tech",
     "date": "2026-12-22T03:37:16+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "UK Mulls How to Tax AI Before Profits Shift From Workers to Bots",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-mulls-how-to-tax-ai-before-profits-shift-from-workers-to-bots",
-    "summary": "The UK faces growing calls to tax artificial intelligence while the technology risks tearing a hole in the public finances.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-22T00:01:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Nvidia scandal propels Congress to crack down on chip exports",
-    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
-    "source": "The Verge AI",
-    "date": "2026-12-21T18:05:26-05:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21T21:55:48+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-    "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-    "source": "Wired",
-    "date": "2026-12-21T21:52:38+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21T21:35:40+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-    "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-    "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-21T21:20:55+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21T20:14:47+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-    "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-21T19:58:28+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-    "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-    "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-21T19:48:44+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Machines I Built in My Sleep",
-    "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
-    "summary": "Led by Opus 5.6, things are changing fast",
-    "source": "One Useful Thing",
-    "date": "2026-12-21T19:38:51+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-    "summary": "Pricing will remain the same for both models.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21T19:30:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Why biologists sense an AI reckoning ahead",
-    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
-    "source": "MIT Tech Review",
-    "date": "2026-12-21T19:26:41+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
-    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-    "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-21T19:01:49+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
-    "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
-    "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each linkage decision traceable and cheap to repeat at scale.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-21T19:00:09+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Anthropic debuts new models with controversial restrictions on AI research",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
-    "source": "The Verge AI",
-    "date": "2026-12-21T14:00:00-05:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Cyber security LLM training and long-context inference at TrendAI",
-    "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
-    "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-21T18:57:41+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-    "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
-    "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-21T18:55:13+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Another AI employee leaves Google over frontier pacing concerns",
-    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21T18:13:37+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-12-21T18:12:39+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21T18:05:35+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Proton takes on Google Translate with a privacy-focused translation service",
-    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-    "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21T17:42:29+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "summary": "",
-    "source": "HuggingFace Blog",
-    "date": "2026-12-21T17:08:49+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Earendil releases Pi Roam, an open source agentic operating system",
-    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21T17:00:00+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-    "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21T16:42:11+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "70 of our most helpful tips and prompts of 2026",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-    "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
-    "source": "Google AI Blog",
-    "date": "2026-12-21T16:00:00+00:00",
     "category": "other",
     "_slot": "afternoon",
     "_slot_date": "2026-12-22"
