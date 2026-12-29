@@ -1,5 +1,175 @@
 [
   {
+    "title": "Claude Desktop troppo invadente sui PC: ecco cosa poteva leggere",
+    "url": "https://www.agendadigitale.eu/sicurezza/claude-desktop-troppo-invadente-sui-pc-ecco-cosa-poteva-leggere/",
+    "summary": "Anthropic ha disattivato il test antifrode di Claude Desktop, attivo dal 15 al 27 dicembre su meno del 10% degli account individuali. L’analisi del codice mostra capacità più ampie dei dati dichiarati. Per le aziende contano il tipo di account e la versione installata L'articolo Claude Desktop troppo invadente sui PC: ecco cosa poteva leggere proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-29T14:39:46+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "IonQ to Join S&P MidCap 400 Index; Xerox Up on Cyberattack Concerns | Stock Movers",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-29/ionq-to-join-s-p-midcap-400-index-xerox-rallies-video",
+    "summary": "On this episode of Stock Movers:\n\n- IonQ (IONQ) shares are higher as it's set to replace Equitable holdings in the S&P MidCap 400.\n- Nvidia (NVDA) shares are holding steady as other tech stocks waver amid uncertainty on the AI trade and data center buildout.\n- Eastman Kodak (KODK) shares are looking to continue their rally alongside Xerox (XRX) amid recently AI-powered cyberattacks. In the wake of cyberattacks, companies are expected to move towards the traditional printing and microfilm data st",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-29T14:26:12+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "PlayStation has been training AI on your personal data for months",
+    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
+    "source": "The Verge AI",
+    "date": "2026-12-29T08:57:14-05:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/shopify-rebounds-to-fresh-record-high-on-ai-shopping-optimism",
+    "summary": "Shopify Inc.’s Canadian shares rallied to fresh record highs this month on the back of rising online sales and optimism that artificial intelligence will be a boon for the e-commerce company.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-29T13:39:31+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "Claude’s office suite is a logical step toward workplace slopification",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+    "source": "The Verge AI",
+    "date": "2026-12-29T08:00:00-05:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "A guide to Congress’ big plans for Big Tech",
+    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+    "source": "The Verge AI",
+    "date": "2026-12-29T08:00:00-05:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "Nvidia Faces Continuing Pressure From Skeptical Lawmakers, Leery Investors",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-29/nvidia-faces-continuing-pressure-from-skeptical-lawmakers-leery-investors",
+    "summary": "The chipmaker and its CEO Jensen Huang seek stability amid a continuing scandal",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-29T12:02:01+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "Google Labs Team Tries to Turn Gemini Into Hit AI Products",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products",
+    "summary": "Simon Tokumine, a senior product executive at Google, used to send himself emails late at night with reminders and rambling thoughts. They piled up in his inbox, often forgotten.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-29T12:00:00+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+    "source": "The Verge AI",
+    "date": "2026-12-29T06:11:29-05:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "Get Ready for AI in Your Brain",
+    "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+    "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+    "source": "Wired",
+    "date": "2026-12-29T11:00:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "The Worst Hacks of 2026",
+    "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+    "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+    "source": "Wired",
+    "date": "2026-12-29T10:00:00+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "NIS2 nella PA, chi decide e chi risponde della sicurezza digitale",
+    "url": "https://www.agendadigitale.eu/sicurezza/nis2-nella-pa-chi-decide-e-chi-risponde-della-sicurezza-digitale/",
+    "summary": "Con la NIS2, i vertici delle amministrazioni centrali devono approvare le misure di sicurezza e vigilare sulla loro attuazione. Un percorso operativo in cinque passaggi per valutare i rischi, individuare i requisiti applicabili e documentare le ragioni di eventuali deroghe L'articolo NIS2 nella PA, chi decide e chi risponde della sicurezza digitale proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-29T09:51:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "Dall’AI alle carriere: 11 idee che stanno cambiando le risorse umane",
+    "url": "https://www.agendadigitale.eu/people-and-change/dallai-alle-carriere-11-idee-che-stanno-cambiando-le-risorse-umane/",
+    "summary": "Intelligenza artificiale, dati, competenze e attrazione della Generazione Z sono al centro degli undici progetti finalisti dell’HR Innovation Award 2026. Le esperienze spaziano dalla selezione alla formazione, dalla gestione delle informazioni alla mobilità interna, mentre sono aperte fino al 29 gennaio 2027 le candidature alla nuova edizione L'articolo Dall’AI alle carriere: 11 idee che stanno cambiando le risorse umane proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-29T09:39:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "Chiedere aiuto senza sentirsi in debito: la reciprocità nell’era delle app",
+    "url": "https://www.agendadigitale.eu/people-and-change/chiedere-aiuto-senza-sentirsi-in-debito-la-reciprocita-nellera-delle-app/",
+    "summary": "Dalle cene offerte alle applicazioni che sostituiscono i favori tra amici, esploriamo perché chiedere aiuto ci mette così tanto a disagio e come il bisogno di autonomia finisce per trasformare gli affetti in un bilancio contabile L'articolo Chiedere aiuto senza sentirsi in debito: la reciprocità nell’era delle app proviene da Agenda Digitale .",
+    "source": "Agenda Digitale",
+    "date": "2026-12-29T08:42:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "Ant Unit Robbyant Raises $898 Million for Humanoid Expansion",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion",
+    "summary": "Ant Group Co. unit Robbyant has raised about 6 billion yuan ($898 million) for humanoid expansion and development of its foundation models.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-29T02:00:00+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
+    "summary": "Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can generate revenue.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-29T01:26:23+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-29"
+  },
+  {
+    "title": "US Removes Chinese Memory Firm CXMT From Pentagon Blacklist",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist",
+    "summary": "The Pentagon has removed CXMT Corp. from a blacklist of companies accused of aiding the Chinese military, a surprise decision after Beijing clashed with Washington over impending restrictions on AI chips.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-29T00:23:31+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-29"
+  },
+  {
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
@@ -998,215 +1168,5 @@
     "category": "models_research",
     "_slot": "afternoon",
     "_slot_date": "2026-12-23"
-  },
-  {
-    "title": "AI’s Next New Thing Could Be an Old Idea",
-    "url": "https://spectrum.ieee.org/recurrent-neural-network",
-    "summary": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method called recurrence. According to that 2017 paper, transformers allowed for “dispensing with recurrence…entirely.” But recently, something surprising has happened. Recurrence has made a recurrence. In a recurrent neural networ",
-    "source": "IEEE Spectrum AI",
-    "date": "2026-12-22T14:00:01+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-23"
-  },
-  {
-    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-22T13:33:18+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
-    "source": "The Verge AI",
-    "date": "2026-12-22T08:27:18-05:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-23"
-  },
-  {
-    "title": "Chip Selloff Stalls Year-End Rally; Congress Passes China Chip Curbs; Trump to Meet Eisenkot",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-brief-12-22-2026-video",
-    "summary": "US equity futures fall as the prospect of tighter restrictions on chip exports to China fuels a global selloff in semiconductor stocks. Legislation restricting China’s access to AI chips clears the House and heads to President Trump’s desk, while China threatens to retaliate. President Trump is also set to meet Israeli Prime Minister Gadi Eisenkot for the first time since Eisenkot unseated Benjamin Netanyahu. State Street’s Cayla Seder joins “Bloomberg Brief” to discuss the chip selloff. (Source",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-22T12:50:32+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Investors See AI Capex Peaking by 2028, Barclays Survey Shows",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/investors-see-ai-capex-peaking-by-2028-barclays-survey-shows",
-    "summary": "The artificial intelligence spending boom that has fueled record-breaking equity rallies and bouts of sharp volatility will peak by 2028, according to most investors in a Barclays Plc survey.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-22T12:35:09+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-    "url": "https://mistral.ai/news/mistral-discovery/",
-    "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
-    "source": "Mistral AI Blog",
-    "date": "2026-12-22T12:00:42+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-23"
-  },
-  {
-    "title": "Anthropic, OpenAI Costs Force Changes at Tech Firms Like Perplexity, Harvey",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey",
-    "summary": "A look inside the balance sheets of some of tech’s hottest companies.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-22T12:00:12+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Dagli operai ai dirigenti, come l’AI ribalta le gerarchie del lavoro",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/etica-regole-societa/dagli-operai-ai-dirigenti-come-lai-ribalta-le-gerarchie-del-lavoro/",
-    "summary": "Dirigenti finanziari, statistici e analisti dei dati figurano tra i profili più esposti all’intelligenza artificiale. Ma esposizione e rischio di sostituzione non coincidono. In Italia, le imprese che adottano l’IA investono più spesso nel welfare e nella sicurezza sul lavoro L'articolo Dagli operai ai dirigenti, come l’AI ribalta le gerarchie del lavoro proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-22T12:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "An update on OpenAI’s approach to safety cases",
-    "url": "https://openai.com/index/openai-safety-cases-update",
-    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-    "source": "OpenAI Blog",
-    "date": "2026-12-22T12:00:00+00:00",
-    "category": "ethics_safety",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-23"
-  },
-  {
-    "title": "Come orchestrare la supply chain con AI e piattaforme integrate",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/come-orchestrare-la-supply-chain-con-ai-e-piattaforme-integrate/",
-    "summary": "L’orchestrazione della supply chain richiede più della digitalizzazione delle singole attività. In uno scenario incerto, intelligenza artificiale, software aggiornabili e coordinamento dei flussi logistici diventano leve di resilienza e competitività L'articolo Come orchestrare la supply chain con AI e piattaforme integrate proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-22T11:39:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Psicologi e AI, quasi sei su dieci la usano: ora servono regole",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/etica-regole-societa/psicologi-e-ai-quasi-sei-su-dieci-la-usano-ora-servono-regole/",
-    "summary": "Quasi sei psicologi su dieci dichiarano di aver già usato strumenti di intelligenza artificiale nel lavoro, ma formazione e indicazioni condivise restano nodi aperti. Dalla protezione dei dati alla relazione con i pazienti, la professione si confronta con opportunità, rischi e responsabilità L'articolo Psicologi e AI, quasi sei su dieci la usano: ora servono regole proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-22T11:34:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "AI, chi decide i limiti alla velocità dello sviluppo",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/etica-regole-societa/chi-decide-i-limiti-alla-velocita-dello-sviluppo-dellai/",
-    "summary": "Anthropic ha sperimentato un periodo di attesa di 14 giorni per limitare l’uso di un nuovo modello nello sviluppo dell’AI. OpenAI propone invece la perplexity come parametro condiviso. L’Europa dispone di un terzo criterio, basato sulla potenza di calcolo impiegata. L'articolo AI, chi decide i limiti alla velocità dello sviluppo proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-22T11:24:54+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Video AI scritti come codice: la marcatura europea rischia di perderli",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/etica-regole-societa/video-ai-scritti-come-codice-la-marcatura-europea-rischia-di-perderli/",
-    "summary": "Claude Opus 5.6 produce video realistici scrivendo software. Gli orientamenti europei escludono il codice sorgente dall’obbligo di marcatura: un possibile punto debole delle regole sulla trasparenza dei contenuti sintetici L'articolo Video AI scritti come codice: la marcatura europea rischia di perderli proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-22T11:22:18+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "OpenAI’s New Tool Is Futuristic But Impractical",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-22/openai-s-new-tool-is-futuristic-but-impractical",
-    "summary": "Last week, OpenAI released Skydive, a futuristic ChatGPT feature that lets users control their computers by voice at speeds meant to match or exceed what humans are capable of. Natalie Lung got hands-on with the tool. Here’s what she found. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-22T11:00:39+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "OpenAI Skydive Review: How Well Can ChatGPT Run Your Computer by Voice?",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice",
-    "summary": "The voice control feature has promise, but high costs and privacy concerns make it better suited for specific tasks, not all-day assistance.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-22T11:00:18+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Meta Muses can now talk to each other",
-    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-    "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]",
-    "source": "The Verge AI",
-    "date": "2026-12-22T05:41:22-05:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "AI Cyberattacks Are Overwhelming the World's Cyber Defense Firms",
-    "url": "https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms",
-    "summary": "New AI tools have changed the speed, scale and cost of cyberattacks.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-22T10:30:14+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Soaring AI Costs Fuel a New Market for Stolen Computing Power",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/soaring-ai-costs-fuel-a-new-market-for-stolen-computing-power",
-    "summary": "AI startups are on the hunt for a new type of attack targeting an increasingly valuable asset: computing power.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-22T10:04:05+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "SAP in Talks to Buy Pigment in Biggest Deal Under CEO Klein",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/sap-in-exclusive-talks-to-buy-french-excel-challenger-pigment",
-    "summary": "SAP SE is in exclusive talks to acquire Pigment, a French startup developing artificial intelligence software for enterprises that was valued at $2.3 billion in an October financing round.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-22T08:39:49+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Japan Says US Chip Curbs Could Hurt Others’ Sovereignty",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/japan-says-us-chip-curbs-could-hurt-other-nations-sovereignty",
-    "summary": "New US measures to further curb China’s access to AI chip technology may undermine the right of other nations to make decisions over export controls, Japan’s Trade Minister Ryosei Akazawa said.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-22T06:56:27+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
-  },
-  {
-    "title": "Nvidia Supplier Ibiden’s Capacity Is Almost Fully Booked to 2035",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
-    "summary": "Nvidia Corp. supplier Ibiden Co.’s existing and planned production capacity is nearly fully booked through 2035, according to its chief executive officer, who stressed that AI hardware demand remains strong despite recent market volatility.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-22T03:37:16+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-22"
   }
 ]
