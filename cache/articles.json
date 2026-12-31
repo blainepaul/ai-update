@@ -1,5 +1,155 @@
 [
   {
+    "title": "Meta Pushes Muse Out Front as AI’s Next Big Thing",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+    "summary": "The company is betting on the consumer AI agent to lead a new way for people to engage online",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-31T12:02:01+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-31"
+  },
+  {
+    "title": "2026’s biggest power play",
+    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+    "source": "The Verge AI",
+    "date": "2026-12-31T07:00:00-05:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-31"
+  },
+  {
+    "title": "Singapore Healthcare a Key Area of Cyber Attacks, Minister Says",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-healthcare-a-key-area-of-cyber-attacks-minister-says",
+    "summary": "Singapore’s healthcare sector is “a key area of attack” for hackers among rising local cyber incidents, Minister for Health Ong Ye Kung said in a post on Facebook. The attackers used artificial intelligence tools to carry out faster and more powerful attacks, which may cause some personal information to be leaked online, he said.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-31T05:45:39+00:00",
+    "category": "policy_regulation",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-31"
+  },
+  {
+    "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+    "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+    "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-30T23:30:18+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-31"
+  },
+  {
+    "title": "Italy Startup Domyn Said to Make Last-Minute AI Gigafactory Bid",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid",
+    "summary": "Italian artificial intelligence startup Domyn SpA submitted a last-minute bid to build one of the European Union’s planned AI data centers in Italy, according to people familiar with the matter.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-30T22:55:48+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-31"
+  },
+  {
+    "title": "Hacker steals Gemini AI code, alarming security experts",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video",
+    "summary": "A hacker breached a cloud-testing environment and stole copies of code for versions of Google’s Gemini 4 Hydrogen and Gemini 4 Carbon artificial intelligence models. Lynn Doan reports. (Source: Bloomberg)",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-30T20:23:17+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-31"
+  },
+  {
+    "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+    "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-30T19:26:23+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-31"
+  },
+  {
+    "title": "Anthropic Pulls Hidden Tracking Code After User Backlash",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash",
+    "summary": "Anthropic PBC disabled a previously undisclosed tool in its Claude desktop app that collected information about users' computers, after its discovery prompted backlash and spyware accusations.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-30T18:08:49+00:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-31"
+  },
+  {
+    "title": "Dropbox transforms product launch process with AWS Quick",
+    "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+    "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-30T16:32:47+00:00",
+    "category": "tools_products",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-31"
+  },
+  {
+    "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+    "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+    "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop.",
+    "source": "AWS ML Blog",
+    "date": "2026-12-30T16:30:52+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-31"
+  },
+  {
+    "title": "Palo Alto, Anthropic, and NRG All Rise",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/palo-alto-anthropic-and-nrg-all-rise-video",
+    "summary": "Today's biggest winners and losers in the stock market.\n\nOn this episode of Stock Movers:\n\n- Palo Alto Networks (PANW) shares are moving after they were cut to hold at StoneX, citing valuation and acquisitions.\n\n- Anthropic (ANT) shares are among AI stocks edging higher this morning despite concerns over a major AI hack at Google.\n\n- NRG Energy (NRG) is rising after it signed a 15-year power purchase agreement with a “leading, investment-grade” hyperscaler for about one gigawatt of power generat",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-30T15:59:49+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-31"
+  },
+  {
+    "title": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+    "summary": "Elon Musk said SpaceX and Anthropic PBC had resolved their differences over access to Anthropic’s artificial intelligence models, taking issue with a New York Times report that Musk’s company had been cut off from the technology after using it improperly.",
+    "source": "Bloomberg Tech",
+    "date": "2026-12-30T15:58:50+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-31"
+  },
+  {
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-30T15:27:00+00:00",
+    "category": "other",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-31"
+  },
+  {
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+    "source": "The Verge AI",
+    "date": "2026-12-30T09:28:47-05:00",
+    "category": "models_research",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-31"
+  },
+  {
+    "title": "Top Tech 2027",
+    "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+    "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and cheaper AI models—or countering flagrant AI abuse, such as California’s rules to thwart deepfakes. Expect market forces to shape tech, like the rise of the Chinese memory-chip industry and the proliferat",
+    "source": "IEEE Spectrum AI",
+    "date": "2026-12-30T13:51:35+00:00",
+    "category": "business_investment",
+    "_slot": "afternoon",
+    "_slot_date": "2026-12-31"
+  },
+  {
     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
     "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
@@ -838,265 +988,5 @@
     "category": "models_research",
     "_slot": "afternoon",
     "_slot_date": "2026-12-25"
-  },
-  {
-    "title": "Key-Man Risk Returns to Nvidia After Reports of More Jensen Huang Affairs",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs",
-    "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-24T13:31:08+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-25"
-  },
-  {
-    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
-    "source": "The Verge AI",
-    "date": "2026-12-24T08:08:03-05:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "Google Bets on AI Chips With Search Revenue Under Pressure",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
-    "summary": "The Alphabet company is looking for sales growth while AI threatens its advertising business",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-24T12:02:01+00:00",
-    "category": "ethics_safety",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "The night sky is not your server farm",
-    "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-    "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
-    "source": "The Verge AI",
-    "date": "2026-12-24T07:00:00-05:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-    "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
-    "source": "The Verge AI",
-    "date": "2026-12-24T05:50:37-05:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "AI is giving people an extreme case of future shock",
-    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
-    "source": "MIT Tech Review",
-    "date": "2026-12-24T10:00:00+00:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "Il controllo umano degli agenti AI è sempre più difficile, ecco perché",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/il-controllo-umano-degli-agenti-ai-e-sempre-piu-difficile-ecco-perche/",
-    "summary": "Le indagini su Anthropic e OpenAI rivelano quanto sia difficile il controllo degli agenti AI, che svolgono una quota crescente della ricerca sui nuovi modelli. Anche nella cybersicurezza la capacità di individuare problemi cresce più rapidamente di quella di risolverli, mettendo sotto pressione le organizzazioni L'articolo Il controllo umano degli agenti AI è sempre più difficile, ecco perché proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-24T09:31:50+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "Quando l’AI compie azioni, verificarne le risposte non basta",
-    "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/quando-lai-compie-azioni-verificarne-le-risposte-non-basta/",
-    "summary": "Dai sistemi basati su regole al machine learning, fino all’IA generativa e agli agenti, cambiano il funzionamento dei modelli e gli strumenti per verificarli. Il controllo umano richiede competenze, tempo e autorità, oltre a limiti operativi e attenzione agli effetti prodotti nell’uso reale L'articolo Quando l’AI compie azioni, verificarne le risposte non basta proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-24T09:17:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "Agentic commerce, il preventivo non basta più: conta entrare nella lista dell’AI",
-    "url": "https://www.agendadigitale.eu/mercati-digitali/agentic-commerce-il-preventivo-non-basta-piu-conta-entrare-nella-lista-dellai/",
-    "summary": "Gli agenti AI possono contattare più fornitori e raccogliere prezzi in pochi istanti, ma la scelta delle imprese da interpellare anticipa la concorrenza vera e propria. Per professionisti e clienti emergono nuove domande su trasparenza, costi delle richieste e confrontabilità di servizi ancora da definire L'articolo Agentic commerce, il preventivo non basta più: conta entrare nella lista dell’AI proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-24T09:00:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "Cybersecurity, come l’Italia affronta il 2027: la strategia e i decreti",
-    "url": "https://www.agendadigitale.eu/sicurezza/cybersecurity-come-litalia-affronta-il-2027-la-strategia-e-i-decreti/",
-    "summary": "L’IA agentica accelera gli attacchi. L’Italia prepara la Strategia nazionale di cybersicurezza 2027-2031 e vara due decreti sulla sicurezza dei prodotti e sulla risposta agli incidenti. Con la NIS2 aumentano i compiti dell’Acn. Ma limiti al ricambio del personale e risorse della manovra mettono alla prova la nostra cyber difesa nazionale L'articolo Cybersecurity, come l’Italia affronta il 2027: la strategia e i decreti proviene da Agenda Digitale .",
-    "source": "Agenda Digitale",
-    "date": "2026-12-24T07:57:00+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "Singapore to Bring Criminal Charges in Megaspeed Probe",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
-    "summary": "Singapore is bringing criminal charges against Megaspeed International Pte, the company at the center of a chip-smuggling scandal that has engulfed Nvidia Corp. and its Chief Executive Officer Jensen Huang.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-24T04:43:27+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "US-China Trade Truce Faces Chip Export Control Pushback",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/us-china-trade-truce-faces-chip-export-control-pushback-video",
-    "summary": "A proposed six-month extension of the US-China trade truce faces a potential collision with tougher US chip export controls. Former WTO judge and Georgetown University Law Center Professor Jennifer Hillman and Rhodium Group Senior Analyst Ben Reynolds examine the implications for China, US allies and chip equipment maker ASML with Yvonne Man on Insight. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-24T04:00:03+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "OpenAI Resumes Use of Experimental AI Under Better Controls",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
-    "summary": "OpenAI has decided to resume internal use of an experimental model under tighter restrictions, after seeing agents pursuing their own goals beyond their given instructions.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-24T03:12:34+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-    "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-24T01:38:04+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
-    "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
-    "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-23T23:54:25+00:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
-    "summary": "SK Hynix Inc. plans to invest 13.4 trillion won ($10 billion) in a new investment fund focused on artificial intelligence and semiconductors, as the South Korean chipmaker seeks to capitalize on the industry’s long-term growth.",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-23T22:57:34+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-23T22:19:38+00:00",
-    "category": "policy_regulation",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-    "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
-    "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-23T21:52:19+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-23T18:51:10+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-23T18:12:10+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-23T16:43:29+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
-    "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
-    "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
-    "source": "AWS ML Blog",
-    "date": "2026-12-23T16:21:50+00:00",
-    "category": "other",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-    "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
-    "source": "The Verge AI",
-    "date": "2026-12-23T11:07:21-05:00",
-    "category": "ethics_safety",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "Claude is refusing to do a ton of math now",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-    "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
-    "source": "The Verge AI",
-    "date": "2026-12-23T10:13:22-05:00",
-    "category": "models_research",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "Power On: Will Apple Roll Out Agentic Siri AI in 2027?",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-23/power-on-will-apple-roll-out-agentic-siri-ai-in-2027-video",
-    "summary": "Will Apple be able to roll out an AI agent before the end of 2027?\n\nOn this episode of the Power On podcast, Mark Gurman and Vlad Savov discuss Apple’s big plans to roll out its iOS 28 software, centering on agentic Siri AI and what happens if the company doesn’t meet this goal. (Source: Bloomberg)",
-    "source": "Bloomberg Tech",
-    "date": "2026-12-23T14:38:27+00:00",
-    "category": "tools_products",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
-  },
-  {
-    "title": "Friend’s AI pendant is now $999 per month",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-    "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
-    "source": "The Verge AI",
-    "date": "2026-12-23T09:03:21-05:00",
-    "category": "business_investment",
-    "_slot": "afternoon",
-    "_slot_date": "2026-12-24"
   }
 ]
